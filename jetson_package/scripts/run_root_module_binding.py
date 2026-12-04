@@ -3,14 +3,19 @@
 owner's passphrase, and one unlock costs a measured time.
 
 Seals a Qwen3-0.6B cache with the first board's root module, then opens it
-``--trials`` times in each setting that has a config:
+``--trials`` times in each setting that has a config, in this order:
 
-* ``owner``:    first board, owner's passphrase     -> opens bit-exactly
+* ``owner``:    first board, owner's passphrase       -> opens bit-exactly
 * ``wrong``:    first board, a fresh wrong passphrase -> fails authentication
-* ``other``:    second board, its own enrollment     -> fails authentication
-* ``moved``:    second board started with the first board's enrollment
-* ``modified``: first board started with a modified helper
-                                                      -> both fail the tag
+* ``modified``: first board started with a modified helper -> unlock fails
+* ``other``:    second device, its own enrollment     -> fails authentication
+* ``moved``:    second device started with the first board's enrollment
+                                                      -> unlock fails
+
+The second device is another board, or the first board loaded with a bitstream
+that places the fingerprint circuit elsewhere on its chip. In the latter case
+``--switch-cmd`` runs once before ``other`` and ``moved`` to load that
+bitstream and restart the module services; it must exit with status 0.
 
 Each config is a module config for ``root_module.module_from_config``. Unlock
 and derive are timed on the host; a module that reports phase timings in its
@@ -24,7 +29,9 @@ import json
 import os
 import pathlib
 import platform
+import shlex
 import statistics
+import subprocess
 import time
 
 import torch
@@ -70,6 +77,8 @@ def main() -> None:
     for name in ("other", "moved", "modified"):
         ap.add_argument(f"--{name}", type=pathlib.Path, default=None)
     ap.add_argument("--passphrase-file", type=pathlib.Path, required=True)
+    ap.add_argument("--switch-cmd", default=None,
+                    help="command run once before the second-device settings")
     ap.add_argument("--trials", type=int, default=20)
     ap.add_argument("--context", type=int, default=2048)
     ap.add_argument("--model-cache-dir", default="/home/feihm/.cache/huggingface/"
@@ -107,12 +116,20 @@ def main() -> None:
     owner.lock()
 
     settings = [("owner", args.owner, False), ("wrong", args.owner, True)]
-    settings += [(n, getattr(args, n), False) for n in ("other", "moved", "modified")
+    settings += [(n, getattr(args, n), False) for n in ("modified", "other", "moved")
                  if getattr(args, n) is not None]
     res = {"model": args.tag, "context": args.context, "trials": args.trials,
            "host": platform.node(), "torch": torch.__version__,
-           "derive_s": summary(derive_s), "settings": {}}
+           "derive_s": summary(derive_s), "switch_cmd": args.switch_cmd,
+           "settings": {}}
+    pending_switch = args.switch_cmd
     for name, cfg, wrong in settings:
+        if pending_switch and name in ("other", "moved"):
+            t = time.perf_counter()
+            subprocess.run(shlex.split(pending_switch), check=True)
+            res["switch_s"] = time.perf_counter() - t
+            pending_switch = None
+            print("switched", flush=True)
         counts, unlock_s, phases = {}, [], {}
         for _ in range(args.trials):
             pw = os.urandom(16).hex().encode() if wrong else passphrase
