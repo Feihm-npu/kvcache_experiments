@@ -1,0 +1,7 @@
+[2026-12-04T19:41:05] tables for orig from /home/fei-zl-share/fei_space/puf_exp/fpga/build_ff/puf_variants/puf_variants.runs/impl_1/system_wrapper_routed.dcp
+[2026-12-04T19:41:12] checkpoint opened: checkpoint_system_wrapper_routed
+[2026-12-04T19:41:12] cells 534, nets 529
+[2026-12-04T19:41:13] routing nodes: 3141
+[2026-12-04T19:55:49] net delay rows: 1049 (no path found: 4)
+[2026-12-04T19:55:49] cell arc rows: 1596
+[2026-12-04T19:55:50] C1-EXTRACT-DONE

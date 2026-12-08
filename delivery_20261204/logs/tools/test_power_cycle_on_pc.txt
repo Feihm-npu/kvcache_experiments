@@ -1,0 +1,13 @@
+test_stacks_valid_rounds_in_order (test_power_cycle.Assemble.test_stacks_valid_rounds_in_order) ... ok
+test_service_check (test_power_cycle.FrozenService.test_service_check) ... ok
+test_board_back_before_the_minimum_is_invalid (test_power_cycle.RoundLogic.test_board_back_before_the_minimum_is_invalid) ... ok
+test_board_that_never_returns_is_invalid (test_power_cycle.RoundLogic.test_board_that_never_returns_is_invalid) ... ok
+test_board_that_stays_up_is_invalid (test_power_cycle.RoundLogic.test_board_that_stays_up_is_invalid) ... ok
+test_minimum_counts_from_the_loss_of_ssh (test_power_cycle.RoundLogic.test_minimum_counts_from_the_loss_of_ssh) ... ok
+test_normal_cycle_is_valid_and_timed (test_power_cycle.RoundLogic.test_normal_cycle_is_valid_and_timed) ... ok
+test_usb_that_does_not_track_power_is_ignored (test_power_cycle.RoundLogic.test_usb_that_does_not_track_power_is_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK

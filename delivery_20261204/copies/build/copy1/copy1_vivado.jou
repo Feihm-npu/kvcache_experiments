@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Dec  4 19:38:33 2026
+# Process ID         : 1308357
+# Current directory  : /tmp/opencode/c1/build
+# Command line       : vivado -mode batch -notrace -log copy1_vivado.log -journal copy1_vivado.jou -source build_copy.tcl -tclargs /home/fei-zl-share/fei_space/puf_exp/fpga/build_ff/puf_variants/puf_variants.runs/impl_1/system_wrapper_routed.dcp /tmp/opencode/c1/build/copy1 copy1 50
+# Log file           : /tmp/opencode/c1/build/copy1_vivado.log
+# Journal file       : /tmp/opencode/c1/build/copy1_vivado.jou
+# Running On         : fei-zl-share-Z790-AORUS-ELITE-AX-ICE
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-14900K
+# CPU Frequency      : 3800.000 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 33449 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 42039 MB
+# Available Virtual  : 23930 MB
+#-----------------------------------------------------------
+source build_copy.tcl -notrace

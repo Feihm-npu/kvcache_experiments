@@ -1,0 +1,11 @@
+# Z1 / blocked-state evidence: host kernel log of the Ethernet link to board 1 (enp4s0)
+# date: 2026-12-08T11:11:26+08:00
+# command: journalctl -k | grep 'enp4s0: Link is'
+
+2026-07-23T14:36:46+08:00 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: r8169 0000:04:00.0 enp4s0: Link is Down
+2026-07-23T14:36:48+08:00 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: r8169 0000:04:00.0 enp4s0: Link is Up - 1Gbps/Full - flow control off
+2026-11-30T15:28:21+08:00 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: r8169 0000:04:00.0 enp4s0: Link is Down
+2026-11-30T15:32:28+08:00 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: r8169 0000:04:00.0 enp4s0: Link is Up - 1Gbps/Full - flow control off
+2026-11-30T15:49:52+08:00 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: r8169 0000:04:00.0 enp4s0: Link is Down
+
+# carrier now: 0   (0 = no link: board powered off or cable unplugged)

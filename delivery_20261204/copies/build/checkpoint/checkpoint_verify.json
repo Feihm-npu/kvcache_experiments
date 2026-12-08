@@ -1,0 +1,62 @@
+{
+  "build_script": {
+    "path": "/home/fei-zl-share/fei_space/puf_exp/fpga/bd/build_ff.tcl",
+    "sha256": "114b786a4edaaaec03bd94d8643af70df771e699800bf39516d3d4ace8dca069",
+    "sha256_in_requirement": "114b786a4edaaaec03bd94d8643af70df771e699800bf39516d3d4ace8dca069"
+  },
+  "config_data_identical": true,
+  "file_differences": {
+    "all_before_config_data": true,
+    "count": 8,
+    "first_offset": 103,
+    "last_offset": 118
+  },
+  "files_same_length": true,
+  "frozen_bitstream": {
+    "config_data_bytes": 2083740,
+    "config_data_offset": 126,
+    "config_data_sha256": "40d3278c02a49e490fe68d6e2d551dc6e1c33e46d0d909bd494d469541d7f83c",
+    "file": "zybo/module/frozen/system_wrapper_apuf_ff_20260917.bit",
+    "file_bytes": 2083866,
+    "file_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+    "header": {
+      "date": "2026/09/17",
+      "design": "system_wrapper;UserID=0XFFFFFFFF;Version=2025.2;SW_CRC=c3809b82",
+      "part": "7z010clg400",
+      "time": "16:57:21"
+    }
+  },
+  "frozen_sha256_in_requirement": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+  "header_fields_differ": [
+    "date",
+    "time"
+  ],
+  "regenerated_bitstream": {
+    "config_data_bytes": 2083740,
+    "config_data_offset": 126,
+    "config_data_sha256": "40d3278c02a49e490fe68d6e2d551dc6e1c33e46d0d909bd494d469541d7f83c",
+    "file": "copies/build/checkpoint/regen_from_routed_dcp.bit",
+    "file_bytes": 2083866,
+    "file_sha256": "d45e8f3b8bbbf0f920ca0050ec908321c29f703dc7a692b43d813fc4ab258a85",
+    "header": {
+      "date": "2026/12/04",
+      "design": "system_wrapper;UserID=0XFFFFFFFF;Version=2025.2;SW_CRC=c3809b82",
+      "part": "7z010clg400",
+      "time": "19:14:31"
+    }
+  },
+  "requirement": "C1.1",
+  "routed_checkpoint": {
+    "bytes": 1950993,
+    "path": "/home/fei-zl-share/fei_space/puf_exp/fpga/build_ff/puf_variants/puf_variants.runs/impl_1/system_wrapper_routed.dcp",
+    "sha256": "4bb026dc7325669595fda9d647fe87becaa1adbeb8da4709e591b7e968454ec5"
+  },
+  "schema": "req_1126.copies.checkpoint_verify/1",
+  "verdict": true,
+  "vivado_log_lines": [
+    "C1 Vivado 2025.2  part xc7z010clg400-1  design checkpoint_system_wrapper_routed",
+    "C1 cells=4320 nets=10717 placed-cells=4099",
+    "write_bitstream completed successfully",
+    "C1 wrote /tmp/opencode/c1/verify/regen_from_routed_dcp.bit"
+  ]
+}

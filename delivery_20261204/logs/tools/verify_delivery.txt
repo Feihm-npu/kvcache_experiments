@@ -1,0 +1,31 @@
+PASS  all JSON files parse
+PASS  requirements_status.json lists C1-C3, Z1-Z7, J1-J2 with done/partial/blocked/not_started and a note
+PASS  frozen inputs: bitstream file and configuration data, research firmware, K
+PASS  challenge set X (zybo/module/challenges.npy)
+PASS  C1: registry, bitstreams (file and configuration data), checkpoints, build logs, tables, checkpoint verification, scan; each copy an exact translation of cells/nets/nodes/tiles
+PASS  bitstream allow-list identical in module_core.py, zybo_board.py, req1126_board.py and the registry
+PASS  Z3: recorded SHA-256 equal the module files; PC test log ends with OK
+ABSENT  C2: copies/reads/meta.json
+ABSENT  copies/enrollment_copy1.json
+ABSENT  zybo/module/enrollment_210251A08870.json
+ABSENT  Z5: calibration.json
+PASS  Z1 boards.json: serial and MAC present
+ABSENT  Z1 boards.json: Device DNA and printed label
+PASS  J1: four module configs (owner/modified on 3041/3043 with the frozen enrollment, other/moved on copy 1)
+ABSENT  J1: binding test output
+ABSENT  J2: three cold-tier outputs and before/after records
+PASS  no key, passphrase or root value in any delivered output
+PASS  every requirement marked done has its files
+{
+  "ok": true,
+  "failed": [],
+  "absent": [
+    "C2: copies/reads/meta.json",
+    "copies/enrollment_copy1.json",
+    "zybo/module/enrollment_210251A08870.json",
+    "Z5: calibration.json",
+    "Z1 boards.json: Device DNA and printed label",
+    "J1: binding test output",
+    "J2: three cold-tier outputs and before/after records"
+  ]
+}

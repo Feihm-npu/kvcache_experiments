@@ -1,0 +1,159 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Tue Dec  8 10:56:14 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /tmp/opencode/c1/build/scan/scan_build.tcl -notrace
+[2026-12-08T10:56:16] C1 copy scan_dy27: dcp=/home/fei-zl-share/fei_space/puf_exp/fpga/build_ff/puf_variants/puf_variants.runs/impl_1/system_wrapper_routed.dcp outdir=/tmp/opencode/c1/build/scan/dy_27 DY=27
+[2026-12-08T10:56:16] Vivado Vivado v2025.2 (64-bit)
+SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+Tool Version Limit: 2025.11
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+
+Command: open_checkpoint /home/fei-zl-share/fei_space/puf_exp/fpga/build_ff/puf_variants/puf_variants.runs/impl_1/system_wrapper_routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 1567.453 ; gain = 0.000 ; free physical = 2376 ; free virtual = 21867
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1819.785 ; gain = 0.000 ; free physical = 1743 ; free virtual = 21234
+INFO: [Netlist 29-17] Analyzing 62 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 1899.566 ; gain = 1.000 ; free physical = 1559 ; free virtual = 21050
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2481.004 ; gain = 0.000 ; free physical = 770 ; free virtual = 20262
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2481.004 ; gain = 0.000 ; free physical = 770 ; free virtual = 20262
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2481.004 ; gain = 0.000 ; free physical = 770 ; free virtual = 20262
+Read placeStorage: Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.1 . Memory (MB): peak = 2481.004 ; gain = 0.000 ; free physical = 771 ; free virtual = 20262
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2481.004 ; gain = 0.000 ; free physical = 771 ; free virtual = 20262
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2481.004 ; gain = 0.000 ; free physical = 771 ; free virtual = 20262
+Read Physdb Files: Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.13 . Memory (MB): peak = 2481.004 ; gain = 0.000 ; free physical = 771 ; free virtual = 20262
+Restored from archive | CPU: 0.170000 secs | Memory: 4.339767 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.17 ; elapsed = 00:00:00.15 . Memory (MB): peak = 2481.004 ; gain = 5.938 ; free physical = 771 ; free virtual = 20262
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2481.004 ; gain = 0.000 ; free physical = 771 ; free virtual = 20262
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2025.2 (64-bit) build 6299465
+WARNING: [Vivado 12-23575] Critical violations of the methodology design rules detected. Critical violations may contribute to timing failures or cause functional issues in hardware. Run report_methodology for more information.
+INFO: [Runs 36-643] Strategy 'Vivado Advanced Implementation Defaults' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Defaults' will be used instead
+INFO: [Runs 36-641] Report strategy 'Vivado Advanced Implementation Default Reports' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Default Reports' will be used instead
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 2487.941 ; gain = 920.488 ; free physical = 771 ; free virtual = 20262
+[2026-12-08T10:56:23] checkpoint opened: checkpoint_system_wrapper_routed part=xc7z010clg400-1
+[2026-12-08T10:56:23] moved cells: 532 lane cells + launch register + launch LUT = 534; moved nets: 528 lane nets + 1 launch net = 529
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/q_reg/CE}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/q_reg/D}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/top_p_inst/O}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/q_reg/CE}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/q_reg/D}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/top_p_inst/O}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/q_reg/CE}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/q_reg/D}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/top_p_inst/O}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/q_reg/CE}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/q_reg/D}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins {system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/top_p_inst/O}]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins system_i/puf_flam_top/inst/oi_launch_r_reg/CE]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins system_i/puf_flam_top/inst/oi_launch_r_reg/D]'
+WARNING: [Vivado 12-3293] No site pins matched 'get_site_pins -of_objects [get_pins system_i/puf_flam_top/inst/oi_launch_r_i_1/O]'
+WARNING: [Vivado 12-2683] No nodes matched 'get_nodes -of_objects {system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/top_final}'
+WARNING: [Vivado 12-2683] No nodes matched 'get_nodes -of_objects {system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/top_final}'
+WARNING: [Vivado 12-2683] No nodes matched 'get_nodes -of_objects {system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/top_final}'
+WARNING: [Vivado 12-2683] No nodes matched 'get_nodes -of_objects {system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/top_final}'
+[2026-12-08T10:56:24] original: cells=534 nets=529 routing nodes=3141
+WARNING: [Vivado 12-2683] No nodes matched 'get_nodes -of_objects {system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_p[9]}'
+WARNING: [Vivado 12-2683] No nodes matched 'get_nodes -of_objects {system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/bot_p[9]}'
+WARNING: [Vivado 12-2683] No nodes matched 'get_nodes -of_objects {system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/bot_p[9]}'
+WARNING: [Vivado 12-2683] No nodes matched 'get_nodes -of_objects {system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/bot_p[9]}'
+[2026-12-08T10:56:28] offset (0,+27): sites checked 534, routing nodes checked 3141, problems 0; distinct original tiles 190
+Command: route_design -unroute
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Route 35-163] All nets in the design were unrouted.
+INFO: [Common 17-83] Releasing license: Implementation
+17 Infos, 24 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+[2026-12-08T10:56:28] unrouted
+Command: place_design -unplace
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-83] Releasing license: Implementation
+19 Infos, 24 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+[2026-12-08T10:56:28] unplaced
+[2026-12-08T10:56:31] moved 534 cells (LUT pin mappings locked on 529), failures 0
+[2026-12-08T10:56:31] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_p[38] ERROR: [Constraints 18-11693] Did not find node resource, GFAN0, downhill from node, INT_R_X13Y49/NR1BEG1.
+Downhill node choices include:  BRKH_INT_X13Y49/BRKH_INT_NR1BEG1_SLOW .
+
+[2026-12-08T10:56:31] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_p[39] ERROR: [Constraints 18-11693] Did not find node resource, NE2BEG0, downhill from node, INT_R_X13Y49/NR1BEG0.
+Downhill node choices include:  BRKH_INT_X13Y49/BRKH_INT_NR1BEG0_SLOW .
+
+WARNING: [Vivado 12-3286] Net, top_final, could not be marked fixed.  The net is either fully contained within a site or is unrouted.
+[2026-12-08T10:56:31] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/top_p[38] ERROR: [Constraints 18-11693] Did not find node resource, IMUX38, downhill from node, INT_R_X13Y49/NR1BEG3.
+Downhill node choices include:  BRKH_INT_X13Y49/BRKH_INT_NR1BEG3_SLOW .
+
+[2026-12-08T10:56:31] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/top_p[39] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L45, downhill from node, INT_L_X14Y50/SL1BEG2.
+Downhill node choices include:  BRKH_INT_X14Y49/BRKH_INT_SL1END2 .
+
+[2026-12-08T10:56:31] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/top_p[40] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L20, downhill from node, INT_L_X14Y49/NL1BEG2.
+Downhill node choices include:  BRKH_INT_X14Y49/BRKH_INT_NL1BEG2_SLOW .
+
+WARNING: [Vivado 12-3286] Net, top_final, could not be marked fixed.  The net is either fully contained within a site or is unrouted.
+[2026-12-08T10:56:32] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/top_p[33] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L26, downhill from node, INT_L_X12Y49/NL1BEG1.
+Downhill node choices include:  BRKH_INT_X12Y49/BRKH_INT_NL1BEG1_SLOW .
+
+[2026-12-08T10:56:32] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/top_p[38] ERROR: [Constraints 18-11693] Did not find node resource, IMUX6, downhill from node, INT_R_X13Y50/SR1BEG2.
+Downhill node choices include:  BRKH_INT_X13Y49/BRKH_INT_SR1END2 .
+
+[2026-12-08T10:56:32] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/top_p[43] ERROR: [Constraints 18-11693] Did not find node resource, EL1BEG_N3, downhill from node, INT_R_X13Y49/NL1BEG0.
+Downhill node choices include:  BRKH_INT_X13Y49/BRKH_INT_NL1BEG0_SLOW .
+
+[2026-12-08T10:56:32] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/bot_p[33] ERROR: [Constraints 18-11693] Did not find node resource, IMUX11, downhill from node, INT_R_X13Y49/NL1BEG2.
+Downhill node choices include:  BRKH_INT_X13Y49/BRKH_INT_NL1BEG2_SLOW .
+
+[2026-12-08T10:56:32] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/bot_p[7] ERROR: [Constraints 18-11693] Did not find node resource, SS2BEG3, downhill from node, INT_L_X6Y50/SL1BEG3.
+Downhill node choices include:  BRKH_INT_X6Y49/BRKH_INT_SL1END3 .
+
+WARNING: [Vivado 12-3286] Net, top_final, could not be marked fixed.  The net is either fully contained within a site or is unrouted.
+[2026-12-08T10:56:33] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/top_p[36] ERROR: [Constraints 18-11693] Did not find node resource, FAN_ALT1, downhill from node, INT_L_X14Y50/SR1BEG2.
+Downhill node choices include:  BRKH_INT_X14Y49/BRKH_INT_SR1END2 .
+
+[2026-12-08T10:56:33] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/top_p[43] ERROR: [Constraints 18-11693] Did not find node resource, IMUX8, downhill from node, INT_R_X17Y50/SL1BEG0.
+Downhill node choices include:  BRKH_INT_X17Y49/BRKH_INT_SL1END0 .
+
+[2026-12-08T10:56:33] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/top_p[44] ERROR: [Constraints 18-11693] Did not find node resource, NL1BEG1, downhill from node, INT_R_X19Y49/NR1BEG2.
+Downhill node choices include:  BRKH_INT_X19Y49/BRKH_INT_NR1BEG2_SLOW .
+
+[2026-12-08T10:56:33] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/bot_p[32] ERROR: [Constraints 18-11693] Did not find node resource, IMUX10, downhill from node, INT_R_X13Y49/NL1BEG1.
+Downhill node choices include:  BRKH_INT_X13Y49/BRKH_INT_NL1BEG1_SLOW .
+
+[2026-12-08T10:56:33] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/bot_p[38] ERROR: [Constraints 18-11693] Did not find node resource, FAN_ALT2, downhill from node, INT_L_X14Y50/SL1BEG1.
+Downhill node choices include:  BRKH_INT_X14Y49/BRKH_INT_SL1END1 .
+
+WARNING: [Vivado 12-3286] Net, top_final, could not be marked fixed.  The net is either fully contained within a site or is unrouted.
+[2026-12-08T10:56:33] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/top_p[37] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L16, downhill from node, INT_L_X14Y50/SR1BEG3.
+Downhill node choices include:  BRKH_INT_X14Y49/BRKH_INT_SR1END3 .
+
+[2026-12-08T10:56:33] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/top_p[38] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L6, downhill from node, INT_L_X14Y50/SL1BEG3.
+Downhill node choices include:  BRKH_INT_X14Y49/BRKH_INT_SL1END3 .
+
+[2026-12-08T10:56:33] re-applied the original route strings on 512 nets, failures 17, status differs from the original: 0
+[2026-12-08T10:56:33] ERROR: could not fix every moved net
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  8 10:56:33 2026...
+exit=5

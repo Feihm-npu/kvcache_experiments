@@ -1,0 +1,80 @@
+{
+  "schema": "req_1126.requirements_status/1",
+  "requirement_document": "req_1126/README.md (pulled 2026-12-04, commit 690a3ae)",
+  "delivery_date": "2026-12-08",
+  "board": "Zybo board 1, serial 210251A08870",
+  "summary": "C1 is finished on the build machine (three same-layout copies). The board-side work could not be done: board 1 has been powered off since 2026-11-30T15:49:52+08:00 (the Ethernet link to it is down and its JTAG chain holds no powered device). Z3 is implemented and tested on the PC; its test on the board and everything that needs the board (C2, C3, Z4, Z5, Device DNA) wait for the board to be switched on. Z2, Z6, Z7, J1 also need a person for true power cycles; J2 needs the Jetson.",
+  "requirements": {
+    "C1": {
+      "status": "done",
+      "note": "0917 的 routed checkpoint 重新生成的 bitstream 与冻结 bitstream 的配置数据逐字节相同（SHA-256 40d3278c…7f83c）。搬移 534 个单元、529 条网（需求列出的范围，加上 top_p_inst/bot_p_inst、top_final/bot_final 和 launch 网的第 9 个负载 oi_launch_r_i_1）。合法偏移 30 个（dX = 0，dY = −15 和 34 到 62），对全部 30 个都做了完整构建和延迟表；交付偏差最小的三个：copy1 (0,+50)、copy2 (0,−15)、copy3 (0,+60)。每个副本的单元位置、引脚对应、布线串和布线节点都是原设计的精确平移并已固定，tile 类型相同，slice 不重叠。偏差：延迟表不是每一行都相同。单元的输入脚到输出脚延迟 1,566 行在三个副本里都与原设计相同；布线延迟有 26 / 48 / 66 行不同（共 1,049 行），launch 寄存器的 2 条时序检查弧不同。原因是 Vivado 器件时序模型里同一类连线在不同位置上的延迟不同；每条 lane 上下路到达时间差因此在模型里变化了 2 到 232 ps。详见 copies/build/README.md。",
+      "evidence": ["copies/build/README.md", "copies/build/copies.json", "copies/build/tables/comparison.json", "copies/build/offsets/selection.json", "copies/build/offsets/delay_deviation.json"]
+    },
+    "C2": {
+      "status": "blocked",
+      "note": "没有采集：板 1 断电。采集工具已改好：zybo_board.py 的 bitstream 核对改为允许列表（冻结 bitstream 和三个副本），读数记录带 bitstream 的路径、SHA-256、名称、XADC 温度和 boot_id；zybo/tools/req1126_board.py 的 c2 步骤在同一次开机内依次读冻结 bitstream 的 K×9、每个副本的 K×9 和 X×1（只输出 apuf_lanes），最后重新加载冻结 bitstream。这个流程只在模拟的板子上跑过。",
+      "evidence": ["zybo/tools/req1126_board.py", "zybo/tools/zybo_board.py", "logs/tools/test_req1126_board_on_pc.txt"]
+    },
+    "C3": {
+      "status": "blocked",
+      "note": "没有登记副本 1：板 1 断电。登记映像 module_enroll.py 已改为先核对允许列表，req1126_board.py 的 c3 步骤会用参数 lanes [0,1,2,3]、t 64、m 13、device_id 210251A08870-copy1 登记副本 1，并做一次 unlock 验证这份登记在副本 1 上能打开。",
+      "evidence": ["zybo/module/module_enroll.py", "zybo/tools/req1126_board.py"]
+    },
+    "Z1": {
+      "status": "partial",
+      "note": "序列号 210251A08870：板载 JTAG-SMT2 的 USB iSerial，2026-12-08 和 12-04 各读一次。eth0 MAC 00:0a:35:00:1e:53 取自 2026-11-24 板子运行时的快照，本批板子断电，没有重读（这个 MAC 是 PYNQ 镜像的默认值）。缺口：Device DNA 没有读（板子断电；zybo/tools/read_device_dna.py 已写好，读 57 位寄存器的指令 XSC_DNA 取自 Vivado 的器件描述，但读取本身还没有在加电的板子上验证）；印字标签没有人读。",
+      "evidence": ["zybo/boards.json", "logs/boards/z1/"]
+    },
+    "Z2": {
+      "status": "blocked",
+      "note": "没有做真断电：需要有人在场切断并恢复电源 40 次（每次不少于 60 s）。工具已按本批要求改好（40 轮，输出到 zybo/power_cycle/），状态机测试 8 项通过；本批没有在实板上运行。",
+      "evidence": ["zybo/tools/power_cycle_campaign.py", "logs/tools/test_power_cycle_on_pc.txt"]
+    },
+    "Z3": {
+      "status": "partial",
+      "note": "六条要求都已实现：失败时走完全程（w' 代替 w，随机值代替 r，照常做 c 次 KDF 迭代）；固定回复时刻 --t-fix 和 overrun 计数；--measure 默认关闭，关闭时回复和日志里没有耗时，日志只有事件名和计数；一次只处理一个请求；bitstream 允许列表只含冻结 bitstream 和三个副本，列表外的拒绝启动；其余行为不变。修改后的 SHA-256：module_core.py 80e8b35a6ff7c55bfab9a96120db09ab78e67942a133d62406c08f4b8d89dd8e，module_serve.py 38970f27e44ecf6760e1c5f0e7947f6f2547ad243c4ae234c7b15bdcabe35b64。PC 上 46 项测试通过，其中新增的三项是：失败的 unlock 同样执行 c 次 KDF 迭代；--measure 关闭时回复和日志里没有耗时字段；允许列表以外的 bitstream 拒绝启动。缺口：板上的一次测试还没有跑（板 1 断电），由 req1126_board.py prep 执行。",
+      "evidence": ["zybo/module/", "zybo/module/sha256_after_z3.json", "logs/module/tests_on_pc.txt"]
+    },
+    "Z4": {
+      "status": "blocked",
+      "note": "没有做正式登记：板 1 断电。参数已写进工具（lanes [0,1,2,3]、t 64、m 13、冻结 bitstream）；req1126_board.py 的 z4 步骤先做一次不写文件的 dry-run，再做一次正式登记。没有用临时参数做过登记。",
+      "evidence": ["zybo/tools/req1126_board.py"]
+    },
+    "Z5": {
+      "status": "blocked",
+      "note": "没有标定：板 1 断电，而且要在 Z4 之后。module_calibrate.py 已加上 T_fix 的标定（用 --measure 打开的部署映像做 20 次成功的 unlock，取最大值乘 1.2，向上取整到 0.1 s），在 PC 上用模拟的 PUF 走通过。",
+      "evidence": ["zybo/module/module_calibrate.py", "logs/module/tests_on_pc.txt"]
+    },
+    "Z6": {
+      "status": "blocked",
+      "note": "没有测量：需要在真断电并重新上电之后做。zybo/tools/z6_z7_board.py 已写好两组测量，在 PC 上对着真实的部署映像（模拟 PUF）走通过。",
+      "evidence": ["zybo/tools/z6_z7_board.py", "logs/tools/test_z6_z7_board_on_pc.txt"]
+    },
+    "Z7": {
+      "status": "blocked",
+      "note": "没有测量：需要在真断电并重新上电之后做。zybo/tools/z6_z7_board.py 已写好（100 条带挑战集 X 挑战的研究模式命令，随后一次 unlock），在 PC 上对着真实的部署映像（模拟 PUF）走通过。",
+      "evidence": ["zybo/tools/z6_z7_board.py", "logs/tools/test_z6_z7_board_on_pc.txt"]
+    },
+    "J1": {
+      "status": "blocked",
+      "note": "没有跑：前置的 Z4、Z5、C3 都没有做，还需要一次真断电和 Jetson。已备好四个模块配置（owner、modified、other、moved）、切换命令 switch_to_copy1.sh（停掉板 1 上的部署服务、加载副本 1、启动 other 和 moved，两个服务都能接受连接后以 0 返回）和它调用的 board_deploy.sh；这些脚本没有在实板和 Jetson 上运行过。",
+      "evidence": ["jetson/binding/"]
+    },
+    "J2": {
+      "status": "not_started",
+      "note": "没有复测：要在 Jetson 上运行，本批只有构建机和板 1。"
+    }
+  },
+  "blocked_by": {
+    "board_powered_off": ["C2", "C3", "Z3 (test on the board)", "Z4", "Z5", "Z1 (Device DNA)"],
+    "person_for_true_power_cycles": ["Z2", "Z6", "Z7", "J1"],
+    "jetson": ["J1", "J2"]
+  },
+  "what_is_needed_next": [
+    "Switch board 1 on and make it reachable (DHCP on the build host, or a static address on the board).",
+    "python3 zybo/tools/req1126_board.py --out . --steps all --yes   (prep with the test on the board, Z4, Z5, C2, C3, seal)",
+    "python3 zybo/tools/read_device_dna.py --out zybo/device_dna.json; read the printed label.",
+    "With a person for the power cycles: power_cycle_campaign.py (Z2), then z6_z7_board.py --steps z6,z7.",
+    "On the Jetson: jetson/binding/README.md (J1), then the J2 command."
+  ]
+}

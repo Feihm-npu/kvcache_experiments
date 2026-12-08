@@ -1,0 +1,42 @@
+header guess: ['system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_final', 'system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_p_inst/O', 'system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/q_reg/C', 'NONE', '', '']
+net delay rows 1049 1049
+rows without a path: 4 ; rows that differ: 26 of 1044
+differing rows per net:
+    2  g_oi_apuf[0].u_oi_core/bot_p[11]
+    2  g_oi_apuf[0].u_oi_core/bot_p[12]
+    2  g_oi_apuf[0].u_oi_core/top_p[12]
+    2  g_oi_apuf[1].u_oi_core/bot_p[15]
+    2  g_oi_apuf[1].u_oi_core/top_p[15]
+    2  g_oi_apuf[2].u_oi_core/bot_p[15]
+    2  g_oi_apuf[2].u_oi_core/top_p[15]
+    2  g_oi_apuf[3].u_oi_core/bot_p[15]
+    2  g_oi_apuf[3].u_oi_core/top_p[15]
+    8  oi_launch_r_reg_n_0
+detail (driver -> load : orig -> copy):
+   g_oi_apuf[0].u_oi_core/g_stage[10].u_bot_mux/O -> g_oi_apuf[0].u_oi_core/g_stage[11].u_bot_mux/I0 : 0.987 -> 0.746  (Slow/max)
+   g_oi_apuf[0].u_oi_core/g_stage[10].u_bot_mux/O -> g_oi_apuf[0].u_oi_core/g_stage[11].u_top_mux/I1 : 0.987 -> 0.746  (Slow/max)
+   g_oi_apuf[0].u_oi_core/g_stage[11].u_bot_mux/O -> g_oi_apuf[0].u_oi_core/g_stage[12].u_bot_mux/I0 : 0.780 -> 0.664  (Slow/max)
+   g_oi_apuf[0].u_oi_core/g_stage[11].u_bot_mux/O -> g_oi_apuf[0].u_oi_core/g_stage[12].u_top_mux/I1 : 0.780 -> 0.664  (Slow/max)
+   g_oi_apuf[0].u_oi_core/g_stage[11].u_top_mux/O -> g_oi_apuf[0].u_oi_core/g_stage[12].u_bot_mux/I1 : 0.688 -> 0.563  (Slow/max)
+   g_oi_apuf[0].u_oi_core/g_stage[11].u_top_mux/O -> g_oi_apuf[0].u_oi_core/g_stage[12].u_top_mux/I0 : 0.688 -> 0.563  (Slow/max)
+   g_oi_apuf[1].u_oi_core/g_stage[14].u_bot_mux/O -> g_oi_apuf[1].u_oi_core/g_stage[15].u_bot_mux/I0 : 0.942 -> 0.824  (Slow/max)
+   g_oi_apuf[1].u_oi_core/g_stage[14].u_bot_mux/O -> g_oi_apuf[1].u_oi_core/g_stage[15].u_top_mux/I1 : 1.109 -> 0.991  (Slow/max)
+   g_oi_apuf[1].u_oi_core/g_stage[14].u_top_mux/O -> g_oi_apuf[1].u_oi_core/g_stage[15].u_bot_mux/I1 : 1.099 -> 0.971  (Slow/max)
+   g_oi_apuf[1].u_oi_core/g_stage[14].u_top_mux/O -> g_oi_apuf[1].u_oi_core/g_stage[15].u_top_mux/I0 : 1.130 -> 1.009  (Slow/max)
+   g_oi_apuf[2].u_oi_core/g_stage[14].u_bot_mux/O -> g_oi_apuf[2].u_oi_core/g_stage[15].u_bot_mux/I0 : 0.888 -> 0.761  (Slow/max)
+   g_oi_apuf[2].u_oi_core/g_stage[14].u_bot_mux/O -> g_oi_apuf[2].u_oi_core/g_stage[15].u_top_mux/I1 : 0.885 -> 0.758  (Slow/max)
+   g_oi_apuf[2].u_oi_core/g_stage[14].u_top_mux/O -> g_oi_apuf[2].u_oi_core/g_stage[15].u_bot_mux/I1 : 0.893 -> 0.777  (Slow/max)
+   g_oi_apuf[2].u_oi_core/g_stage[14].u_top_mux/O -> g_oi_apuf[2].u_oi_core/g_stage[15].u_top_mux/I0 : 1.082 -> 0.966  (Slow/max)
+   g_oi_apuf[3].u_oi_core/g_stage[14].u_bot_mux/O -> g_oi_apuf[3].u_oi_core/g_stage[15].u_bot_mux/I0 : 1.253 -> 1.137  (Slow/max)
+   g_oi_apuf[3].u_oi_core/g_stage[14].u_bot_mux/O -> g_oi_apuf[3].u_oi_core/g_stage[15].u_top_mux/I1 : 1.113 -> 0.997  (Slow/max)
+   g_oi_apuf[3].u_oi_core/g_stage[14].u_top_mux/O -> g_oi_apuf[3].u_oi_core/g_stage[15].u_bot_mux/I1 : 0.956 -> 0.838  (Slow/max)
+   g_oi_apuf[3].u_oi_core/g_stage[14].u_top_mux/O -> g_oi_apuf[3].u_oi_core/g_stage[15].u_top_mux/I0 : 1.106 -> 0.988  (Slow/max)
+   oi_launch_r_reg/Q -> g_oi_apuf[0].u_oi_core/u_launch_bot/I0 : 2.141 -> 2.024  (Slow/max)
+   oi_launch_r_reg/Q -> g_oi_apuf[0].u_oi_core/u_launch_top/I0 : 2.141 -> 2.024  (Slow/max)
+   oi_launch_r_reg/Q -> g_oi_apuf[1].u_oi_core/u_launch_bot/I0 : 1.814 -> 1.697  (Slow/max)
+   oi_launch_r_reg/Q -> g_oi_apuf[1].u_oi_core/u_launch_top/I0 : 1.814 -> 1.697  (Slow/max)
+   oi_launch_r_reg/Q -> g_oi_apuf[2].u_oi_core/u_launch_bot/I0 : 1.844 -> 1.727  (Slow/max)
+   oi_launch_r_reg/Q -> g_oi_apuf[2].u_oi_core/u_launch_top/I0 : 1.844 -> 1.727  (Slow/max)
+   oi_launch_r_reg/Q -> g_oi_apuf[3].u_oi_core/u_launch_bot/I0 : 2.026 -> 1.909  (Slow/max)
+   oi_launch_r_reg/Q -> g_oi_apuf[3].u_oi_core/u_launch_top/I0 : 2.026 -> 1.909  (Slow/max)
+corners/types in table: Counter({('Slow', 'max'): 1041, ('Fast', 'max'): 4, ('NONE', ''): 3})

@@ -1,0 +1,135 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Fri Dec  4 20:27:59 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source si_test5.tcl -notrace
+Command: open_checkpoint /home/fei-zl-share/fei_space/puf_exp/fpga/build_ff/puf_variants/puf_variants.runs/impl_1/system_wrapper_routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1570.422 ; gain = 0.000 ; free physical = 2022 ; free virtual = 22376
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1819.723 ; gain = 0.000 ; free physical = 1845 ; free virtual = 22200
+INFO: [Netlist 29-17] Analyzing 62 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 1897.504 ; gain = 1.000 ; free physical = 1746 ; free virtual = 22101
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2479.941 ; gain = 0.000 ; free physical = 1229 ; free virtual = 21584
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2479.941 ; gain = 0.000 ; free physical = 1229 ; free virtual = 21583
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2479.941 ; gain = 0.000 ; free physical = 1229 ; free virtual = 21583
+Read placeStorage: Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.1 . Memory (MB): peak = 2479.941 ; gain = 0.000 ; free physical = 1229 ; free virtual = 21583
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2479.941 ; gain = 0.000 ; free physical = 1229 ; free virtual = 21583
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2479.941 ; gain = 0.000 ; free physical = 1229 ; free virtual = 21583
+Read Physdb Files: Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.13 . Memory (MB): peak = 2479.941 ; gain = 0.000 ; free physical = 1229 ; free virtual = 21583
+Restored from archive | CPU: 0.180000 secs | Memory: 4.339767 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.17 ; elapsed = 00:00:00.15 . Memory (MB): peak = 2479.941 ; gain = 6.938 ; free physical = 1229 ; free virtual = 21583
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2479.941 ; gain = 0.000 ; free physical = 1229 ; free virtual = 21583
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2025.2 (64-bit) build 6299465
+WARNING: [Vivado 12-23575] Critical violations of the methodology design rules detected. Critical violations may contribute to timing failures or cause functional issues in hardware. Run report_methodology for more information.
+INFO: [Runs 36-643] Strategy 'Vivado Advanced Implementation Defaults' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Defaults' will be used instead
+INFO: [Runs 36-641] Report strategy 'Vivado Advanced Implementation Default Reports' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Default Reports' will be used instead
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 2485.879 ; gain = 915.457 ; free physical = 1228 ; free virtual = 21583
+CRITICAL WARNING: [Constraints 18-515] set_max_delay: Path segmentation by forcing 'system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/g_stage[10].u_bot_mux/O' to be timing startpoint.
+Resolution: Use valid startpoint to avoid path segmentation such as the clock pin of a register.
+CRITICAL WARNING: [Constraints 18-514] set_max_delay: Path segmentation by forcing 'system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/g_stage[11].u_bot_mux/I0' to be timing endpoint. There will be no hold timing paths to this pin unless set_min_delay is used to constrain the paths.
+Resolution: Use valid endpoint to avoid path segmentation such as the data pin of a register.
+SI5 orig as-routed net#1: 0.987 0.987
+SI5 orig as-routed net#2: 0.780 0.780
+SI5 orig as-routed net#3: 0.688 0.688
+SI5 orig as-routed net#4: 0.942 1.109
+SI5 orig as-routed net#5: 1.130 1.099
+SI5 orig as-routed net#6: 0.888 0.885
+SI5 orig as-routed net#7: 1.082 0.893
+SI5 orig as-routed net#8: 1.253 1.113
+SI5 orig as-routed net#9: 1.106 0.956
+SI5 orig as-routed net#10: 0.675 2.141 2.141 1.814 1.814 1.844 1.844 2.026 2.026
+SI5 orig as-routed net#11: 0.805 0.626
+SI5 orig as-routed net#12: 0.977 0.977
+Command: route_design -unroute -nets [get_nets -hier -filter {NAME !~ *g_oi_apuf* && NAME !~ *oi_launch_r_reg_n_0*}]
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Route 35-333] 4613 nets were fully unrouted.
+INFO: [Common 17-83] Releasing license: Implementation
+17 Infos, 1 Warnings, 2 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2541.707 ; gain = 0.000 ; free physical = 1219 ; free virtual = 21574
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2541.707 ; gain = 0.000 ; free physical = 1219 ; free virtual = 21574
+Writing XDEF routing.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00 . Memory (MB): peak = 2551.137 ; gain = 9.430 ; free physical = 1211 ; free virtual = 21566
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2552.137 ; gain = 10.430 ; free physical = 1200 ; free virtual = 21555
+Wrote PlaceStorage: Time (s): cpu = 00:00:00.18 ; elapsed = 00:00:00.07 . Memory (MB): peak = 2556.777 ; gain = 4.641 ; free physical = 1189 ; free virtual = 21547
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1189 ; free virtual = 21548
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1189 ; free virtual = 21548
+Write Physdb Complete: Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.09 . Memory (MB): peak = 2556.777 ; gain = 15.070 ; free physical = 1189 ; free virtual = 21548
+INFO: [Common 17-1381] The checkpoint '/tmp/opencode/c1/verify/orig_isolated.dcp' has been generated.
+Command: open_checkpoint /tmp/opencode/c1/verify/orig_isolated.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1185 ; free virtual = 21542
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1184 ; free virtual = 21542
+INFO: [Netlist 29-17] Analyzing 62 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1179 ; free virtual = 21536
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1155 ; free virtual = 21512
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1155 ; free virtual = 21512
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1155 ; free virtual = 21512
+Read placeStorage: Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.09 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1155 ; free virtual = 21512
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1155 ; free virtual = 21512
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1155 ; free virtual = 21512
+Read Physdb Files: Time (s): cpu = 00:00:00.11 ; elapsed = 00:00:00.12 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1155 ; free virtual = 21512
+Restored from archive | CPU: 0.110000 secs | Memory: 2.115570 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.12 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1155 ; free virtual = 21512
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2556.777 ; gain = 0.000 ; free physical = 1155 ; free virtual = 21512
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2025.2 (64-bit) build 6299465
+WARNING: [Vivado 12-23575] Critical violations of the methodology design rules detected. Critical violations may contribute to timing failures or cause functional issues in hardware. Run report_methodology for more information.
+INFO: [Runs 36-643] Strategy 'Vivado Advanced Implementation Defaults' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Defaults' will be used instead
+INFO: [Runs 36-641] Report strategy 'Vivado Advanced Implementation Default Reports' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Default Reports' will be used instead
+SI5 orig reopened-others-unrouted net#1: 0.987 0.987
+SI5 orig reopened-others-unrouted net#2: 0.780 0.780
+SI5 orig reopened-others-unrouted net#3: 0.688 0.688
+SI5 orig reopened-others-unrouted net#4: 0.942 1.109
+SI5 orig reopened-others-unrouted net#5: 1.130 1.099
+SI5 orig reopened-others-unrouted net#6: 0.888 0.885
+SI5 orig reopened-others-unrouted net#7: 1.082 0.893
+SI5 orig reopened-others-unrouted net#8: 1.253 1.113
+SI5 orig reopened-others-unrouted net#9: 1.106 0.956
+SI5 orig reopened-others-unrouted net#10: 0.675 2.141 2.141 1.814 1.814 1.844 1.844 2.026 2.026
+SI5 orig reopened-others-unrouted net#11: 0.805 0.626
+SI5 orig reopened-others-unrouted net#12: 0.977 0.977
+SI5-END
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  4 20:28:13 2026...
+vivado exit=0

@@ -1,0 +1,255 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Fri Dec  4 19:55:50 2026
+| Host         : fei-zl-share-Z790-AORUS-ELITE-AX-ICE running 64-bit Ubuntu 24.04.4 LTS
+| Command      : report_drc -file /tmp/opencode/c1/tables/orig_drc.rpt
+| Design       : system_wrapper
+| Device       : xc7z010clg400-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: checkpoint_system_wrapper_routed
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 39
++-------------+----------+-------------------------------------------------------------+--------+
+| Rule        | Severity | Description                                                 | Checks |
++-------------+----------+-------------------------------------------------------------+--------+
+| PDRC-153    | Warning  | Gated clock check                                           | 19     |
+| PLHOLDVIO-2 | Warning  | Non-Optimal connections which could lead to hold violations | 19     |
+| RTSTAT-10   | Warning  | No routable loads                                           | 1      |
++-------------+----------+-------------------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+PDRC-153#1 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/bot_p[16] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/g_stage[15].u_bot_mux/O, cell system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/g_stage[15].u_bot_mux. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#2 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/bot_p[64] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/g_stage[63].u_bot_mux/O, cell system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/g_stage[63].u_bot_mux. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#3 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/bot_p[16] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/g_stage[15].u_bot_mux/O, cell system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/g_stage[15].u_bot_mux. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#4 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/bot_p[64] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/g_stage[63].u_bot_mux/O, cell system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/g_stage[63].u_bot_mux. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#5 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/bot_p[16] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/g_stage[15].u_bot_mux/O, cell system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/g_stage[15].u_bot_mux. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#6 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/bot_p[64] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/g_stage[63].u_bot_mux/O, cell system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/g_stage[63].u_bot_mux. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#7 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/bot_p[16] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/g_stage[15].u_bot_mux/O, cell system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/g_stage[15].u_bot_mux. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#8 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/bot_p[64] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/g_stage[63].u_bot_mux/O, cell system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/g_stage[63].u_bot_mux. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#9 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_final is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_p_inst/O, cell system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_p_inst. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#10 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/bot_final is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/bot_p_inst/O, cell system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/bot_p_inst. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#11 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/bot_final is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/bot_p_inst/O, cell system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/bot_p_inst. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#12 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/bot_final is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/bot_p_inst/O, cell system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/bot_p_inst. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#13 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/u_core/bot_final is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/u_core/bot_p_inst/O, cell system_i/puf_flam_top/inst/u_core/bot_p_inst. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#14 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst1/out is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst1/u_m2/O, cell system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst1/u_m2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#15 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst2/out is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst2/u_m2/O, cell system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst2/u_m2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#16 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst3/out is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst3/u_m2/O, cell system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst3/u_m2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#17 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/u_tpdoa/ref_trim[41] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/u_tpdoa/g_ref_trim[41].u_ref_trim/O, cell system_i/puf_flam_top/inst/u_tpdoa/g_ref_trim[41].u_ref_trim. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#18 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/u_tpdoa/ref_trim[43] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/u_tpdoa/g_ref_trim[43].u_ref_trim/O, cell system_i/puf_flam_top/inst/u_tpdoa/g_ref_trim[43].u_ref_trim. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#19 Warning
+Gated clock check  
+Net system_i/puf_flam_top/inst/u_tpdoa/ref_trim[45] is a gated clock net sourced by a combinational pin system_i/puf_flam_top/inst/u_tpdoa/g_ref_trim[45].u_ref_trim/O, cell system_i/puf_flam_top/inst/u_tpdoa/g_ref_trim[45].u_ref_trim. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PLHOLDVIO-2#1 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/g_stage[15].u_bot_mux is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/feed_q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#2 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/g_stage[63].u_bot_mux is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_ff_apuf[0].u_ff_core/final_q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#3 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/g_stage[15].u_bot_mux is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/feed_q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#4 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/g_stage[63].u_bot_mux is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_ff_apuf[1].u_ff_core/final_q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#5 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/g_stage[15].u_bot_mux is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/feed_q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#6 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/g_stage[63].u_bot_mux is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_ff_apuf[2].u_ff_core/final_q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#7 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/g_stage[15].u_bot_mux is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/feed_q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#8 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/g_stage[63].u_bot_mux is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_ff_apuf[3].u_ff_core/final_q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#9 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_p_inst is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#10 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/bot_p_inst is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#11 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/bot_p_inst is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#12 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/bot_p_inst is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#13 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/u_core/bot_p_inst is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/u_core/q_reg
+Related violations: <none>
+
+PLHOLDVIO-2#14 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst1/u_m2 is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/u_puf4x4/u_arb01/qr_reg
+Related violations: <none>
+
+PLHOLDVIO-2#15 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst2/u_m2 is driving clock pin of 2 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/u_puf4x4/u_arb02/qr_reg
+system_i/puf_flam_top/inst/u_puf4x4/u_arb12/qr_reg
+Related violations: <none>
+
+PLHOLDVIO-2#16 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/u_puf4x4/g_stage[23].u_dst3/u_m2 is driving clock pin of 3 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/u_puf4x4/u_arb03/qr_reg,
+system_i/puf_flam_top/inst/u_puf4x4/u_arb13/qr_reg
+system_i/puf_flam_top/inst/u_puf4x4/u_arb23/qr_reg
+Related violations: <none>
+
+PLHOLDVIO-2#17 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/u_tpdoa/g_ref_trim[41].u_ref_trim is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/u_tpdoa/q42_reg
+Related violations: <none>
+
+PLHOLDVIO-2#18 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/u_tpdoa/g_ref_trim[43].u_ref_trim is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/u_tpdoa/q44_reg
+Related violations: <none>
+
+PLHOLDVIO-2#19 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT system_i/puf_flam_top/inst/u_tpdoa/g_ref_trim[45].u_ref_trim is driving clock pin of 1 cells. This could lead to large hold time violations. Involved cells are:
+system_i/puf_flam_top/inst/u_tpdoa/q46_reg
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+1 net(s) have no routable loads. The problem bus(es) and/or net(s) are system_i/puf_flam_top/inst/u_tpdoa/ref_trim[63].
+Related violations: <none>
+
+

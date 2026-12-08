@@ -1,0 +1,45 @@
+[2026-12-08T10:57:15] C1 copy scan_dy30: dcp=/home/fei-zl-share/fei_space/puf_exp/fpga/build_ff/puf_variants/puf_variants.runs/impl_1/system_wrapper_routed.dcp outdir=/tmp/opencode/c1/build/scan/dy_30 DY=30
+[2026-12-08T10:57:15] Vivado Vivado v2025.2 (64-bit)
+SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+Tool Version Limit: 2025.11
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+
+[2026-12-08T10:57:22] checkpoint opened: checkpoint_system_wrapper_routed part=xc7z010clg400-1
+[2026-12-08T10:57:22] moved cells: 532 lane cells + launch register + launch LUT = 534; moved nets: 528 lane nets + 1 launch net = 529
+[2026-12-08T10:57:22] original: cells=534 nets=529 routing nodes=3141
+[2026-12-08T10:57:25] offset (0,+30): sites checked 534, routing nodes checked 3141, problems 0; distinct original tiles 190
+[2026-12-08T10:57:25] unrouted
+[2026-12-08T10:57:25] unplaced
+[2026-12-08T10:57:28] moved 534 cells (LUT pin mappings locked on 529), failures 0
+[2026-12-08T10:57:28] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_p[22] ERROR: [Constraints 18-11693] Did not find node resource, IMUX7, downhill from node, INT_R_X13Y50/SL1BEG3.
+Downhill node choices include:  BRKH_INT_X13Y49/BRKH_INT_SL1END3 .
+
+[2026-12-08T10:57:28] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/bot_p[7] ERROR: [Constraints 18-11693] Did not find node resource, ER1BEG3, downhill from node, INT_L_X4Y50/SL1BEG2.
+Downhill node choices include:  BRKH_INT_X4Y49/BRKH_INT_SL1END2 .
+
+[2026-12-08T10:57:28] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/bot_p[10] ERROR: [Constraints 18-11693] Did not find node resource, SR1BEG3, downhill from node, INT_L_X8Y50/SL1BEG2.
+Downhill node choices include:  BRKH_INT_X8Y49/BRKH_INT_SL1END2 .
+
+[2026-12-08T10:57:29] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/bot_p[26] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L10, downhill from node, INT_L_X14Y49/NR1BEG1.
+Downhill node choices include:  BRKH_INT_X14Y49/BRKH_INT_NR1BEG1_SLOW .
+
+[2026-12-08T10:57:29] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/top_p[26] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L6, downhill from node, INT_L_X14Y49/NR1BEG3.
+Downhill node choices include:  BRKH_INT_X14Y49/BRKH_INT_NR1BEG3_SLOW .
+
+[2026-12-08T10:57:29] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[1].u_oi_core/top_p[7] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L8, downhill from node, INT_L_X6Y49/NL1BEG0.
+Downhill node choices include:  BRKH_INT_X6Y49/BRKH_INT_NL1BEG0_SLOW .
+
+[2026-12-08T10:57:29] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/bot_p[26] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L25, downhill from node, INT_L_X14Y49/NL1BEG1.
+Downhill node choices include:  BRKH_INT_X14Y49/BRKH_INT_NL1BEG1_SLOW .
+
+[2026-12-08T10:57:29] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[2].u_oi_core/bot_p[29] ERROR: [Constraints 18-11693] Did not find node resource, IMUX9, downhill from node, INT_R_X13Y49/NL1BEG1.
+Downhill node choices include:  BRKH_INT_X13Y49/BRKH_INT_NL1BEG1_SLOW .
+
+[2026-12-08T10:57:31] ROUTE-FAIL system_i/puf_flam_top/inst/g_oi_apuf[3].u_oi_core/top_p[7] ERROR: [Constraints 18-11693] Did not find node resource, IMUX_L43, downhill from node, INT_L_X6Y49/NR1BEG1.
+Downhill node choices include:  BRKH_INT_X6Y49/BRKH_INT_NR1BEG1_SLOW .
+
+[2026-12-08T10:57:31] re-applied the original route strings on 520 nets, failures 9, status differs from the original: 0
+[2026-12-08T10:57:31] ERROR: could not fix every moved net

@@ -1,0 +1,306 @@
+# PC test run of the Zybo root module after the Z3 modifications (req_1126)
+# date: 2026-12-08T11:51:37+08:00
+# host: Linux 7.0.0-28-generic x86_64, python 3.12.3 numpy 2.5.5 bchlib 2.1.3
+# command: python3 -m unittest -v test_module   (cwd zybo/module, PYTHONDONTWRITEBYTECODE=1)
+
+test_ecc_side_errors_within_budget_are_corrected (test_module.Bch.test_ecc_side_errors_within_budget_are_corrected) ... ok
+test_rejects_garbage_and_wrong_lengths (test_module.Bch.test_rejects_garbage_and_wrong_lengths) ... ok
+test_selftest_and_limits (test_module.Bch.test_selftest_and_limits) ... ok
+test_hmac_matches_hmac_module (test_module.BitHelpers.test_hmac_matches_hmac_module) ... ok
+test_pack_unpack_match_plain_reference (test_module.BitHelpers.test_pack_unpack_match_plain_reference) ... ok
+test_toeplitz_matches_reference (test_module.BitHelpers.test_toeplitz_matches_reference) ... ok
+test_unlock_key_matches_reference (test_module.BitHelpers.test_unlock_key_matches_reference) ... ok
+test_allow_list_holds_the_frozen_bitstream_and_the_copies (test_module.BitstreamAllowList.test_allow_list_holds_the_frozen_bitstream_and_the_copies)
+The allow-list is exactly the frozen bitstream and the three C1 copies (file SHA-256). ... {"board_monotonic_s": 11913300.902385682, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00012341700494289398}
+{"board_monotonic_s": 11913300.902529027, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010696053504943848}
+{"board_monotonic_s": 11913300.902623227, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 8.056126534938812e-05}
+{"board_monotonic_s": 11913300.902710358, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.789395749568939e-05}
+{"board_monotonic_s": 11913300.90279599, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.749907672405243e-05}
+{"board_monotonic_s": 11913300.902878804, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.595308125019073e-05}
+{"board_monotonic_s": 11913300.902960947, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.637776434421539e-05}
+{"board_monotonic_s": 11913300.90304669, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 8.046813309192657e-05}
+{"board_monotonic_s": 11913300.90313009, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.68713653087616e-05}
+ok
+test_bitstream_outside_the_allow_list_refuses_to_start (test_module.BitstreamAllowList.test_bitstream_outside_the_allow_list_refuses_to_start) ... {"board_monotonic_s": 11913300.912675817, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.923242032527924e-05}
+{"board_monotonic_s": 11913300.912808353, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010162219405174255}
+{"board_monotonic_s": 11913300.91290654, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 8.532218635082245e-05}
+{"board_monotonic_s": 11913300.912990514, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.644668221473694e-05}
+{"board_monotonic_s": 11913300.913077667, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 8.074566721916199e-05}
+{"board_monotonic_s": 11913300.91316142, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.744692265987396e-05}
+{"board_monotonic_s": 11913300.913242823, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.57947564125061e-05}
+{"board_monotonic_s": 11913300.913324252, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.575377821922302e-05}
+{"board_monotonic_s": 11913300.913406316, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.663480937480927e-05}
+ok
+test_copy_files_hash_to_the_allow_listed_sha256 (test_module.BitstreamAllowList.test_copy_files_hash_to_the_allow_listed_sha256)
+When this directory sits in the delivery (or on the board after req1126_board.py prep), the ... {"board_monotonic_s": 11913301.411038548, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00010998360812664032}
+{"board_monotonic_s": 11913301.4111677, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 8.800067007541656e-05}
+{"board_monotonic_s": 11913301.411255104, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.724948227405548e-05}
+{"board_monotonic_s": 11913301.411338234, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.65044242143631e-05}
+{"board_monotonic_s": 11913301.41142038, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.593445479869843e-05}
+{"board_monotonic_s": 11913301.411502743, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.628463208675385e-05}
+{"board_monotonic_s": 11913301.41158405, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.580965757369995e-05}
+{"board_monotonic_s": 11913301.411665432, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.60108232498169e-05}
+{"board_monotonic_s": 11913301.411749981, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.84657895565033e-05}
+ok
+test_frozen_bitstream_passes_the_allow_list (test_module.BitstreamAllowList.test_frozen_bitstream_passes_the_allow_list)
+Positive control: with the frozen bitstream the image gets past the allow-list. It then stops for ... {"board_monotonic_s": 11913301.425749285, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0001011677086353302}
+{"board_monotonic_s": 11913301.425878871, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010168738663196564}
+{"board_monotonic_s": 11913301.425971895, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 8.142367005348206e-05}
+{"board_monotonic_s": 11913301.426062712, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 8.347444236278534e-05}
+{"board_monotonic_s": 11913301.426145785, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.60890543460846e-05}
+{"board_monotonic_s": 11913301.426227149, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.575377821922302e-05}
+{"board_monotonic_s": 11913301.426308613, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.579103112220764e-05}
+{"board_monotonic_s": 11913301.42638976, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.577799260616302e-05}
+{"board_monotonic_s": 11913301.426471826, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.653608918190002e-05}
+ok
+test_calibrate (test_module.CommandLine.test_calibrate) ... ok
+test_calibrate_t_fix_with_the_deployment_image (test_module.CommandLine.test_calibrate_t_fix_with_the_deployment_image)
+Z5 (2): T_fix = 1.2 x max(acquire_s + fe_s + kdf_s) over the measured unlocks, rounded up to 0.1 s. ... {"board_monotonic_s": 11913301.941498362, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.2286616563797e-05}
+{"board_monotonic_s": 11913301.941608492, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 7.994845509529114e-05}
+{"board_monotonic_s": 11913301.941694785, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.694214582443237e-05}
+{"board_monotonic_s": 11913301.941777743, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.625482976436615e-05}
+{"board_monotonic_s": 11913301.941859022, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.557123899459839e-05}
+{"board_monotonic_s": 11913301.941940663, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.598288357257843e-05}
+{"board_monotonic_s": 11913301.942025892, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.990933954715729e-05}
+{"board_monotonic_s": 11913301.942108495, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.722526788711548e-05}
+{"board_monotonic_s": 11913301.942191716, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.693655788898468e-05}
+ok
+test_enroll_dry_run_writes_nothing_and_live_needs_root (test_module.CommandLine.test_enroll_dry_run_writes_nothing_and_live_needs_root) ... ok
+test_enroll_once_no_overwrite_and_output_is_public_only (test_module.CommandLine.test_enroll_once_no_overwrite_and_output_is_public_only) ... ok
+test_serve_image_refuses_bad_enrollment_and_needs_k (test_module.CommandLine.test_serve_image_refuses_bad_enrollment_and_needs_k) ... ok
+test_derive_before_unlock_is_locked (test_module.EndToEnd.test_derive_before_unlock_is_locked) ... {"board_monotonic_s": 11913302.91348702, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00010685995221138}
+{"board_monotonic_s": 11913302.913617836, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 9.350664913654327e-05}
+{"board_monotonic_s": 11913302.91371599, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 8.76355916261673e-05}
+{"board_monotonic_s": 11913302.913803337, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.756799459457397e-05}
+{"board_monotonic_s": 11913302.913886424, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.668696343898773e-05}
+{"board_monotonic_s": 11913302.913969953, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.740408182144165e-05}
+{"board_monotonic_s": 11913302.914056012, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 8.055567741394043e-05}
+{"board_monotonic_s": 11913302.914139964, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.696636021137238e-05}
+{"board_monotonic_s": 11913302.91422234, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.634982466697693e-05}
+ok
+test_enrollment_moved_to_another_device_fails (test_module.EndToEnd.test_enrollment_moved_to_another_device_fails) ... {"board_monotonic_s": 11913302.927222852, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0001003798097372055}
+{"board_monotonic_s": 11913302.927350948, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010249204933643341}
+{"board_monotonic_s": 11913302.927440677, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.789395749568939e-05}
+{"board_monotonic_s": 11913302.927524772, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.684342563152313e-05}
+{"board_monotonic_s": 11913302.927607285, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.60052353143692e-05}
+{"board_monotonic_s": 11913302.927689616, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.635354995727539e-05}
+{"board_monotonic_s": 11913302.927772269, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.717311382293701e-05}
+{"board_monotonic_s": 11913302.927855156, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.685646414756775e-05}
+{"board_monotonic_s": 11913302.927937485, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.64802098274231e-05}
+ok
+test_failed_unlock_also_runs_c_kdf_iterations (test_module.EndToEnd.test_failed_unlock_also_runs_c_kdf_iterations)
+Z3.1 / Z3 test: a failed unlock performs c KDF iterations exactly like a successful one. ... {"board_monotonic_s": 11913302.947884727, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.601563215255737e-05}
+{"board_monotonic_s": 11913302.947998436, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 8.891522884368896e-05}
+{"board_monotonic_s": 11913302.948088508, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.756613194942474e-05}
+{"board_monotonic_s": 11913302.948171752, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.646344602108002e-05}
+{"board_monotonic_s": 11913302.948254054, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.623061537742615e-05}
+{"board_monotonic_s": 11913302.948336437, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.640942931175232e-05}
+{"board_monotonic_s": 11913302.948417978, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.604248821735382e-05}
+{"board_monotonic_s": 11913302.948500708, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.732212543487549e-05}
+{"board_monotonic_s": 11913302.94859082, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.795728743076324e-05}
+ok
+test_failed_unlock_logs_no_distinction (test_module.EndToEnd.test_failed_unlock_logs_no_distinction) ... {"board_monotonic_s": 11913302.979517292, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.46633517742157e-05}
+{"board_monotonic_s": 11913302.979645804, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010350346565246582}
+{"board_monotonic_s": 11913302.979732933, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.784366607666016e-05}
+{"board_monotonic_s": 11913302.979816912, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.712282240390778e-05}
+{"board_monotonic_s": 11913302.979900364, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.667019963264465e-05}
+{"board_monotonic_s": 11913302.979983, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.666833698749542e-05}
+{"board_monotonic_s": 11913302.980067896, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.889047265052795e-05}
+{"board_monotonic_s": 11913302.980153767, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.973797619342804e-05}
+{"board_monotonic_s": 11913302.980236592, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.696636021137238e-05}
+ok
+test_log_holds_no_secrets (test_module.EndToEnd.test_log_holds_no_secrets) ... {"board_monotonic_s": 11913302.999463871, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.624846279621124e-05}
+{"board_monotonic_s": 11913302.99959032, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 9.911879897117615e-05}
+{"board_monotonic_s": 11913302.999677936, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.834844291210175e-05}
+{"board_monotonic_s": 11913302.99976105, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.635913789272308e-05}
+{"board_monotonic_s": 11913302.999842957, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.626600563526154e-05}
+{"board_monotonic_s": 11913302.99992492, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.636100053787231e-05}
+{"board_monotonic_s": 11913303.000010576, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.987581193447113e-05}
+{"board_monotonic_s": 11913303.00009369, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.667765021324158e-05}
+{"board_monotonic_s": 11913303.000176668, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.66124576330185e-05}
+ok
+test_measure_off_no_timing_in_replies_or_logs (test_module.EndToEnd.test_measure_off_no_timing_in_replies_or_logs)
+Z3.3 / Z3 test: without --measure no reply and no log line holds a timing or a clock reading. ... {"board_monotonic_s": 11913303.013904212, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.70885157585144e-05}
+{"board_monotonic_s": 11913303.014031157, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010029040277004242}
+{"board_monotonic_s": 11913303.014119228, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.810257375240326e-05}
+{"board_monotonic_s": 11913303.014202723, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.656775414943695e-05}
+{"board_monotonic_s": 11913303.014284512, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.612071931362152e-05}
+{"board_monotonic_s": 11913303.014366252, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.603131234645844e-05}
+{"board_monotonic_s": 11913303.014447894, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.640384137630463e-05}
+{"board_monotonic_s": 11913303.014529817, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.663853466510773e-05}
+{"board_monotonic_s": 11913303.014612747, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.724761962890625e-05}
+ok
+test_mixed_family_lanes_need_two_reads (test_module.EndToEnd.test_mixed_family_lanes_need_two_reads) ... {"board_monotonic_s": 11913303.042455835, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.529851377010345e-05}
+{"board_monotonic_s": 11913303.042581871, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010124221444129944}
+{"board_monotonic_s": 11913303.042670086, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.825717329978943e-05}
+{"board_monotonic_s": 11913303.042753767, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.665157318115234e-05}
+{"board_monotonic_s": 11913303.04283612, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.628463208675385e-05}
+{"board_monotonic_s": 11913303.042918364, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.653236389160156e-05}
+{"board_monotonic_s": 11913303.04300346, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.95908272266388e-05}
+{"board_monotonic_s": 11913303.043087244, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.739290595054626e-05}
+{"board_monotonic_s": 11913303.043170096, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.699988782405853e-05}
+{"board_monotonic_s": 11913303.051155284, "evaluations": 2, "event": "read", "index": 1, "of": 9, "seconds": 0.0001843385398387909}
+{"board_monotonic_s": 11913303.051335923, "evaluations": 4, "event": "read", "index": 2, "of": 9, "seconds": 0.0001531112939119339}
+{"board_monotonic_s": 11913303.051488092, "evaluations": 6, "event": "read", "index": 3, "of": 9, "seconds": 0.00014299526810646057}
+{"board_monotonic_s": 11913303.051636696, "evaluations": 8, "event": "read", "index": 4, "of": 9, "seconds": 0.00014177337288856506}
+{"board_monotonic_s": 11913303.051784487, "evaluations": 10, "event": "read", "index": 5, "of": 9, "seconds": 0.0001416131854057312}
+{"board_monotonic_s": 11913303.051931849, "evaluations": 12, "event": "read", "index": 6, "of": 9, "seconds": 0.00014160573482513428}
+{"board_monotonic_s": 11913303.052081477, "evaluations": 14, "event": "read", "index": 7, "of": 9, "seconds": 0.00014396943151950836}
+{"board_monotonic_s": 11913303.052229842, "evaluations": 16, "event": "read", "index": 8, "of": 9, "seconds": 0.00014209933578968048}
+{"board_monotonic_s": 11913303.052378245, "evaluations": 18, "event": "read", "index": 9, "of": 9, "seconds": 0.00014247559010982513}
+ok
+test_modified_enrollment_always_fails_and_stays_locked (test_module.EndToEnd.test_modified_enrollment_always_fails_and_stays_locked) ... {"board_monotonic_s": 11913303.06599859, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.593181312084198e-05}
+{"board_monotonic_s": 11913303.066134129, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010295957326889038}
+{"board_monotonic_s": 11913303.06624311, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 9.731389582157135e-05}
+{"board_monotonic_s": 11913303.066326492, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.625110447406769e-05}
+{"board_monotonic_s": 11913303.066408971, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.612258195877075e-05}
+{"board_monotonic_s": 11913303.066490164, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.542967796325684e-05}
+{"board_monotonic_s": 11913303.06657204, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.604248821735382e-05}
+{"board_monotonic_s": 11913303.06665414, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.661804556846619e-05}
+{"board_monotonic_s": 11913303.066736344, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.64206051826477e-05}
+ok
+test_random_stand_in_for_r_differs_between_attempts (test_module.EndToEnd.test_random_stand_in_for_r_differs_between_attempts) ... {"board_monotonic_s": 11913303.11259841, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.662285447120667e-05}
+{"board_monotonic_s": 11913303.11273824, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010375306010246277}
+{"board_monotonic_s": 11913303.112837408, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 8.684024214744568e-05}
+{"board_monotonic_s": 11913303.112921316, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.707253098487854e-05}
+{"board_monotonic_s": 11913303.113006536, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.89295881986618e-05}
+{"board_monotonic_s": 11913303.11308969, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.65770673751831e-05}
+{"board_monotonic_s": 11913303.113171997, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.67633318901062e-05}
+{"board_monotonic_s": 11913303.113254424, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.687509059906006e-05}
+{"board_monotonic_s": 11913303.11333705, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.695145905017853e-05}
+ok
+test_unlock_derive_lock_against_reference (test_module.EndToEnd.test_unlock_derive_lock_against_reference) ... {"board_monotonic_s": 11913303.131010408, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00010365061461925507}
+{"board_monotonic_s": 11913303.131127326, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 8.334405720233917e-05}
+{"board_monotonic_s": 11913303.131215403, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.777288556098938e-05}
+{"board_monotonic_s": 11913303.131298386, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.618032395839691e-05}
+{"board_monotonic_s": 11913303.13138056, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.628090679645538e-05}
+{"board_monotonic_s": 11913303.13146308, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.633864879608154e-05}
+{"board_monotonic_s": 11913303.131545024, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.630325853824615e-05}
+{"board_monotonic_s": 11913303.131627483, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.696077227592468e-05}
+{"board_monotonic_s": 11913303.13171003, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.66608864068985e-05}
+ok
+test_unsupported_requests (test_module.EndToEnd.test_unsupported_requests) ... {"board_monotonic_s": 11913303.152338734, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.536556899547577e-05}
+{"board_monotonic_s": 11913303.152458342, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 9.503960609436035e-05}
+{"board_monotonic_s": 11913303.152545668, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.779337465763092e-05}
+{"board_monotonic_s": 11913303.152629323, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.697939872741699e-05}
+{"board_monotonic_s": 11913303.152714448, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.926486432552338e-05}
+{"board_monotonic_s": 11913303.152796283, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.610395550727844e-05}
+{"board_monotonic_s": 11913303.152878016, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.64746218919754e-05}
+{"board_monotonic_s": 11913303.152960569, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.71842896938324e-05}
+{"board_monotonic_s": 11913303.153046116, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.935427129268646e-05}
+ok
+test_enrollment_matches_reference_formulas (test_module.EnrollmentValidation.test_enrollment_matches_reference_formulas) ... {"board_monotonic_s": 11913303.162594512, "evaluations": 2, "event": "read", "index": 1, "of": 9, "seconds": 0.0001816004514694214}
+{"board_monotonic_s": 11913303.16278808, "evaluations": 4, "event": "read", "index": 2, "of": 9, "seconds": 0.0001682024449110031}
+{"board_monotonic_s": 11913303.162938684, "evaluations": 6, "event": "read", "index": 3, "of": 9, "seconds": 0.0001404285430908203}
+{"board_monotonic_s": 11913303.163094424, "evaluations": 8, "event": "read", "index": 4, "of": 9, "seconds": 0.00014284439384937286}
+{"board_monotonic_s": 11913303.163241211, "evaluations": 10, "event": "read", "index": 5, "of": 9, "seconds": 0.00013969652354717255}
+{"board_monotonic_s": 11913303.163386581, "evaluations": 12, "event": "read", "index": 6, "of": 9, "seconds": 0.00013936497271060944}
+{"board_monotonic_s": 11913303.163533287, "evaluations": 14, "event": "read", "index": 7, "of": 9, "seconds": 0.00014132075011730194}
+{"board_monotonic_s": 11913303.163680028, "evaluations": 16, "event": "read", "index": 8, "of": 9, "seconds": 0.00014122016727924347}
+{"board_monotonic_s": 11913303.163826369, "evaluations": 18, "event": "read", "index": 9, "of": 9, "seconds": 0.0001406315714120865}
+ok
+test_good_file_round_trips (test_module.EnrollmentValidation.test_good_file_round_trips) ... {"board_monotonic_s": 11913303.169488618, "evaluations": 2, "event": "read", "index": 1, "of": 9, "seconds": 0.00017862394452095032}
+{"board_monotonic_s": 11913303.169664387, "evaluations": 4, "event": "read", "index": 2, "of": 9, "seconds": 0.00015236437320709229}
+{"board_monotonic_s": 11913303.169814823, "evaluations": 6, "event": "read", "index": 3, "of": 9, "seconds": 0.0001413784921169281}
+{"board_monotonic_s": 11913303.16996143, "evaluations": 8, "event": "read", "index": 4, "of": 9, "seconds": 0.00014036893844604492}
+{"board_monotonic_s": 11913303.170110963, "evaluations": 10, "event": "read", "index": 5, "of": 9, "seconds": 0.00014356523752212524}
+{"board_monotonic_s": 11913303.170257624, "evaluations": 12, "event": "read", "index": 6, "of": 9, "seconds": 0.00013987720012664795}
+{"board_monotonic_s": 11913303.170403931, "evaluations": 14, "event": "read", "index": 7, "of": 9, "seconds": 0.0001403801143169403}
+{"board_monotonic_s": 11913303.17054998, "evaluations": 16, "event": "read", "index": 8, "of": 9, "seconds": 0.0001406501978635788}
+{"board_monotonic_s": 11913303.170696352, "evaluations": 18, "event": "read", "index": 9, "of": 9, "seconds": 0.00014041177928447723}
+ok
+test_mutations_are_rejected (test_module.EnrollmentValidation.test_mutations_are_rejected) ... {"board_monotonic_s": 11913303.173220737, "evaluations": 2, "event": "read", "index": 1, "of": 9, "seconds": 0.00015325658023357391}
+{"board_monotonic_s": 11913303.17338695, "evaluations": 4, "event": "read", "index": 2, "of": 9, "seconds": 0.00014359690248966217}
+{"board_monotonic_s": 11913303.173536588, "evaluations": 6, "event": "read", "index": 3, "of": 9, "seconds": 0.00014073960483074188}
+{"board_monotonic_s": 11913303.17368259, "evaluations": 8, "event": "read", "index": 4, "of": 9, "seconds": 0.00013959407806396484}
+{"board_monotonic_s": 11913303.173827762, "evaluations": 10, "event": "read", "index": 5, "of": 9, "seconds": 0.00013926438987255096}
+{"board_monotonic_s": 11913303.173973408, "evaluations": 12, "event": "read", "index": 6, "of": 9, "seconds": 0.00013955682516098022}
+{"board_monotonic_s": 11913303.17412152, "evaluations": 14, "event": "read", "index": 7, "of": 9, "seconds": 0.00014255382120609283}
+{"board_monotonic_s": 11913303.174267823, "evaluations": 16, "event": "read", "index": 8, "of": 9, "seconds": 0.00014010444283485413}
+{"board_monotonic_s": 11913303.174413992, "evaluations": 18, "event": "read", "index": 9, "of": 9, "seconds": 0.0001400429755449295}
+ok
+test_overrun_is_answered_at_once_and_counted (test_module.FixedReplyTime.test_overrun_is_answered_at_once_and_counted) ... {"board_monotonic_s": 11913303.177177403, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 8.837133646011353e-05}
+{"board_monotonic_s": 11913303.177278612, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 8.148327469825745e-05}
+{"board_monotonic_s": 11913303.177365417, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.791630923748016e-05}
+{"board_monotonic_s": 11913303.177449817, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.711723446846008e-05}
+{"board_monotonic_s": 11913303.17753738, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.67093151807785e-05}
+{"board_monotonic_s": 11913303.177620292, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.666833698749542e-05}
+{"board_monotonic_s": 11913303.17770243, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.624365389347076e-05}
+{"board_monotonic_s": 11913303.17778562, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.697753608226776e-05}
+{"board_monotonic_s": 11913303.177868428, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.668137550354004e-05}
+ok
+test_success_and_failure_replies_arrive_at_t_fix (test_module.FixedReplyTime.test_success_and_failure_replies_arrive_at_t_fix) ... {"board_monotonic_s": 11913303.193038547, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.49520617723465e-05}
+{"board_monotonic_s": 11913303.1931423, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 8.14441591501236e-05}
+{"board_monotonic_s": 11913303.193235325, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.830560207366943e-05}
+{"board_monotonic_s": 11913303.193320133, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.654912769794464e-05}
+{"board_monotonic_s": 11913303.193403224, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.647275924682617e-05}
+{"board_monotonic_s": 11913303.193486368, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.686950266361237e-05}
+{"board_monotonic_s": 11913303.193567472, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.555447518825531e-05}
+{"board_monotonic_s": 11913303.193648065, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.530674338340759e-05}
+{"board_monotonic_s": 11913303.19372928, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.549114525318146e-05}
+ok
+test_without_t_fix_replies_go_out_at_once_and_bad_t_fix_is_refused (test_module.FixedReplyTime.test_without_t_fix_replies_go_out_at_once_and_bad_t_fix_is_refused) ... {"board_monotonic_s": 11913306.703007096, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00011008419096469879}
+{"board_monotonic_s": 11913306.70314437, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010513700544834137}
+{"board_monotonic_s": 11913306.703237627, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.862783968448639e-05}
+{"board_monotonic_s": 11913306.703323796, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.789209485054016e-05}
+{"board_monotonic_s": 11913306.703407504, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.73165374994278e-05}
+{"board_monotonic_s": 11913306.703491507, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.781386375427246e-05}
+{"board_monotonic_s": 11913306.703574108, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.685460150241852e-05}
+{"board_monotonic_s": 11913306.70365591, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.64746218919754e-05}
+{"board_monotonic_s": 11913306.703738203, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.656030356884003e-05}
+ok
+test_canary_and_foreign_content (test_module.SecretStore.test_canary_and_foreign_content) ... ok
+test_leftover_of_earlier_instance_is_erased (test_module.SecretStore.test_leftover_of_earlier_instance_is_erased) ... ok
+test_memory_store_is_subclass_with_page (test_module.SecretStore.test_memory_store_is_subclass_with_page) ... ok
+test_slots_and_erasure (test_module.SecretStore.test_slots_and_erasure) ... ok
+test_measure_off_by_default_replies_and_log_hold_no_timing (test_module.ServiceProcess.test_measure_off_by_default_replies_and_log_hold_no_timing)
+Z3.3 / Z3 test: started without --measure, no reply and no log line carries a timing. ... {"board_monotonic_s": 11913306.710893916, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.979493916034698e-05}
+{"board_monotonic_s": 11913306.711037396, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010919570922851562}
+{"board_monotonic_s": 11913306.711127335, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.85384327173233e-05}
+{"board_monotonic_s": 11913306.711212369, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.798522710800171e-05}
+{"board_monotonic_s": 11913306.7112959, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.74972140789032e-05}
+{"board_monotonic_s": 11913306.711379228, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.736869156360626e-05}
+{"board_monotonic_s": 11913306.711461404, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.663294672966003e-05}
+{"board_monotonic_s": 11913306.71154372, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.685646414756775e-05}
+{"board_monotonic_s": 11913306.711628124, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.876008749008179e-05}
+ok
+test_measure_puts_step_timings_in_successful_unlock_replies_only (test_module.ServiceProcess.test_measure_puts_step_timings_in_successful_unlock_replies_only) ... {"board_monotonic_s": 11913306.958130656, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00010236911475658417}
+{"board_monotonic_s": 11913306.958267111, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0001029185950756073}
+{"board_monotonic_s": 11913306.958376694, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 9.733065962791443e-05}
+{"board_monotonic_s": 11913306.95846095, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.687509059906006e-05}
+{"board_monotonic_s": 11913306.958543748, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.599964737892151e-05}
+{"board_monotonic_s": 11913306.958625644, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.599033415317535e-05}
+{"board_monotonic_s": 11913306.958706763, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.567927241325378e-05}
+{"board_monotonic_s": 11913306.958788889, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.683038711547852e-05}
+{"board_monotonic_s": 11913306.95887072, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.635727524757385e-05}
+ok
+test_t_fix_option_delays_unlock_replies_success_and_failure_alike (test_module.ServiceProcess.test_t_fix_option_delays_unlock_replies_success_and_failure_alike) ... {"board_monotonic_s": 11913307.082764298, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0001027919352054596}
+{"board_monotonic_s": 11913307.082897436, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010219588875770569}
+{"board_monotonic_s": 11913307.082984416, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.772073149681091e-05}
+{"board_monotonic_s": 11913307.08307402, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 8.261390030384064e-05}
+{"board_monotonic_s": 11913307.083157135, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.583945989608765e-05}
+{"board_monotonic_s": 11913307.083238492, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.574819028377533e-05}
+{"board_monotonic_s": 11913307.083320064, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.622502744197845e-05}
+{"board_monotonic_s": 11913307.083401345, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.579103112220764e-05}
+{"board_monotonic_s": 11913307.083482524, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.57407397031784e-05}
+ok
+{"board_monotonic_s": 11913308.523807237, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00010667182505130768}
+{"board_monotonic_s": 11913308.523944004, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00010335072875022888}
+{"board_monotonic_s": 11913308.524050592, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 9.43206250667572e-05}
+{"board_monotonic_s": 11913308.52414252, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.704459130764008e-05}
+{"board_monotonic_s": 11913308.524226077, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.680617272853851e-05}
+{"board_monotonic_s": 11913308.524308706, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.650069892406464e-05}
+{"board_monotonic_s": 11913308.52439012, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.604062557220459e-05}
+{"board_monotonic_s": 11913308.524472144, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.621385157108307e-05}
+{"board_monotonic_s": 11913308.524553295, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.578730583190918e-05}
+test_client_prints_the_board_reply_verbatim (test_module.Sockets.test_client_prints_the_board_reply_verbatim) ... ok
+test_client_refuses_bad_input_and_unreachable_board (test_module.Sockets.test_client_refuses_bad_input_and_unreachable_board) ... ok
+test_json_impostors_are_rejected (test_module.Sockets.test_json_impostors_are_rejected) ... ok
+test_overlong_line_and_idle_connection (test_module.Sockets.test_overlong_line_and_idle_connection) ... ok
+test_research_protocol_frames_are_all_rejected (test_module.Sockets.test_research_protocol_frames_are_all_rejected) ... ok
+test_several_requests_on_one_connection (test_module.Sockets.test_several_requests_on_one_connection) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 17.945s
+
+OK

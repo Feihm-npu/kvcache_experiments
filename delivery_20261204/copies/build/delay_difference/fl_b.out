@@ -1,0 +1,78 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Fri Dec  4 20:36:37 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source flag_test.tcl -notrace
+Command: open_checkpoint /tmp/opencode/c1/build/copy1/copy1_routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1568.031 ; gain = 0.000 ; free physical = 1897 ; free virtual = 22259
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1818.340 ; gain = 0.000 ; free physical = 1758 ; free virtual = 22120
+INFO: [Netlist 29-17] Analyzing 62 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 1897.121 ; gain = 1.000 ; free physical = 1653 ; free virtual = 22015
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2473.941 ; gain = 0.000 ; free physical = 1174 ; free virtual = 21537
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2473.941 ; gain = 0.000 ; free physical = 1166 ; free virtual = 21529
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2473.941 ; gain = 0.000 ; free physical = 1166 ; free virtual = 21529
+Read placeStorage: Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.1 . Memory (MB): peak = 2473.941 ; gain = 0.000 ; free physical = 1166 ; free virtual = 21529
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2473.941 ; gain = 0.000 ; free physical = 1166 ; free virtual = 21529
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2473.941 ; gain = 0.000 ; free physical = 1166 ; free virtual = 21529
+Read Physdb Files: Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.13 . Memory (MB): peak = 2473.941 ; gain = 0.000 ; free physical = 1166 ; free virtual = 21529
+Restored from archive | CPU: 0.180000 secs | Memory: 4.417099 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.17 ; elapsed = 00:00:00.15 . Memory (MB): peak = 2473.941 ; gain = 5.938 ; free physical = 1166 ; free virtual = 21529
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2473.941 ; gain = 0.000 ; free physical = 1166 ; free virtual = 21529
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2025.2 (64-bit) build 6299465
+WARNING: [Vivado 12-23575] Critical violations of the methodology design rules detected. Critical violations may contribute to timing failures or cause functional issues in hardware. Run report_methodology for more information.
+INFO: [Runs 36-643] Strategy 'Vivado Advanced Implementation Defaults' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Defaults' will be used instead
+INFO: [Runs 36-641] Report strategy 'Vivado Advanced Implementation Default Reports' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Default Reports' will be used instead
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 2481.879 ; gain = 913.848 ; free physical = 1165 ; free virtual = 21528
+CRITICAL WARNING: [Constraints 18-515] set_max_delay: Path segmentation by forcing 'system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/g_stage[10].u_bot_mux/O' to be timing startpoint.
+Resolution: Use valid startpoint to avoid path segmentation such as the clock pin of a register.
+CRITICAL WARNING: [Constraints 18-514] set_max_delay: Path segmentation by forcing 'system_i/puf_flam_top/inst/g_oi_apuf[0].u_oi_core/g_stage[11].u_bot_mux/I0' to be timing endpoint. There will be no hold timing paths to this pin unless set_min_delay is used to constrain the paths.
+Resolution: Use valid endpoint to avoid path segmentation such as the data pin of a register.
+FL copy before net#1 fixed=1: 0.746 0.746
+FL copy before net#2 fixed=1: 0.664 0.664
+FL copy before net#3 fixed=1: 0.563 0.563
+FL copy before net#4 fixed=1: 0.824 0.991
+FL copy before net#5 fixed=1: 1.009 0.971
+FL copy before net#6 fixed=1: 0.761 0.758
+FL copy before net#7 fixed=1: 0.966 0.777
+FL copy before net#8 fixed=1: 1.137 0.997
+FL copy before net#9 fixed=1: 0.988 0.838
+FL copy before net#10 fixed=1: 0.675 2.024 2.024 1.697 1.697 1.727 1.727 1.909 1.909
+FL copy before net#11 fixed=1: 0.805 0.626
+FL copy moved nets 529; fixed among them: 525
+FL copy after-clearing-fixed net#1: 0.746 0.746
+FL copy after-clearing-fixed net#2: 0.664 0.664
+FL copy after-clearing-fixed net#3: 0.563 0.563
+FL copy after-clearing-fixed net#4: 0.824 0.991
+FL copy after-clearing-fixed net#5: 1.009 0.971
+FL copy after-clearing-fixed net#6: 0.761 0.758
+FL copy after-clearing-fixed net#7: 0.966 0.777
+FL copy after-clearing-fixed net#8: 1.137 0.997
+FL copy after-clearing-fixed net#9: 0.988 0.838
+FL copy after-clearing-fixed net#10: 0.675 2.024 2.024 1.697 1.697 1.727 1.727 1.909 1.909
+FL copy after-clearing-fixed net#11: 0.805 0.626
+FL-END
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  4 20:36:46 2026...
+vivado exit=0

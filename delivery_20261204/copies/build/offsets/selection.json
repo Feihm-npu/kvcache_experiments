@@ -1,0 +1,306 @@
+{
+  "copies": [
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 50,
+      "name": "copy1",
+      "net_rows": 26,
+      "race_change_max_abs_ps": 232.0,
+      "skew_nets": 1
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": -15,
+      "name": "copy2",
+      "net_rows": 48,
+      "race_change_max_abs_ps": 89.0,
+      "skew_nets": 11
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 60,
+      "name": "copy3",
+      "net_rows": 66,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    }
+  ],
+  "ranked_offsets": [
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 50,
+      "name": "copy1",
+      "net_rows": 26,
+      "race_change_max_abs_ps": 232.0,
+      "skew_nets": 1
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": -15,
+      "name": "copy2",
+      "net_rows": 48,
+      "race_change_max_abs_ps": 89.0,
+      "skew_nets": 11
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 60,
+      "name": "copy3",
+      "net_rows": 66,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 37,
+      "name": "c37",
+      "net_rows": 66,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 35,
+      "name": "c35",
+      "net_rows": 66,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 38,
+      "name": "c38",
+      "net_rows": 69,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 39,
+      "name": "c39",
+      "net_rows": 77,
+      "race_change_max_abs_ps": 153.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 41,
+      "name": "c41",
+      "net_rows": 81,
+      "race_change_max_abs_ps": 182.0,
+      "skew_nets": 14
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 42,
+      "name": "c42",
+      "net_rows": 82,
+      "race_change_max_abs_ps": 182.0,
+      "skew_nets": 15
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 44,
+      "name": "c44",
+      "net_rows": 83,
+      "race_change_max_abs_ps": 207.0,
+      "skew_nets": 14
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 45,
+      "name": "c45",
+      "net_rows": 84,
+      "race_change_max_abs_ps": 177.0,
+      "skew_nets": 15
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 43,
+      "name": "c43",
+      "net_rows": 86,
+      "race_change_max_abs_ps": 182.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 48,
+      "name": "c48",
+      "net_rows": 86,
+      "race_change_max_abs_ps": 134.0,
+      "skew_nets": 13
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 47,
+      "name": "c47",
+      "net_rows": 89,
+      "race_change_max_abs_ps": 174.0,
+      "skew_nets": 16
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 57,
+      "name": "c57",
+      "net_rows": 93,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 15
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 54,
+      "name": "c54",
+      "net_rows": 120,
+      "race_change_max_abs_ps": 331.0,
+      "skew_nets": 16
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 51,
+      "name": "c51",
+      "net_rows": 121,
+      "race_change_max_abs_ps": 128.0,
+      "skew_nets": 17
+    },
+    {
+      "arcs": 0,
+      "checks": 2,
+      "dY": 52,
+      "name": "c52",
+      "net_rows": 144,
+      "race_change_max_abs_ps": 207.0,
+      "skew_nets": 17
+    },
+    {
+      "arcs": 8,
+      "checks": 2,
+      "dY": 36,
+      "name": "c36",
+      "net_rows": 66,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 8,
+      "checks": 2,
+      "dY": 34,
+      "name": "c34",
+      "net_rows": 66,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 8,
+      "checks": 2,
+      "dY": 49,
+      "name": "c49",
+      "net_rows": 70,
+      "race_change_max_abs_ps": 240.0,
+      "skew_nets": 8
+    },
+    {
+      "arcs": 8,
+      "checks": 2,
+      "dY": 58,
+      "name": "c58",
+      "net_rows": 71,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 8,
+      "checks": 2,
+      "dY": 53,
+      "name": "c53",
+      "net_rows": 106,
+      "race_change_max_abs_ps": 204.0,
+      "skew_nets": 15
+    },
+    {
+      "arcs": 8,
+      "checks": 2,
+      "dY": 55,
+      "name": "c55",
+      "net_rows": 118,
+      "race_change_max_abs_ps": 115.0,
+      "skew_nets": 14
+    },
+    {
+      "arcs": 8,
+      "checks": 2,
+      "dY": 56,
+      "name": "c56",
+      "net_rows": 121,
+      "race_change_max_abs_ps": 294.0,
+      "skew_nets": 17
+    },
+    {
+      "arcs": 16,
+      "checks": 2,
+      "dY": 61,
+      "name": "c61",
+      "net_rows": 66,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 16,
+      "checks": 2,
+      "dY": 40,
+      "name": "c40",
+      "net_rows": 81,
+      "race_change_max_abs_ps": 183.0,
+      "skew_nets": 14
+    },
+    {
+      "arcs": 32,
+      "checks": 2,
+      "dY": 62,
+      "name": "c62",
+      "net_rows": 66,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 40,
+      "checks": 2,
+      "dY": 59,
+      "name": "c59",
+      "net_rows": 66,
+      "race_change_max_abs_ps": 181.0,
+      "skew_nets": 12
+    },
+    {
+      "arcs": 40,
+      "checks": 2,
+      "dY": 46,
+      "name": "c46",
+      "net_rows": 86,
+      "race_change_max_abs_ps": 156.0,
+      "skew_nets": 13
+    }
+  ],
+  "requirement": "C1.5",
+  "rule": "the three legal offsets whose delay tables differ least from the original design, ranked by the input -> output cell-arc rows that differ, then the net-delay rows that differ, then the nets with a change of skew, then the timing-check rows that differ, then the distance from dY = +50",
+  "schema": "req_1126.copies.selection/1"
+}

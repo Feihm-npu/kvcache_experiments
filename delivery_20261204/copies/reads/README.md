@@ -1,0 +1,1 @@
+# C2：没有采集。板 1 在本批期间断电（2026-11-30 15:49:52 起网口无链路）。板子加电后由 zybo/tools/req1126_board.py --steps c2 采集：冻结 bitstream 对 K 读 9 遍，每个副本对 K 读 9 遍、对挑战集 X 每条读 1 遍，只输出 apuf_lanes；读完后重新加载冻结 bitstream。状态见 requirements_status.json 的 C2。

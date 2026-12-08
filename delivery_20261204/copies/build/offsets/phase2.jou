@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Dec  8 10:49:54 2026
+# Process ID         : 1733876
+# Current directory  : /tmp/opencode/c1/offset
+# Command line       : vivado -mode batch -notrace -log phase2.log -journal phase2.jou -source phase2_wires.tcl -tclargs /home/fei-zl-share/fei_space/puf_exp/fpga/build_ff/puf_variants/puf_variants.runs/impl_1/system_wrapper_routed.dcp /tmp/opencode/c1/offset/moved_nodes.tsv /tmp/opencode/c1/offset/phase1_dy.txt /tmp/opencode/c1/offset/phase2_wires.tsv
+# Log file           : /tmp/opencode/c1/offset/phase2.log
+# Journal file       : /tmp/opencode/c1/offset/phase2.jou
+# Running On         : fei-zl-share-Z790-AORUS-ELITE-AX-ICE
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-14900K
+# CPU Frequency      : 3799.260 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 33449 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 42039 MB
+# Available Virtual  : 23436 MB
+#-----------------------------------------------------------
+source phase2_wires.tcl -notrace

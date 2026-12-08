@@ -1,0 +1,20 @@
+DM-BEGIN copy
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Fri Dec  4 20:30:13 2026
+| Host         : fei-zl-share-Z790-AORUS-ELITE-AX-ICE running 64-bit Ubuntu 24.04.4 LTS
+| Command      : report_delay_model -all -return_string
+| Design       : system_wrapper
+| Device       : 7z010-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Delay Model Report
+
+  Interconnect Delay                         :  actual
+  Cell Delay                                 :  actual
+  Config Delay                               :  slice
+
+

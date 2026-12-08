@@ -1,0 +1,8 @@
+[2026-12-08T11:47:13] tables for c60 from /tmp/opencode/c1/build/cand/dy_60/c60_routed.dcp
+[2026-12-08T11:47:20] checkpoint opened: checkpoint_c60_routed
+[2026-12-08T11:47:20] cells 534, nets 529
+[2026-12-08T11:47:21] routing nodes: 3141
+[2026-12-08T11:47:21] node tiles: 190
+[2026-12-08T11:47:22] net delay rows: 1049 (no path found: 4)
+[2026-12-08T11:47:22] cell arc rows: 1596
+[2026-12-08T11:47:24] C1-EXTRACT-DONE

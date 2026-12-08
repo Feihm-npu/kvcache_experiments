@@ -1,0 +1,28 @@
+[2026-12-08T11:45:01] C1 copy c60: dcp=/home/fei-zl-share/fei_space/puf_exp/fpga/build_ff/puf_variants/puf_variants.runs/impl_1/system_wrapper_routed.dcp outdir=/tmp/opencode/c1/build/cand/dy_60 DY=60
+[2026-12-08T11:45:01] Vivado Vivado v2025.2 (64-bit)
+SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+Tool Version Limit: 2025.11
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+
+[2026-12-08T11:45:10] checkpoint opened: checkpoint_system_wrapper_routed part=xc7z010clg400-1
+[2026-12-08T11:45:10] moved cells: 532 lane cells + launch register + launch LUT = 534; moved nets: 528 lane nets + 1 launch net = 529
+[2026-12-08T11:45:11] original: cells=534 nets=529 routing nodes=3141
+[2026-12-08T11:46:09] offset (0,+60): sites checked 534, routing nodes checked 3141, problems 0; distinct original tiles 190
+[2026-12-08T11:46:09] unrouted
+[2026-12-08T11:46:09] unplaced
+[2026-12-08T11:46:12] moved 534 cells (LUT pin mappings locked on 529), failures 0
+[2026-12-08T11:46:16] re-applied the original route strings on 529 nets, failures 0, status differs from the original: 0
+[2026-12-08T11:46:33] place_design done
+[2026-12-08T11:46:43] route_design done
+[2026-12-08T11:46:43] cells verified (mismatches): 0
+[2026-12-08T11:46:44] nets verified (mismatches): 0; fixed-route flags lost on nets that have routing: 0; routing nodes now: 3141 (original 3141)
+[2026-12-08T11:46:44] copy slices 100, original slices 100, overlap 0, foreign cells inside copy slices 0
+[2026-12-08T11:46:45] nets not fully routed in the whole design: 0
+[2026-12-08T11:46:45] VERIFY PASS
+[2026-12-08T11:47:09] bitstream written: /tmp/opencode/c1/build/cand/dy_60/c60.bit
+[2026-12-08T11:47:10] checkpoint written
+[2026-12-08T11:47:10] C1 total time 129 s
+[2026-12-08T11:47:10] C1-BUILD-DONE

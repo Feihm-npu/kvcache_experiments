@@ -1,0 +1,186 @@
+{
+  "copies": {
+    "copy1": {
+      "bitstream": {
+        "bytes": 2083866,
+        "config_data_bytes": 2083740,
+        "config_data_sha256": "04f0ebf808594c98baf3044a425bd729ffd83aa8570eb50f30e975ae99be2c0e",
+        "file": "copy1/copy1.bit",
+        "header": {
+          "date": "2026/12/04",
+          "design": "system_wrapper;UserID=0XFFFFFFFF;Version=2025.2;SW_CRC=98f4c823",
+          "part": "7z010clg400",
+          "time": "19:39:41"
+        },
+        "sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8"
+      },
+      "build_checks": {
+        "all_nets_routed": true,
+        "bitstream_written": true,
+        "cells_mismatches_0": true,
+        "nets_mismatches_0": true,
+        "no_slice_overlap": true,
+        "verify_pass": true
+      },
+      "build_log": "copy1/build_log.txt",
+      "comparison_with_original": {
+        "cell_delay_rows_input_to_output_differ": 0,
+        "cell_delay_rows_timing_checks_differ": 2,
+        "cells_nets_nodes_tiles_differ": 0,
+        "net_delay_max_abs_difference_ns": 0.241,
+        "net_delay_nets_differ": 10,
+        "net_delay_rows_differ": 26
+      },
+      "delay_tables": [
+        "tables/copy1/copy1_net_delays.tsv",
+        "tables/copy1/copy1_cell_delays.tsv"
+      ],
+      "offset": {
+        "dX": 0,
+        "dY": 50
+      },
+      "routed_checkpoint": {
+        "file": "copy1/copy1_routed.dcp",
+        "sha256": "5c3acce408cc501d0cc1a537ae8503febaee58d70185b7bd6fcc9273e8e5e035"
+      },
+      "routing_tables": [
+        "tables/copy1/copy1_nets.tsv",
+        "tables/copy1/copy1_nodes.tsv",
+        "tables/copy1/copy1_tiles.tsv"
+      ],
+      "unit_location_table": "tables/copy1/copy1_cells.tsv"
+    },
+    "copy2": {
+      "bitstream": {
+        "bytes": 2083866,
+        "config_data_bytes": 2083740,
+        "config_data_sha256": "40b3df51845c978bdcd95e5f66de8a55d640f5c70e6659a93a120d0cd459ff9c",
+        "file": "copy2/copy2.bit",
+        "header": {
+          "date": "2026/12/08",
+          "design": "system_wrapper;UserID=0XFFFFFFFF;Version=2025.2;SW_CRC=3e09ce2a",
+          "part": "7z010clg400",
+          "time": "11:20:58"
+        },
+        "sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5"
+      },
+      "build_checks": {
+        "all_nets_routed": true,
+        "bitstream_written": true,
+        "cells_mismatches_0": true,
+        "nets_mismatches_0": true,
+        "no_slice_overlap": true,
+        "verify_pass": true
+      },
+      "build_log": "copy2/build_log.txt",
+      "comparison_with_original": {
+        "cell_delay_rows_input_to_output_differ": 0,
+        "cell_delay_rows_timing_checks_differ": 2,
+        "cells_nets_nodes_tiles_differ": 0,
+        "net_delay_max_abs_difference_ns": 0.08600000000000008,
+        "net_delay_nets_differ": 23,
+        "net_delay_rows_differ": 48
+      },
+      "delay_tables": [
+        "tables/copy2/copy2_net_delays.tsv",
+        "tables/copy2/copy2_cell_delays.tsv"
+      ],
+      "offset": {
+        "dX": 0,
+        "dY": -15
+      },
+      "routed_checkpoint": {
+        "file": "copy2/copy2_routed.dcp",
+        "sha256": "9ff6b96da2f294c7e0c3854b9de16394aa614d8f9b61c88c38f3091d24602c66"
+      },
+      "routing_tables": [
+        "tables/copy2/copy2_nets.tsv",
+        "tables/copy2/copy2_nodes.tsv",
+        "tables/copy2/copy2_tiles.tsv"
+      ],
+      "unit_location_table": "tables/copy2/copy2_cells.tsv"
+    },
+    "copy3": {
+      "bitstream": {
+        "bytes": 2083866,
+        "config_data_bytes": 2083740,
+        "config_data_sha256": "52cb2ae622ac1bb1a8229c2ff7eca54498e4aa6df95139c6d5663e3f570540b8",
+        "file": "copy3/copy3.bit",
+        "header": {
+          "date": "2026/12/08",
+          "design": "system_wrapper;UserID=0XFFFFFFFF;Version=2025.2;SW_CRC=6d9004c4",
+          "part": "7z010clg400",
+          "time": "11:47:09"
+        },
+        "sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6"
+      },
+      "build_checks": {
+        "all_nets_routed": true,
+        "bitstream_written": true,
+        "cells_mismatches_0": true,
+        "nets_mismatches_0": true,
+        "no_slice_overlap": true,
+        "verify_pass": true
+      },
+      "build_log": "copy3/build_log.txt",
+      "comparison_with_original": {
+        "cell_delay_rows_input_to_output_differ": 0,
+        "cell_delay_rows_timing_checks_differ": 2,
+        "cells_nets_nodes_tiles_differ": 0,
+        "net_delay_max_abs_difference_ns": 0.241,
+        "net_delay_nets_differ": 32,
+        "net_delay_rows_differ": 66
+      },
+      "delay_tables": [
+        "tables/copy3/copy3_net_delays.tsv",
+        "tables/copy3/copy3_cell_delays.tsv"
+      ],
+      "offset": {
+        "dX": 0,
+        "dY": 60
+      },
+      "routed_checkpoint": {
+        "file": "copy3/copy3_routed.dcp",
+        "sha256": "44d12b211a79ae2822dd9b2737c4636f30cd6ce24974f956c3acc622eff6e4a8"
+      },
+      "routing_tables": [
+        "tables/copy3/copy3_nets.tsv",
+        "tables/copy3/copy3_nodes.tsv",
+        "tables/copy3/copy3_tiles.tsv"
+      ],
+      "unit_location_table": "tables/copy3/copy3_cells.tsv"
+    }
+  },
+  "moved_set": {
+    "cells": 534,
+    "description": "the four g_oi_apuf[j].u_oi_core (u_launch_top, u_launch_bot, the 64 u_top_mux and u_bot_mux stages, top_p_inst, bot_p_inst, q_reg), the top-level oi_launch_r_reg and its ninth load oi_launch_r_i_1; the nets top_p, bot_p, top_final, bot_final and the launch net oi_launch_r_reg_n_0",
+    "nets": 529,
+    "routing_nodes": 3141,
+    "routing_tiles": 190
+  },
+  "offset_scan": {
+    "file": "offsets/build_scan.json",
+    "legal_offsets": 30,
+    "rule_for_the_copies": "the three legal offsets whose delay tables differ least from the original design, ranked by the input -> output cell-arc rows that differ, then the net-delay rows that differ, then the nets with a change of skew, then the timing-check rows that differ, then the distance from dY = +50",
+    "selection": "offsets/selection.json"
+  },
+  "original": {
+    "bitstream": {
+      "config_data_sha256": "40d3278c02a49e490fe68d6e2d551dc6e1c33e46d0d909bd494d469541d7f83c",
+      "file": "zybo/module/frozen/system_wrapper_apuf_ff_20260917.bit",
+      "sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd"
+    },
+    "delay_tables": [
+      "tables/orig/orig_net_delays.tsv",
+      "tables/orig/orig_cell_delays.tsv"
+    ],
+    "routing_tables": [
+      "tables/orig/orig_nets.tsv",
+      "tables/orig/orig_nodes.tsv",
+      "tables/orig/orig_tiles.tsv"
+    ],
+    "unit_location_table": "tables/orig/orig_cells.tsv"
+  },
+  "requirement": "C1",
+  "schema": "req_1126.copies.copies/1"
+}

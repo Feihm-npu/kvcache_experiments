@@ -1,0 +1,7 @@
+[2026-12-04T19:55:53] tables for copy1 from /tmp/opencode/c1/build/copy1/copy1_routed.dcp
+[2026-12-04T19:56:00] checkpoint opened: checkpoint_copy1_routed
+[2026-12-04T19:56:00] cells 534, nets 529
+[2026-12-04T19:56:01] routing nodes: 3141
+[2026-12-04T20:10:28] net delay rows: 1049 (no path found: 4)
+[2026-12-04T20:10:28] cell arc rows: 1596
+[2026-12-04T20:10:29] C1-EXTRACT-DONE

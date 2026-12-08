@@ -1,0 +1,326 @@
+{
+  "constant_cells_without_loc": 4,
+  "criteria": [
+    "(a) every moved cell's site exists at the offset with the same site type and tile type",
+    "(b) every tile carrying a routing node of a moved net exists at the offset with the same tile type",
+    "(c) no slice of the copy is one of the original slices"
+  ],
+  "device_slice_grid": {
+    "slice_X": [
+      0,
+      43
+    ],
+    "slice_Y": [
+      0,
+      99
+    ],
+    "slices": 4400
+  },
+  "inputs": "export of the 0917 routed checkpoint (export_sites.tcl): slices.tsv, tiles_all.tsv, moved_cells.tsv, moved_nodes.tsv",
+  "legal_offsets": [
+    {
+      "dX": 0,
+      "dY": -15
+    },
+    {
+      "dX": 0,
+      "dY": 15
+    },
+    {
+      "dX": 0,
+      "dY": 17
+    },
+    {
+      "dX": 0,
+      "dY": 18
+    },
+    {
+      "dX": 0,
+      "dY": 19
+    },
+    {
+      "dX": 0,
+      "dY": 20
+    },
+    {
+      "dX": 0,
+      "dY": 21
+    },
+    {
+      "dX": 0,
+      "dY": 22
+    },
+    {
+      "dX": 0,
+      "dY": 23
+    },
+    {
+      "dX": 0,
+      "dY": 24
+    },
+    {
+      "dX": 0,
+      "dY": 25
+    },
+    {
+      "dX": 0,
+      "dY": 26
+    },
+    {
+      "dX": 0,
+      "dY": 27
+    },
+    {
+      "dX": 0,
+      "dY": 28
+    },
+    {
+      "dX": 0,
+      "dY": 29
+    },
+    {
+      "dX": 0,
+      "dY": 30
+    },
+    {
+      "dX": 0,
+      "dY": 31
+    },
+    {
+      "dX": 0,
+      "dY": 32
+    },
+    {
+      "dX": 0,
+      "dY": 33
+    },
+    {
+      "dX": 0,
+      "dY": 34
+    },
+    {
+      "dX": 0,
+      "dY": 35
+    },
+    {
+      "dX": 0,
+      "dY": 36
+    },
+    {
+      "dX": 0,
+      "dY": 37
+    },
+    {
+      "dX": 0,
+      "dY": 38
+    },
+    {
+      "dX": 0,
+      "dY": 39
+    },
+    {
+      "dX": 0,
+      "dY": 40
+    },
+    {
+      "dX": 0,
+      "dY": 41
+    },
+    {
+      "dX": 0,
+      "dY": 42
+    },
+    {
+      "dX": 0,
+      "dY": 43
+    },
+    {
+      "dX": 0,
+      "dY": 44
+    },
+    {
+      "dX": 0,
+      "dY": 45
+    },
+    {
+      "dX": 0,
+      "dY": 46
+    },
+    {
+      "dX": 0,
+      "dY": 47
+    },
+    {
+      "dX": 0,
+      "dY": 48
+    },
+    {
+      "dX": 0,
+      "dY": 49
+    },
+    {
+      "dX": 0,
+      "dY": 50
+    },
+    {
+      "dX": 0,
+      "dY": 51
+    },
+    {
+      "dX": 0,
+      "dY": 52
+    },
+    {
+      "dX": 0,
+      "dY": 53
+    },
+    {
+      "dX": 0,
+      "dY": 54
+    },
+    {
+      "dX": 0,
+      "dY": 55
+    },
+    {
+      "dX": 0,
+      "dY": 56
+    },
+    {
+      "dX": 0,
+      "dY": 57
+    },
+    {
+      "dX": 0,
+      "dY": 58
+    },
+    {
+      "dX": 0,
+      "dY": 59
+    },
+    {
+      "dX": 0,
+      "dY": 60
+    },
+    {
+      "dX": 0,
+      "dY": 61
+    },
+    {
+      "dX": 0,
+      "dY": 62
+    }
+  ],
+  "moved_cells_footprint": {
+    "slice_X": [
+      0,
+      31
+    ],
+    "slice_Y": [
+      17,
+      37
+    ],
+    "slices": 100
+  },
+  "moved_cells_placed": 534,
+  "note": "Phase 1 is on site and tile types only. For every surviving offset phase 2 checks in Vivado that each routing wire exists in the translated tile and that the cells can be placed with their BELs and locked pins; the build of the copy is the final proof.",
+  "offset_ranges": {
+    "dX": [
+      -31,
+      43
+    ],
+    "dY": [
+      -37,
+      82
+    ]
+  },
+  "offsets_scanned": 9000,
+  "rejected_offsets": {
+    "closest_rejections": [
+      {
+        "cell_sites": 0,
+        "dX": 0,
+        "dY": -16,
+        "problems": 1,
+        "routing_tiles": 0,
+        "slice_overlap": 1
+      },
+      {
+        "cell_sites": 0,
+        "dX": 0,
+        "dY": -14,
+        "problems": 1,
+        "routing_tiles": 0,
+        "slice_overlap": 1
+      },
+      {
+        "cell_sites": 0,
+        "dX": 0,
+        "dY": 14,
+        "problems": 1,
+        "routing_tiles": 0,
+        "slice_overlap": 1
+      },
+      {
+        "cell_sites": 0,
+        "dX": 0,
+        "dY": 16,
+        "problems": 1,
+        "routing_tiles": 0,
+        "slice_overlap": 1
+      },
+      {
+        "cell_sites": 0,
+        "dX": 0,
+        "dY": -17,
+        "problems": 2,
+        "routing_tiles": 2,
+        "slice_overlap": 0
+      },
+      {
+        "cell_sites": 0,
+        "dX": 0,
+        "dY": -13,
+        "problems": 2,
+        "routing_tiles": 0,
+        "slice_overlap": 2
+      },
+      {
+        "cell_sites": 0,
+        "dX": 0,
+        "dY": -12,
+        "problems": 2,
+        "routing_tiles": 0,
+        "slice_overlap": 2
+      },
+      {
+        "cell_sites": 0,
+        "dX": 0,
+        "dY": 12,
+        "problems": 2,
+        "routing_tiles": 0,
+        "slice_overlap": 2
+      }
+    ],
+    "count": 8952,
+    "first_failing_criterion": {
+      "routing tile type differs": 1,
+      "site or tile type differs": 8920,
+      "slice overlap": 31
+    }
+  },
+  "requirement": "C1.2/C1.3",
+  "routing": {
+    "nodes": 3141,
+    "tiles": 190,
+    "tiles_by_type": {
+      "CLBLL_L": 6,
+      "CLBLL_R": 15,
+      "CLBLM_L": 26,
+      "CLBLM_R": 17,
+      "INT_L": 68,
+      "INT_R": 58
+    }
+  },
+  "schema": "req_1126.copies.offset_scan/1"
+}

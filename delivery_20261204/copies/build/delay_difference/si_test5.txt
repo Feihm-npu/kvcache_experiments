@@ -1,0 +1,50 @@
+SI5 orig as-routed net#1: 0.987 0.987
+SI5 orig as-routed net#2: 0.780 0.780
+SI5 orig as-routed net#3: 0.688 0.688
+SI5 orig as-routed net#4: 0.942 1.109
+SI5 orig as-routed net#5: 1.130 1.099
+SI5 orig as-routed net#6: 0.888 0.885
+SI5 orig as-routed net#7: 1.082 0.893
+SI5 orig as-routed net#8: 1.253 1.113
+SI5 orig as-routed net#9: 1.106 0.956
+SI5 orig as-routed net#10: 0.675 2.141 2.141 1.814 1.814 1.844 1.844 2.026 2.026
+SI5 orig as-routed net#11: 0.805 0.626
+SI5 orig as-routed net#12: 0.977 0.977
+SI5 orig reopened-others-unrouted net#1: 0.987 0.987
+SI5 orig reopened-others-unrouted net#2: 0.780 0.780
+SI5 orig reopened-others-unrouted net#3: 0.688 0.688
+SI5 orig reopened-others-unrouted net#4: 0.942 1.109
+SI5 orig reopened-others-unrouted net#5: 1.130 1.099
+SI5 orig reopened-others-unrouted net#6: 0.888 0.885
+SI5 orig reopened-others-unrouted net#7: 1.082 0.893
+SI5 orig reopened-others-unrouted net#8: 1.253 1.113
+SI5 orig reopened-others-unrouted net#9: 1.106 0.956
+SI5 orig reopened-others-unrouted net#10: 0.675 2.141 2.141 1.814 1.814 1.844 1.844 2.026 2.026
+SI5 orig reopened-others-unrouted net#11: 0.805 0.626
+SI5 orig reopened-others-unrouted net#12: 0.977 0.977
+SI5-END
+SI5 copy as-routed net#1: 0.746 0.746
+SI5 copy as-routed net#2: 0.664 0.664
+SI5 copy as-routed net#3: 0.563 0.563
+SI5 copy as-routed net#4: 0.824 0.991
+SI5 copy as-routed net#5: 1.009 0.971
+SI5 copy as-routed net#6: 0.761 0.758
+SI5 copy as-routed net#7: 0.966 0.777
+SI5 copy as-routed net#8: 1.137 0.997
+SI5 copy as-routed net#9: 0.988 0.838
+SI5 copy as-routed net#10: 0.675 2.024 2.024 1.697 1.697 1.727 1.727 1.909 1.909
+SI5 copy as-routed net#11: 0.805 0.626
+SI5 copy as-routed net#12: 0.977 0.977
+SI5 copy reopened-others-unrouted net#1: 0.746 0.746
+SI5 copy reopened-others-unrouted net#2: 0.664 0.664
+SI5 copy reopened-others-unrouted net#3: 0.563 0.563
+SI5 copy reopened-others-unrouted net#4: 0.824 0.991
+SI5 copy reopened-others-unrouted net#5: 1.009 0.971
+SI5 copy reopened-others-unrouted net#6: 0.761 0.758
+SI5 copy reopened-others-unrouted net#7: 0.966 0.777
+SI5 copy reopened-others-unrouted net#8: 1.137 0.997
+SI5 copy reopened-others-unrouted net#9: 0.988 0.838
+SI5 copy reopened-others-unrouted net#10: 0.675 2.024 2.024 1.697 1.697 1.727 1.727 1.909 1.909
+SI5 copy reopened-others-unrouted net#11: 0.805 0.626
+SI5 copy reopened-others-unrouted net#12: 0.977 0.977
+SI5-END

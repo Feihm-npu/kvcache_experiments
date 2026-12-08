@@ -1,0 +1,102 @@
+# PC test run of zybo/tools/z6_z7_board.py against the real deployment image with the simulated PUF on loopback (no hardware): python3 -m unittest -v test_z6_z7_board
+test_z6_refuses_to_overwrite (test_z6_z7_board.Z6Z7.test_z6_refuses_to_overwrite) ... {"board_monotonic_s": 11911206.39050929, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00015922635793685913}
+{"board_monotonic_s": 11911206.390672382, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00012899935245513916}
+{"board_monotonic_s": 11911206.390810832, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0001233331859111786}
+{"board_monotonic_s": 11911206.390941888, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.00012022815644741058}
+{"board_monotonic_s": 11911206.391075363, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.00012360326945781708}
+{"board_monotonic_s": 11911206.391204774, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.00011944398283958435}
+{"board_monotonic_s": 11911206.391330833, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.00011776760220527649}
+{"board_monotonic_s": 11911206.391457813, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.00011838413774967194}
+{"board_monotonic_s": 11911206.391584663, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.00011865049600601196}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/z6_z7_board.py:159: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpnx9hmhbo/z6_measure.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": True, "log": "z6_measure"}], c, t_fix)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+{"board_monotonic_s": 11911217.456842104, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.781122207641602e-05}
+{"board_monotonic_s": 11911217.456957096, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 8.125044405460358e-05}
+{"board_monotonic_s": 11911217.457052045, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 8.483976125717163e-05}
+{"board_monotonic_s": 11911217.457138272, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.716566324234009e-05}
+{"board_monotonic_s": 11911217.457222903, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.806345820426941e-05}
+{"board_monotonic_s": 11911217.457306156, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.739849388599396e-05}
+{"board_monotonic_s": 11911217.457388368, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.67689198255539e-05}
+{"board_monotonic_s": 11911217.45746986, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.611699402332306e-05}
+{"board_monotonic_s": 11911217.457553128, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.751397788524628e-05}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/test_z6_z7_board.py:58: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpt5v4y080/z6_owner.log'>
+  log = open(str(d / (s["log"] + ".log")), "wb")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/z6_z7_board.py:185: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpt5v4y080/z6_modified.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": False, "log": "z6_owner"},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+{"board_monotonic_s": 11911238.741608309, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00010558776557445526}
+{"board_monotonic_s": 11911238.741729287, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 8.916668593883514e-05}
+{"board_monotonic_s": 11911238.74182841, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 8.887238800525665e-05}
+{"board_monotonic_s": 11911238.741912492, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.706508040428162e-05}
+{"board_monotonic_s": 11911238.741994845, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.630325853824615e-05}
+{"board_monotonic_s": 11911238.742168617, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 8.825212717056274e-05}
+{"board_monotonic_s": 11911238.74225616, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.795356214046478e-05}
+{"board_monotonic_s": 11911238.742338331, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.644109427928925e-05}
+{"board_monotonic_s": 11911238.742423816, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.934309542179108e-05}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/z6_z7_board.py:159: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp8iuv_5q4/z6_measure.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": True, "log": "z6_measure"}], c, t_fix)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+{"board_monotonic_s": 11911249.87499596, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0001595970243215561}
+{"board_monotonic_s": 11911249.875149652, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 9.671039879322052e-05}
+{"board_monotonic_s": 11911249.875242148, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 8.012540638446808e-05}
+{"board_monotonic_s": 11911249.87532848, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.873214781284332e-05}
+{"board_monotonic_s": 11911249.875412567, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.753632962703705e-05}
+{"board_monotonic_s": 11911249.87549561, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.663480937480927e-05}
+{"board_monotonic_s": 11911249.875578156, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.67093151807785e-05}
+{"board_monotonic_s": 11911249.87566052, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.672235369682312e-05}
+{"board_monotonic_s": 11911249.875743467, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.708370685577393e-05}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/test_z6_z7_board.py:58: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpfa_yn0zz/z6_owner.log'>
+  log = open(str(d / (s["log"] + ".log")), "wb")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/z6_z7_board.py:185: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpfa_yn0zz/z6_modified.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": False, "log": "z6_owner"},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_z6_two_groups (test_z6_z7_board.Z6Z7.test_z6_two_groups) ... {"board_monotonic_s": 11911271.17921064, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00010640546679496765}
+{"board_monotonic_s": 11911271.17933266, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 9.329244494438171e-05}
+{"board_monotonic_s": 11911271.179420508, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.769837975502014e-05}
+{"board_monotonic_s": 11911271.179504989, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.745996117591858e-05}
+{"board_monotonic_s": 11911271.179587968, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.672235369682312e-05}
+{"board_monotonic_s": 11911271.179670036, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.648766040802002e-05}
+{"board_monotonic_s": 11911271.179752348, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.644295692443848e-05}
+{"board_monotonic_s": 11911271.1798358, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.707811892032623e-05}
+{"board_monotonic_s": 11911271.17991932, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.734820246696472e-05}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/z6_z7_board.py:159: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpll_p2sv_/z6_measure.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": True, "log": "z6_measure"}], c, t_fix)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+{"board_monotonic_s": 11911282.550523456, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00010905228555202484}
+{"board_monotonic_s": 11911282.55066003, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 9.050406515598297e-05}
+{"board_monotonic_s": 11911282.55074922, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.820874452590942e-05}
+{"board_monotonic_s": 11911282.550833536, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.697939872741699e-05}
+{"board_monotonic_s": 11911282.55091738, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.710233330726624e-05}
+{"board_monotonic_s": 11911282.550999574, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.628463208675385e-05}
+{"board_monotonic_s": 11911282.55109231, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.93803483247757e-05}
+{"board_monotonic_s": 11911282.551174255, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.635354995727539e-05}
+{"board_monotonic_s": 11911282.551257664, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.731840014457703e-05}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/test_z6_z7_board.py:58: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpmink4vl0/z6_owner.log'>
+  log = open(str(d / (s["log"] + ".log")), "wb")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/z6_z7_board.py:185: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpmink4vl0/z6_modified.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": False, "log": "z6_owner"},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_z7_closure (test_z6_z7_board.Z6Z7.test_z7_closure) ... {"board_monotonic_s": 11911304.03010887, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.555928409099579e-05}
+{"board_monotonic_s": 11911304.030223403, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 8.06078314781189e-05}
+{"board_monotonic_s": 11911304.030310888, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 7.712095975875854e-05}
+{"board_monotonic_s": 11911304.030397324, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 7.858499884605408e-05}
+{"board_monotonic_s": 11911304.0304814, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 7.657893002033234e-05}
+{"board_monotonic_s": 11911304.030562976, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 7.557496428489685e-05}
+{"board_monotonic_s": 11911304.030644635, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 7.606297731399536e-05}
+{"board_monotonic_s": 11911304.030726444, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 7.614493370056152e-05}
+{"board_monotonic_s": 11911304.030809084, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 7.682852447032928e-05}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/zybo/tools/z6_z7_board.py:242: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpqqb61bpl/z7.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": False, "log": "z7"}], cal["c"],
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 103.138s
+
+OK

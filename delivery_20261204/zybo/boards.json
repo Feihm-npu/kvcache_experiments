@@ -1,0 +1,36 @@
+{
+  "schema": "req_1126.zybo.boards/1",
+  "requirement": "Z1",
+  "recorded": "2026-12-08",
+  "note": "Board 1 was powered off during this batch (the Ethernet link to it went down on 2026-11-30T15:49:52+08:00 and did not come back; the JTAG chain through its own cable reads all zeros). What could be read without power is recorded here with its source; the Device DNA and the printed label still need the board powered on and a person.",
+  "boards": [
+    {
+      "board_index": 1,
+      "serial": "210251A08870",
+      "serial_source": "USB iSerial of the on-board Digilent JTAG-SMT2 (FT232H, VID 0403 PID 6014), read on 2026-12-08 and on 2026-12-04",
+      "serial_evidence": "logs/boards/z1/usb_identity.txt",
+      "serial_printed_label_read_by_operator": false,
+      "eth0_mac": "00:0a:35:00:1e:53",
+      "eth0_mac_source": "snapshot of the running board on 2026-11-24 (delivery_20261124_zybo/zybo/boards.json); not re-read in this batch because the board was powered off",
+      "eth0_mac_caveat": "A Xilinx-OUI address; PYNQ images ship the same default in the SD card's U-Boot environment, so the MAC identifies the SD image and is not by itself proof of the physical board.",
+      "device_dna": null,
+      "device_dna_status": "not read",
+      "device_dna_reason": "The board was powered off. Prepared for the next session: zybo/tools/read_device_dna.py reads the 57-bit Device DNA register through the on-board JTAG-SMT2 with the 7-series JTAG instruction XSC_DNA (010111), the same register Vivado's device description lists (BSDL_REGISTER_ACCESS = DATAREG[57] XSC_DNA). Its 'no_tap' path was run on the unpowered board (logs/boards/z1/jtag_chain.txt); the reading itself has not been taken yet and the script's reading path is untested until then.",
+      "printed_label": null,
+      "printed_label_status": "not read: needs a person at the bench (photo or transcription)",
+      "model": "Zybo Z7-10 class board with a Zynq-7010 (XC7Z010CLG400-1); the exact printed model name is on the label that has not been read",
+      "part": "xc7z010clg400-1",
+      "idcode_jtag": "0x03722093 expected (0x13722093 with the version nibble set was seen in July 2026); the ARM DAP 0x4ba00477",
+      "board_state_in_this_batch": {
+        "ethernet_link": "down since 2026-11-30T15:49:52+08:00 (host kernel log: logs/boards/z1/host_link_log.txt)",
+        "usb_jtag": "the JTAG-SMT2 is enumerated (it is powered from USB) and its chain holds no powered TAP",
+        "consequence": "C2, C3, Z3 (tests on the board), Z4, Z5 and the Device DNA could not be run"
+      },
+      "same_physical_board_as_0917_collection": {
+        "basis": "boot_id and uptime on 2026-11-24 showed one continuous boot since before the 0917 collection (delivery_20261124_zybo/zybo/boards.json). After the power-off of 2026-11-30 that continuity is gone: the board that is switched on next must be identified again by its USB iSerial.",
+        "verdict": true,
+        "valid_until": "2026-11-30T15:49:52+08:00"
+      }
+    }
+  ]
+}

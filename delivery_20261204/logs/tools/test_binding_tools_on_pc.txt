@@ -1,0 +1,19 @@
+test_failure_exit_codes (test_binding_tools.BoardDeploy.test_failure_exit_codes) ... ok
+test_second_service_failing_leaves_the_first_and_reports_it (test_binding_tools.BoardDeploy.test_second_service_failing_leaves_the_first_and_reports_it) ... ok
+test_start_status_restart_stop (test_binding_tools.BoardDeploy.test_start_status_restart_stop) ... ok
+test_jetson_scripts_parse (test_binding_tools.ModifiedEnrollment.test_jetson_scripts_parse) ... ok
+test_one_byte_of_ecc_changes (test_binding_tools.ModifiedEnrollment.test_one_byte_of_ecc_changes) ... {"board_monotonic_s": 11920014.344430383, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0002067815512418747}
+{"board_monotonic_s": 11920014.344620513, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00013839080929756165}
+{"board_monotonic_s": 11920014.344761565, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.00012459419667720795}
+{"board_monotonic_s": 11920014.344901107, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.00012804754078388214}
+{"board_monotonic_s": 11920014.345036423, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0001253802329301834}
+{"board_monotonic_s": 11920014.345165111, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.0001190919429063797}
+{"board_monotonic_s": 11920014.34529235, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.00011895596981048584}
+{"board_monotonic_s": 11920014.345420541, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.00012006796896457672}
+{"board_monotonic_s": 11920014.345554387, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.00012576766312122345}
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 20.425s
+
+OK
