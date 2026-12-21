@@ -1,0 +1,46 @@
+# PC test run of zybo/tools/z6_z7_board.py against the real deployment image with the simulated PUF on loopback (no hardware); after the duration_s fix of 2026-12-22
+# date: 2026-12-22T02:39:51+08:00
+# host: Linux 7.0.0-44-generic x86_64, python 3.12.3 numpy 2.5.5 bchlib 2.1.3
+# venv: /tmp/opencode/venv
+
+test_z6_refuses_to_overwrite (test_z6_z7_board.Z6Z7.test_z6_refuses_to_overwrite) ... {"board_monotonic_s": 23425.71774552, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00016474700169055723}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/z6_z7_board.py:159: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp9e5x1yzg/z6_measure.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": True, "log": "z6_measure"}], c, t_fix)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/test_z6_z7_board.py:58: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpkh5tplcb/z6_owner.log'>
+  log = open(str(d / (s["log"] + ".log")), "wb")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/z6_z7_board.py:185: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpkh5tplcb/z6_modified.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": False, "log": "z6_owner"},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/z6_z7_board.py:159: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpjijqfcwz/z6_measure.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": True, "log": "z6_measure"}], c, t_fix)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/test_z6_z7_board.py:58: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpmnqfysq0/z6_owner.log'>
+  log = open(str(d / (s["log"] + ".log")), "wb")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/z6_z7_board.py:185: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpmnqfysq0/z6_modified.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": False, "log": "z6_owner"},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_z6_two_groups (test_z6_z7_board.Z6Z7.test_z6_two_groups) ... {"board_monotonic_s": 23490.201318188, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00010582700269878842}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/z6_z7_board.py:159: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpp6g6_f1r/z6_measure.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": True, "log": "z6_measure"}], c, t_fix)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/test_z6_z7_board.py:58: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmplls7dhsk/z6_owner.log'>
+  log = open(str(d / (s["log"] + ".log")), "wb")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/z6_z7_board.py:185: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmplls7dhsk/z6_modified.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": False, "log": "z6_owner"},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_z7_closure (test_z6_z7_board.Z6Z7.test_z7_closure) ... {"board_monotonic_s": 23522.599146763, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 9.416200191481039e-05}
+/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/z6_z7_board.py:242: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpu2mne1mk/z7.log'>
+  svcs.start([{"port": 3041, "ocm": PAGE_A, "enrollment": OUT_ENROLL, "measure": False, "log": "z7"}], cal["c"],
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 102.353s
+
+OK

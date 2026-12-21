@@ -1,0 +1,250 @@
+{
+  "c": 4045,
+  "device_id": "210251A08870",
+  "environment": {
+    "euid": 0,
+    "hostname": "pynq",
+    "kernel": "4.19.0-xilinx",
+    "machine": "armv7l",
+    "python": "3.6.5"
+  },
+  "history": [
+    {
+      "c": 4045,
+      "median_s": 1.0808639970018703,
+      "min_s": 1.078993506002007
+    }
+  ],
+  "kdf_s": [
+    1.0824250650002796,
+    1.0810581490004552,
+    1.0808100210015255,
+    1.0795987689998583,
+    1.078993506002007,
+    1.0809179730022151,
+    1.0989170680004463,
+    1.1082380410007318,
+    1.079629734998889,
+    1.07912212500014
+  ],
+  "margin": 1.08,
+  "max_kdf_s": 1.1082380410007318,
+  "median_kdf_s": 1.0808639970018703,
+  "method": "module_core.unlock_key with 32-byte random throw-away roots and a fixed calibration passphrase, c chosen so that the minimum of the trials is at or above the target; the same code path the deployment service runs for every unlock",
+  "min_kdf_s": 1.078993506002007,
+  "module_calibrate_sha256": "1677b36cc0957814af70e398c919f37588ae3f953fe08dd81d52f8175a5554d1",
+  "module_core_sha256": "80e8b35a6ff7c55bfab9a96120db09ab78e67942a133d62406c08f4b8d89dd8e",
+  "module_serve_sha256": "38970f27e44ecf6760e1c5f0e7947f6f2547ad243c4ae234c7b15bdcabe35b64",
+  "note_c": "c must be the same for board 1 and the copies",
+  "note_t_fix": "T_fix in seconds: every unlock reply is sent this long after the request; start the deployment services of this board and of the copies with --iterations 4045 --t-fix 2.1",
+  "probe_seconds_per_iteration_us": [
+    267.35412949892634,
+    267.36112000071444,
+    267.017787498844,
+    267.25746100055403,
+    267.34039449911506
+  ],
+  "requirement": "Z5",
+  "schema": "req_1126.zybo.calibration/1",
+  "seconds_per_iteration_us": 267.017787498844,
+  "t_fix": {
+    "backend": "mmio",
+    "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+    "enrollment_sha256": "033ab2feba23ef88e8dc294338b240207006988e9ae9d6ff79ce99886bfdea0f",
+    "factor": 1.2,
+    "iterations": 4045,
+    "kdf_s_in_unlock": [
+      1.0758153629976732,
+      1.0789287789993978,
+      1.109830494999187,
+      1.0792477239992877,
+      1.0804084109986434,
+      1.0803180430011707,
+      1.0784055089970934,
+      1.0809066249967145,
+      1.0793943749995378,
+      1.1076772030028224,
+      1.0795723709998128,
+      1.0835679340016213,
+      1.079670287999761,
+      1.0936865109979408,
+      1.0802559969997674,
+      1.0847869889985304,
+      1.0797317169999587,
+      1.103896011998586,
+      1.0813613050013373,
+      1.0860119910030335
+    ],
+    "max_request_to_ku_s": 1.7347247079997032,
+    "method": "deployment image (module_serve.py) started once with --measure --iterations c; one unlock per new connection; request_to_ku_s = acquire_s + fe_s + kdf_s from the reply, i.e. from the start of the read of K to the moment k_u is computed (parsing the request line before that takes well under a millisecond); T_fix = the maximum of request_to_ku_s over the trials, times 1.2, rounded up to 0.1 s; host_round_trip_s is measured by this tool from sending the request to the complete reply and is not used for T_fix",
+    "min_kdf_s_in_unlock": 1.0758153629976732,
+    "round_up_s": 0.1,
+    "service_log": "calibration_t_fix_service.log",
+    "t_fix_s": 2.1,
+    "trials": 20,
+    "unlock_trials": [
+      {
+        "acquire_s": 0.5427081620000536,
+        "fe_s": 0.0580806969992409,
+        "host_round_trip_s": 1.6798461729995324,
+        "kdf_s": 1.0758153629976732,
+        "request_to_ku_s": 1.6766042219969677,
+        "trial": 1
+      },
+      {
+        "acquire_s": 0.5423567830002867,
+        "fe_s": 0.056817984997906024,
+        "host_round_trip_s": 1.6813823579977907,
+        "kdf_s": 1.0789287789993978,
+        "request_to_ku_s": 1.6781035469975905,
+        "trial": 2
+      },
+      {
+        "acquire_s": 0.5428034990000015,
+        "fe_s": 0.061555047999718226,
+        "host_round_trip_s": 1.7172387730024639,
+        "kdf_s": 1.109830494999187,
+        "request_to_ku_s": 1.7141890419989068,
+        "trial": 3
+      },
+      {
+        "acquire_s": 0.5437679570022738,
+        "fe_s": 0.05790557499858551,
+        "host_round_trip_s": 1.6839974469985464,
+        "kdf_s": 1.0792477239992877,
+        "request_to_ku_s": 1.680921256000147,
+        "trial": 4
+      },
+      {
+        "acquire_s": 0.5438723739971465,
+        "fe_s": 0.05677333400308271,
+        "host_round_trip_s": 1.6931233560026158,
+        "kdf_s": 1.0804084109986434,
+        "request_to_ku_s": 1.6810541189988726,
+        "trial": 5
+      },
+      {
+        "acquire_s": 0.5429481439969095,
+        "fe_s": 0.0559320310021576,
+        "host_round_trip_s": 1.6822858390005422,
+        "kdf_s": 1.0803180430011707,
+        "request_to_ku_s": 1.6791982180002378,
+        "trial": 6
+      },
+      {
+        "acquire_s": 0.543942173000687,
+        "fe_s": 0.06120100000043749,
+        "host_round_trip_s": 1.6865366370002448,
+        "kdf_s": 1.0784055089970934,
+        "request_to_ku_s": 1.683548681998218,
+        "trial": 7
+      },
+      {
+        "acquire_s": 0.5426186719996622,
+        "fe_s": 0.05793527500281925,
+        "host_round_trip_s": 1.6867007140026544,
+        "kdf_s": 1.0809066249967145,
+        "request_to_ku_s": 1.681460571999196,
+        "trial": 8
+      },
+      {
+        "acquire_s": 0.5427758389996598,
+        "fe_s": 0.05703904600159149,
+        "host_round_trip_s": 1.6822458150018065,
+        "kdf_s": 1.0793943749995378,
+        "request_to_ku_s": 1.679209260000789,
+        "trial": 9
+      },
+      {
+        "acquire_s": 0.5434247810007946,
+        "fe_s": 0.05702514699805761,
+        "host_round_trip_s": 1.7113329189996875,
+        "kdf_s": 1.1076772030028224,
+        "request_to_ku_s": 1.7081271310016746,
+        "trial": 10
+      },
+      {
+        "acquire_s": 0.5729243159985344,
+        "fe_s": 0.05712441700234194,
+        "host_round_trip_s": 1.7133659499995701,
+        "kdf_s": 1.0795723709998128,
+        "request_to_ku_s": 1.7096211040006892,
+        "trial": 11
+      },
+      {
+        "acquire_s": 0.5435232380004891,
+        "fe_s": 0.05685954099681112,
+        "host_round_trip_s": 1.6869797469989862,
+        "kdf_s": 1.0835679340016213,
+        "request_to_ku_s": 1.6839507129989215,
+        "trial": 12
+      },
+      {
+        "acquire_s": 0.5434402280006907,
+        "fe_s": 0.05664078400150174,
+        "host_round_trip_s": 1.6827774299999874,
+        "kdf_s": 1.079670287999761,
+        "request_to_ku_s": 1.6797513000019535,
+        "trial": 13
+      },
+      {
+        "acquire_s": 0.5425392290017044,
+        "fe_s": 0.05689628500113031,
+        "host_round_trip_s": 1.6985900079998828,
+        "kdf_s": 1.0936865109979408,
+        "request_to_ku_s": 1.6931220250007755,
+        "trial": 14
+      },
+      {
+        "acquire_s": 0.5443111610002234,
+        "fe_s": 0.05705538399706711,
+        "host_round_trip_s": 1.6847421700003906,
+        "kdf_s": 1.0802559969997674,
+        "request_to_ku_s": 1.6816225419970579,
+        "trial": 15
+      },
+      {
+        "acquire_s": 0.542766105998453,
+        "fe_s": 0.05687685200246051,
+        "host_round_trip_s": 1.6874815079972905,
+        "kdf_s": 1.0847869889985304,
+        "request_to_ku_s": 1.684429946999444,
+        "trial": 16
+      },
+      {
+        "acquire_s": 0.5432086430009804,
+        "fe_s": 0.05675332299870206,
+        "host_round_trip_s": 1.684760500000266,
+        "kdf_s": 1.0797317169999587,
+        "request_to_ku_s": 1.6796936829996412,
+        "trial": 17
+      },
+      {
+        "acquire_s": 0.5702930450024724,
+        "fe_s": 0.060535650998644996,
+        "host_round_trip_s": 1.737770977000764,
+        "kdf_s": 1.103896011998586,
+        "request_to_ku_s": 1.7347247079997032,
+        "trial": 18
+      },
+      {
+        "acquire_s": 0.5433264829989639,
+        "fe_s": 0.05673839500013855,
+        "host_round_trip_s": 1.6844292819987459,
+        "kdf_s": 1.0813613050013373,
+        "request_to_ku_s": 1.6814261830004398,
+        "trial": 19
+      },
+      {
+        "acquire_s": 0.54356731399821,
+        "fe_s": 0.05654540799878305,
+        "host_round_trip_s": 1.6891855470021255,
+        "kdf_s": 1.0860119910030335,
+        "request_to_ku_s": 1.6861247130000265,
+        "trial": 20
+      }
+    ]
+  },
+  "target_kdf_s": 1.0,
+  "trials": 10
+}

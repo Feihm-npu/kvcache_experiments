@@ -1,0 +1,23 @@
+[2026-12-21T18:38:07.740+00:00] step rehearsal
+Traceback (most recent call last):
+  File "/tmp/opencode/z67_rehearsal/delivery/zybo/tools/power_cycle_campaign.py", line 447, in <module>
+    main()
+  File "/tmp/opencode/z67_rehearsal/delivery/zybo/tools/power_cycle_campaign.py", line 415, in main
+    remote.run(["python3", REMOTE_DIR + "/zybo_board.py", "read", "--challenges",
+  File "/tmp/opencode/z67_rehearsal/delivery/zybo/tools/host_common.py", line 53, in run
+    raise RuntimeError("remote command failed ({}): {}\n{}".format(
+RuntimeError: remote command failed (python3): python3 /home/xilinx/puf/req1126_20261204/zybo_board.py read --challenges /home/xilinx/puf/req1126_20261204/module/challenges_K.npy --repeats 1 --label rehearsal_same_boot_not_a_power_cycle --out /home/xilinx/puf/req1126_20261204/out/boot_rehearsal
+Traceback (most recent call last):
+  File "/home/xilinx/puf/req1126_20261204/zybo_board.py", line 616, in <module>
+    main()
+  File "/home/xilinx/puf/req1126_20261204/zybo_board.py", line 606, in main
+    do_read(args)
+  File "/home/xilinx/puf/req1126_20261204/zybo_board.py", line 263, in do_read
+    out.mkdir(parents=True, exist_ok=False)
+  File "/usr/lib/python3.6/pathlib.py", line 1246, in mkdir
+    self._accessor.mkdir(self, mode)
+  File "/usr/lib/python3.6/pathlib.py", line 387, in wrapped
+    return strfunc(str(pathobj), *args)
+FileExistsError: [Errno 17] File exists: '/home/xilinx/puf/req1126_20261204/out/boot_rehearsal'
+
+exit=1

@@ -1,0 +1,24 @@
+{
+  "board": {
+    "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+    "fpga_manager_state": "operating",
+    "host": "xilinx@192.168.1.2",
+    "ssh_returncode": 0,
+    "uptime_s": 22531.87
+  },
+  "instruction": "XSC_DNA (010111), DATAREG 57 bits, LSB first",
+  "mpsse_commands": [],
+  "requirement": "Z1",
+  "schema": "req_1126.zybo.device_dna/2",
+  "status": "error",
+  "steps": [],
+  "tck_hz": 1000000,
+  "tool": {
+    "batch": "2026-12-22",
+    "file": "zybo/tools/read_device_dna.py",
+    "pyftdi": "0.57.2"
+  },
+  "url": "ftdi://ftdi:0x6014:210251A08870/1",
+  "utc": "2026-12-21T18:25:16Z",
+  "why": "FtdiError: UsbError: [Errno 110] Operation timed out"
+}

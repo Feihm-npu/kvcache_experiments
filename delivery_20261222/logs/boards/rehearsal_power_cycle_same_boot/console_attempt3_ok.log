@@ -1,0 +1,63 @@
+[2026-12-21T18:38:53.190+00:00] step rehearsal
+{
+  "board": {
+    "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+    "eth0_mac": "00:0a:35:00:1e:53",
+    "host": "xilinx@192.168.1.2"
+  },
+  "usb_jtag_serial_present": true,
+  "A_round_without_outage": {
+    "outcome": "refused",
+    "reason": "the board kept answering on SSH: it was not powered off",
+    "record": {
+      "round": 0,
+      "valid": false,
+      "started_utc": "2026-12-21T18:38:58.867+00:00",
+      "usb_jtag_present_before": true,
+      "t_power_off_request": 23373.033741487,
+      "t_usb_gone": null,
+      "t_ssh_gone": null
+    }
+  },
+  "B_post_power_up_path": {
+    "research_listener_gone_before_restart": true,
+    "research_service_started_by_tool": true,
+    "frozen_service_running": true,
+    "research_service_argv": [
+      "python3",
+      "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+      "--bit",
+      "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+      "--port",
+      "3040",
+      "--base",
+      "0x40000000"
+    ],
+    "research_service_pid": 22706,
+    "read_complete": true,
+    "same_boot_as_before": true,
+    "array_shape": {
+      "apuf_lanes": [
+        1,
+        4096,
+        4
+      ],
+      "ff_lanes": [
+        1,
+        4096,
+        4
+      ]
+    },
+    "xadc_temperature_C": {
+      "apuf_lanes": 56.229632568188,
+      "ff_lanes": 56.352673339672
+    },
+    "read_duration_s": {
+      "apuf_lanes": 0.5744695370012778,
+      "ff_lanes": 0.5340246310006478
+    },
+    "raw_data": "rounds/boot_rehearsal",
+    "note": "same boot: the PL was reconfigured from the frozen bitstream by the tool, which is NOT a power cycle; this read is a rehearsal of the post-power-up path and is not Z2 data"
+  }
+}
+exit=0

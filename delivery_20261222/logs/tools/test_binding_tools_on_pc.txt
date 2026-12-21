@@ -1,0 +1,16 @@
+# PC test run of jetson/binding/test_binding_tools.py after the board address of the four configs and the two Jetson scripts was changed to 192.168.2.99: board_deploy.sh against fake deployment services on loopback, the four module configs and the two Jetson scripts
+# date: 2026-12-22T02:28:37+08:00
+# host: Linux 7.0.0-44-generic x86_64, python 3.12.3 numpy 2.5.5 bchlib 2.1.3
+# venv: /tmp/opencode/venv
+
+test_failure_exit_codes (test_binding_tools.BoardDeploy.test_failure_exit_codes) ... ok
+test_second_service_failing_leaves_the_first_and_reports_it (test_binding_tools.BoardDeploy.test_second_service_failing_leaves_the_first_and_reports_it) ... ok
+test_start_status_restart_stop (test_binding_tools.BoardDeploy.test_start_status_restart_stop) ... ok
+test_jetson_scripts_parse (test_binding_tools.ModifiedEnrollment.test_jetson_scripts_parse) ... ok
+test_one_byte_of_ecc_changes (test_binding_tools.ModifiedEnrollment.test_one_byte_of_ecc_changes) ... {"board_monotonic_s": 22771.252539824, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.00021810000180266798}
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 19.214s
+
+OK

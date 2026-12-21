@@ -1,0 +1,446 @@
+{
+  "array_shape": {
+    "apuf_lanes": [
+      9,
+      4096,
+      4
+    ]
+  },
+  "bitstream_name": "frozen",
+  "bitstream_path": "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+  "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+  "boot_id_end": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+  "boot_id_start": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+  "challenge_dtype": "int8",
+  "challenge_file": "/home/xilinx/puf/req1126_20261204/module/challenges_K.npy",
+  "challenge_shape": [
+    4096,
+    64
+  ],
+  "challenges_raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5",
+  "complete": true,
+  "counted_as_Z2": false,
+  "eth0_mac": "00:0a:35:00:1e:53",
+  "families": [
+    "apuf_lanes"
+  ],
+  "hello": {
+    "board": "Zybo Z7-10",
+    "clock_MHz": 100,
+    "families": [
+      "ct",
+      "flam",
+      "puf4x4",
+      "oi",
+      "oi_lanes",
+      "tpdoa",
+      "apuf_lanes",
+      "ff_lanes"
+    ],
+    "fw_version": "pynq-ps-apuf64-multifamily-1.2-apuf-xor-ff",
+    "part": "xc7z010clg400-1",
+    "physical_core": "shared APUF, four independent APUFs, four feed-forward APUFs, 24-stage 4x4 PUF, and TP-DOA race core"
+  },
+  "is_frozen_K": true,
+  "k_raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5",
+  "kind": "research_mode_raw_lanes",
+  "label": "frozen_K",
+  "params": {
+    "apuf_lanes": {
+      "challenge_mapping": "the same unmodified 64-bit challenge drives every lane",
+      "lanes": 4,
+      "n": 64,
+      "outputs": "four raw lane responses followed by their XOR",
+      "physical_core": "four independent 64-stage LUT-preserved APUFs"
+    }
+  },
+  "raw_response_processing": "save wire bytes 0..3 in lane order; drop the service's XOR byte",
+  "read_order": "for each repeat: apuf_lanes (whole challenge file, fixed order)",
+  "reads": [
+    {
+      "after": {
+        "board_monotonic_s": 21600.703497798,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:56.862635Z",
+        "uptime_s": 21600.7,
+        "xadc_die_temperature_C": 56.475714111156,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2678.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "array_row": 0,
+      "before": {
+        "board_monotonic_s": 21600.162384853,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:56.321523Z",
+        "uptime_s": 21600.16,
+        "xadc_die_temperature_C": 56.844836425608,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2681.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "bitstream_name": "frozen",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenges": 4096,
+      "family": "apuf_lanes",
+      "index": 0,
+      "read_duration_s": 0.5367572750001273,
+      "read_start_board_monotonic_s": 21600.163043575,
+      "repeat_index": 0,
+      "xadc_end_C": 56.475714111156,
+      "xadc_start_C": 56.844836425608
+    },
+    {
+      "after": {
+        "board_monotonic_s": 21601.252924082,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:57.412064Z",
+        "uptime_s": 21601.25,
+        "xadc_die_temperature_C": 56.59875488264,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2679.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "array_row": 1,
+      "before": {
+        "board_monotonic_s": 21600.712364166,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:56.871502Z",
+        "uptime_s": 21600.71,
+        "xadc_die_temperature_C": 56.59875488264,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2679.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "bitstream_name": "frozen",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenges": 4096,
+      "family": "apuf_lanes",
+      "index": 1,
+      "read_duration_s": 0.5361357589972613,
+      "read_start_board_monotonic_s": 21600.713018769,
+      "repeat_index": 1,
+      "xadc_end_C": 56.59875488264,
+      "xadc_start_C": 56.59875488264
+    },
+    {
+      "after": {
+        "board_monotonic_s": 21601.802723581,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:57.961862Z",
+        "uptime_s": 21601.8,
+        "xadc_die_temperature_C": 56.59875488264,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2679.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "array_row": 2,
+      "before": {
+        "board_monotonic_s": 21601.263212222,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:57.422352Z",
+        "uptime_s": 21601.26,
+        "xadc_die_temperature_C": 56.475714111156,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2678.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "bitstream_name": "frozen",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenges": 4096,
+      "family": "apuf_lanes",
+      "index": 2,
+      "read_duration_s": 0.5350786420021905,
+      "read_start_board_monotonic_s": 21601.263868934,
+      "repeat_index": 2,
+      "xadc_end_C": 56.59875488264,
+      "xadc_start_C": 56.475714111156
+    },
+    {
+      "after": {
+        "board_monotonic_s": 21602.3625909,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:58.521726Z",
+        "uptime_s": 21602.36,
+        "xadc_die_temperature_C": 56.475714111156,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2678.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "array_row": 3,
+      "before": {
+        "board_monotonic_s": 21601.814582032,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:57.973722Z",
+        "uptime_s": 21601.81,
+        "xadc_die_temperature_C": 56.59875488264,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2679.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "bitstream_name": "frozen",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenges": 4096,
+      "family": "apuf_lanes",
+      "index": 3,
+      "read_duration_s": 0.5435898379982973,
+      "read_start_board_monotonic_s": 21601.815239521,
+      "repeat_index": 3,
+      "xadc_end_C": 56.475714111156,
+      "xadc_start_C": 56.59875488264
+    },
+    {
+      "after": {
+        "board_monotonic_s": 21602.913266348,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:59.072406Z",
+        "uptime_s": 21602.91,
+        "xadc_die_temperature_C": 56.475714111156,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2678.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "array_row": 4,
+      "before": {
+        "board_monotonic_s": 21602.376208593,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:58.535347Z",
+        "uptime_s": 21602.37,
+        "xadc_die_temperature_C": 56.721795654124,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2680.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "bitstream_name": "frozen",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenges": 4096,
+      "family": "apuf_lanes",
+      "index": 4,
+      "read_duration_s": 0.5327011160006805,
+      "read_start_board_monotonic_s": 21602.376863511,
+      "repeat_index": 4,
+      "xadc_end_C": 56.475714111156,
+      "xadc_start_C": 56.721795654124
+    },
+    {
+      "after": {
+        "board_monotonic_s": 21603.473343823,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:59.632560Z",
+        "uptime_s": 21603.47,
+        "xadc_die_temperature_C": 56.352673339672,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2677.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1357.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.896484375
+      },
+      "array_row": 5,
+      "before": {
+        "board_monotonic_s": 21602.928422864,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:59.087572Z",
+        "uptime_s": 21602.92,
+        "xadc_die_temperature_C": 56.475714111156,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2678.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "bitstream_name": "frozen",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenges": 4096,
+      "family": "apuf_lanes",
+      "index": 5,
+      "read_duration_s": 0.5401500859989028,
+      "read_start_board_monotonic_s": 21602.929090376,
+      "repeat_index": 5,
+      "xadc_end_C": 56.352673339672,
+      "xadc_start_C": 56.475714111156
+    },
+    {
+      "after": {
+        "board_monotonic_s": 21604.032767001,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:17:00.191908Z",
+        "uptime_s": 21604.03,
+        "xadc_die_temperature_C": 56.352673339672,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2677.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "array_row": 6,
+      "before": {
+        "board_monotonic_s": 21603.489765718,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:16:59.648985Z",
+        "uptime_s": 21603.49,
+        "xadc_die_temperature_C": 56.475714111156,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2678.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "bitstream_name": "frozen",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenges": 4096,
+      "family": "apuf_lanes",
+      "index": 6,
+      "read_duration_s": 0.5381468419982411,
+      "read_start_board_monotonic_s": 21603.490502878,
+      "repeat_index": 6,
+      "xadc_end_C": 56.352673339672,
+      "xadc_start_C": 56.475714111156
+    },
+    {
+      "after": {
+        "board_monotonic_s": 21604.626357531,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:17:00.785656Z",
+        "uptime_s": 21604.62,
+        "xadc_die_temperature_C": 56.721795654124,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2680.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "array_row": 7,
+      "before": {
+        "board_monotonic_s": 21604.05059547,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:17:00.209742Z",
+        "uptime_s": 21604.05,
+        "xadc_die_temperature_C": 56.352673339672,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2677.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1356.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.1640625
+      },
+      "bitstream_name": "frozen",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenges": 4096,
+      "family": "apuf_lanes",
+      "index": 7,
+      "read_duration_s": 0.5707673489996523,
+      "read_start_board_monotonic_s": 21604.051260312,
+      "repeat_index": 7,
+      "xadc_end_C": 56.721795654124,
+      "xadc_start_C": 56.352673339672
+    },
+    {
+      "after": {
+        "board_monotonic_s": 21605.21287994,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:17:01.372013Z",
+        "uptime_s": 21605.21,
+        "xadc_die_temperature_C": 56.967877197092,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2682.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1357.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.896484375
+      },
+      "array_row": 8,
+      "before": {
+        "board_monotonic_s": 21604.650938799,
+        "board_wall_clock_utc_unaligned": "2020-12-01T03:17:00.810087Z",
+        "uptime_s": 21604.65,
+        "xadc_die_temperature_C": 56.721795654124,
+        "xadc_raw": {
+          "in_temp0_offset": -2219.0,
+          "in_temp0_raw": 2680.0,
+          "in_temp0_scale": 123.040771484,
+          "in_voltage0_vccint_raw": 1357.0,
+          "in_voltage0_vccint_scale": 0.732421875
+        },
+        "xadc_vccint_mV": 993.896484375
+      },
+      "bitstream_name": "frozen",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenges": 4096,
+      "family": "apuf_lanes",
+      "index": 8,
+      "read_duration_s": 0.5576559229994018,
+      "read_start_board_monotonic_s": 21604.651605513,
+      "repeat_index": 8,
+      "xadc_end_C": 56.967877197092,
+      "xadc_start_C": 56.721795654124
+    }
+  ],
+  "repeats_requested": 9,
+  "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+  "tool": {
+    "path": "/home/xilinx/puf/req1126_20261204/zybo_board.py",
+    "sha256": "9429e606f1ad56df682b9828ec96cdecd7064f2eea8ab15bde4525a1098cc775"
+  },
+  "true_power_cycles": 0
+}

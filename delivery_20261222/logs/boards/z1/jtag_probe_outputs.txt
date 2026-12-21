@@ -1,0 +1,45 @@
+# Z1 evidence: what the JTAG chain of board 1 answered on 2026-12-22 (02:15–02:18 +08:00), through its own JTAG-SMT2
+#
+# These are the terminal outputs of two ad-hoc probe scripts (copies in scripts/ next to this file), run with
+# pyftdi 0.57.2 driving MPSSE directly (TCK 1 MHz unless noted). Not a delivered measurement: they are kept because
+# they show (a) the chain and its order, (b) that instruction loads land on the right TAP, and (c) that XSC_DNA
+# gave no data. The formal runs of the two tool versions are in device_dna_attempt*.json.
+
+## scripts/jtag_probe.py: Test-Logic-Reset, TMS 0,1,0,0 into Shift-DR, read 72 bits, three clock rates
+  100000 Hz bytes NVE  110010010000010001001110110010001110111000100000000001011101001000000000  PL@[0] DAP@[32]
+ 1000000 Hz bytes NVE  110010010000010001001110110010001110111000100000000001011101001000000000  PL@[0] DAP@[32]
+ 2500000 Hz bytes NVE  110010010000010001001110110010001110111000100000000001011101001000000000  PL@[0] DAP@[32]
+   -> bits 0-31 (LSB first) = 0x13722093 (XC7Z010, version nibble 1), bits 32-63 = 0x4ba00477 (ARM Cortex-A9 DAP),
+      then zeros: TDO order is PL first, DAP second.
+
+## scripts/jtag_exp.py: load the instruction register (stream = PL instruction LSB first, then the DAP's), then two DR scans
+IDCODE scan: 110010010000010001001110110010001110111000100000000001011101001000000000
+USERCODE 001000    tdi=0001001111  tdo=111111111111111111111111111111110000000000000000000000000000000000000000
+   2nd scan:         111111111111111111111111111111110000000000000000000000000000000000000000
+USER1 000010       tdi=0100001111  tdo=0000000000000000
+   2nd scan:         0000000000000000
+USER4 100011       tdi=1100011111  tdo=0000000000000000
+   2nd scan:         0000000000000000
+HIGHZ 001010       tdi=0101001111  tdo=0000000000000000
+   2nd scan:         0000000000000000
+XSC_DNA 010111     tdi=1110101111  tdo=111111111111111111111111111111111111111111111111111111111111111111111111
+   2nd scan:         111111111111111111111111111111111111111111111111111111111111111111111111
+XSC_DNA again      tdi=1110101111  tdo=111111111111111111111111111111111111111111111111111111111111111111111111
+   2nd scan:         111111111111111111111111111111111111111111111111111111111111111111111111
+IDCODE 001001      tdi=1001001111  tdo=110010010000010001001110110010000000000000000000000000000000000000000000
+   2nd scan:         110010010000010001001110110010000000000000000000000000000000000000000000
+IDCODE scan after reset: 110010010000010001001110110010001110111000100000000001011101001000000000
+
+Reading of these lines
+- USERCODE: 32 ones, then a zero bit (the DAP in BYPASS), then zeros. 0xFFFFFFFF is also the UserID field of the
+  frozen bitstream's header (copies/build/copies.json in delivery_20261204: "UserID=0XFFFFFFFF").
+- USER1, USER4, HIGHZ: one-bit registers (zeros).
+- XSC_DNA (010111, the opcode in Vivado 2025.2's data/xicom/zynq.cfg: XSC_DNA = "010111",
+  BSDL_REGISTER_ACCESS = ("DATAREG",57,"XSC_DNA")): TDO stays at 1 for all 64 bits, including bit 57, which would
+  be the DAP's bypass bit (0) if the PL were shifting a 57-bit register. So the PL drives nothing in Shift-DR
+  under XSC_DNA; the Device DNA was not obtained.
+- A further experiment with more Run-Test-Idle cycles, 100 kHz and a Pause-DR/Exit2-DR scan (scripts/jtag_exp2.py)
+  did not run: on its first write the FT232H answered with a USB I/O error, and from then on it no longer completed
+  the MPSSE synchronisation (device_dna_attempt3_tool_of_this_batch.json: "Operation timed out"; a USB reset of the
+  device and the FTDI vendor reset request did not clear it). The cable needs to be re-plugged (or its USB port
+  power-cycled) before any further JTAG access; that needs someone at the bench or root on the build host.

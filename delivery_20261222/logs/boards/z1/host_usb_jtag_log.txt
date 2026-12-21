@@ -1,0 +1,71 @@
+# Z1 evidence: kernel log of the build host about the JTAG-SMT2 (usb 1-5, ftdi_sio) during this batch
+# date: 2026-12-22T02:26:17+08:00
+# command: journalctl -k --since '2026-12-22 02:14:50' | grep -E 'usb 1-5|ftdi_sio|ttyUSB1'
+
+Dec 22 02:15:01 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:15:01 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:15:01 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:15:01 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:15:01 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:15:01 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:15:01 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:15:01 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:15:01 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:15:02 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:15:03 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:15:04 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:15:04 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:15:04 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:16:33 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:16:33 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:16:33 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:16:33 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:16:33 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:16:33 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:16:55 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:16:55 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:16:55 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:16:55 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:16:55 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:16:55 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:17:08 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:17:08 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:17:08 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:17:09 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:17:09 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:17:09 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:18:06 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:18:06 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:18:06 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:18:06 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: FTDI USB Serial Device converter detected
+Dec 22 02:18:06 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: Detected FT232H
+Dec 22 02:18:06 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB1
+Dec 22 02:18:27 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by ftdi_sio while 'python' sets config #1
+Dec 22 02:18:27 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio ttyUSB1: FTDI USB Serial Device converter now disconnected from ttyUSB1
+Dec 22 02:18:27 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: ftdi_sio 1-5:1.0: device disconnected
+Dec 22 02:19:09 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: reset high-speed USB device number 3 using xhci_hcd
+Dec 22 02:22:26 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: reset high-speed USB device number 3 using xhci_hcd
+Dec 22 02:23:34 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by usbfs while 'python' sets config #0
+Dec 22 02:23:35 fei-zl-share-Z790-AORUS-ELITE-AX-ICE kernel: usb 1-5: usbfs: interface 0 claimed by usbfs while 'python' sets config #1

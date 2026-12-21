@@ -1,0 +1,16 @@
+{"utc": "2026-12-21T18:38:54.557+00:00", "kind": "ssh", "argv": ["mkdir", "-p", "-m", "700", "/home/xilinx/puf/req1126_20261204/out"], "returncode": 0, "duration_s": 1.364}
+{"utc": "2026-12-21T18:38:55.930+00:00", "kind": "scp_put", "argv": ["zybo_board.py", "->", "/home/xilinx/puf/req1126_20261204"], "returncode": 0, "duration_s": 1.373}
+{"utc": "2026-12-21T18:38:58.867+00:00", "kind": "ssh", "argv": ["python3", "/home/xilinx/puf/req1126_20261204/zybo_board.py", "snapshot"], "returncode": 0, "duration_s": 2.937}
+{"utc": "2026-12-21T18:39:07.806+00:00", "kind": "ssh", "argv": ["python3", "/home/xilinx/puf/req1126_20261204/zybo_board.py", "snapshot"], "returncode": 0, "duration_s": 2.93}
+{"utc": "2026-12-21T18:39:09.253+00:00", "kind": "ssh", "argv": ["sudo", "-n", "kill", "-TERM", "22032"], "returncode": 0, "duration_s": 1.446, "output_log": "stop_research.log"}
+{"utc": "2026-12-21T18:39:10.632+00:00", "kind": "ssh", "argv": ["ss", "-ltn"], "returncode": 0, "duration_s": 1.379}
+{"utc": "2026-12-21T18:39:12.005+00:00", "kind": "ssh", "argv": ["ss", "-ltn"], "returncode": 0, "duration_s": 1.373}
+{"utc": "2026-12-21T18:39:13.376+00:00", "kind": "ssh", "argv": ["ss", "-ltn"], "returncode": 0, "duration_s": 1.371}
+{"utc": "2026-12-21T18:39:14.862+00:00", "kind": "ssh_shell", "argv": "sudo -n sh -c 'nohup setsid python3 /home/xilinx/puf/puf_server_apuf_ff_20260917.py --bit /home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit --port 3040 --base 0x40000000 >>/home/xilinx/puf/puf_server_apuf_ff_20260917.log 2>&1 </dev/null &'", "returncode": 0, "duration_s": 1.485}
+{"utc": "2026-12-21T18:39:16.383+00:00", "kind": "ssh", "argv": ["ss", "-ltn"], "returncode": 0, "duration_s": 1.521}
+{"utc": "2026-12-21T18:39:18.275+00:00", "kind": "ssh", "argv": ["ss", "-ltn"], "returncode": 0, "duration_s": 1.392}
+{"utc": "2026-12-21T18:39:20.145+00:00", "kind": "ssh", "argv": ["ss", "-ltn"], "returncode": 0, "duration_s": 1.369}
+{"utc": "2026-12-21T18:39:23.076+00:00", "kind": "ssh", "argv": ["python3", "/home/xilinx/puf/req1126_20261204/zybo_board.py", "snapshot"], "returncode": 0, "duration_s": 2.931}
+{"utc": "2026-12-21T18:39:24.438+00:00", "kind": "ssh", "argv": ["rm", "-rf", "/home/xilinx/puf/req1126_20261204/out/boot_rehearsal"], "returncode": 0, "duration_s": 1.362}
+{"utc": "2026-12-21T18:39:28.867+00:00", "kind": "ssh", "argv": ["python3", "/home/xilinx/puf/req1126_20261204/zybo_board.py", "read", "--challenges", "/home/xilinx/puf/req1126_20261204/module/challenges_K.npy", "--repeats", "1", "--label", "rehearsal_same_boot_not_a_power_cycle", "--out", "/home/xilinx/puf/req1126_20261204/out/boot_rehearsal"], "returncode": 0, "duration_s": 4.429, "output_log": "boot_rehearsal.log"}
+{"utc": "2026-12-21T18:39:30.258+00:00", "kind": "scp_get", "argv": ["/home/xilinx/puf/req1126_20261204/out/boot_rehearsal", "->", "/tmp/opencode/z67_rehearsal/delivery/logs/power_cycle/room/rounds/.incoming"], "returncode": 0, "duration_s": 1.39}

@@ -1,0 +1,23 @@
+{"backend": "mmio", "bitstream_allow_list": {"224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd": "frozen system_wrapper_apuf_ff_20260917.bit", "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8": "copy1 (C1, offset dX=0 dY=+50)", "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5": "copy2 (C1, offset dX=0 dY=-15)", "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6": "copy3 (C1, offset dX=0 dY=+60)"}, "bitstream_name": "frozen system_wrapper_apuf_ff_20260917.bit", "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd", "enrollment_sha256": "033ab2feba23ef88e8dc294338b240207006988e9ae9d6ff79ce99886bfdea0f", "euid": 0, "event": "startup", "iterations": 4045, "k_file_sha256": "00ca5b2ec93521515a05cf88e430c81f2290b826a431fbc7bbe237239a93b2b6", "k_raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5", "lanes": [0, 1, 2, 3], "m": 13, "measure": false, "module_core_sha256": "80e8b35a6ff7c55bfab9a96120db09ab78e67942a133d62406c08f4b8d89dd8e", "module_serve_sha256": "38970f27e44ecf6760e1c5f0e7947f6f2547ad243c4ae234c7b15bdcabe35b64", "pid": 17371, "pl_programmed_by_module": true, "python": "3.6.5", "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5", "secret_store": "on-chip memory (OCM) at 0xFFFE8000, one 4 KiB page", "store_leftover_erased": false, "t": 64, "t_fix_setting": 2.1}
+{"event": "listening", "host": "0.0.0.0", "port": 3041}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 1, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 2, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 3, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 4, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 5, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 6, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 7, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 8, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 9, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 10, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 11, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 12, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 13, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 14, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 15, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 16, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 17, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 18, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 19, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 1, "event": "unlock_ok", "lock": 0, "overrun": 0, "unlock_failed": 0, "unlock_ok": 20, "unsupported": 0}
+{"derive": 0, "derive_locked": 0, "evaluations": 0, "event": "lock", "lock": 1, "overrun": 0, "unlock_failed": 0, "unlock_ok": 20, "unsupported": 0}

@@ -1,0 +1,1 @@
+# Z2：没有采集。40 次真断电（每次不少于 60 s）需要有人在场切断并恢复电源，本批无人值守，构建机也不能远程切断板子的电源。本批在同一次开机里演练了工具的 `--steps rehearsal`（每轮加电之后要走的路径），并修掉了一个缺陷（读 K 的路径），记录在 `logs/boards/rehearsal_power_cycle_same_boot/`；40 轮的流程还没有在真实的板子上跑过。做法见 `README.md`"需要有人做的"。状态见 `requirements_status.json` 的 Z2。

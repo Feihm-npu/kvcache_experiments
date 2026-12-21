@@ -1,0 +1,72 @@
+{
+  "utc": "2026-12-21T18:30:34.122+00:00",
+  "ok": true,
+  "duration_s": 0.0,
+  "result": {
+    "utc": "2026-12-21T18:33:57.172+00:00",
+    "file": "zybo/timing/unlock_timing_210251A08870.json",
+    "group1": {
+      "acquire_s": {
+        "count": 20,
+        "min_s": 0.542781209001987,
+        "median_s": 0.5442205665021902,
+        "max_s": 0.5649084620017675
+      },
+      "fe_s": {
+        "count": 20,
+        "min_s": 0.055659285997535335,
+        "median_s": 0.05727021600068838,
+        "max_s": 0.06091027300135465
+      },
+      "kdf_s": {
+        "count": 20,
+        "min_s": 1.08289372299987,
+        "median_s": 1.08635979850078,
+        "max_s": 1.1437165239985916
+      },
+      "unlock_round_trip_s": {
+        "count": 20,
+        "min_s": 2.123447246001888,
+        "median_s": 2.1238920344985672,
+        "max_s": 2.1241653860015504
+      },
+      "derive_round_trip_s": {
+        "count": 20,
+        "min_s": 0.022620864998316392,
+        "median_s": 0.02284498450171668,
+        "max_s": 0.023775582998496247
+      }
+    },
+    "group2": {
+      "successful_round_trip_s": {
+        "count": 20,
+        "min_s": 2.1231143010008964,
+        "median_s": 2.1236543925006117,
+        "max_s": 2.124079219000123
+      },
+      "failed_round_trip_s": {
+        "count": 20,
+        "min_s": 2.1233332170013455,
+        "median_s": 2.1238269774985383,
+        "max_s": 2.1247837459995935
+      },
+      "overrun": {
+        "z6_owner": 0,
+        "z6_modified": 0
+      }
+    }
+  }
+}
+{
+  "utc": "2026-12-21T18:33:57.173+00:00",
+  "ok": true,
+  "duration_s": 0.0,
+  "result": {
+    "commands_sent": 100,
+    "commands_rejected": 100,
+    "challenges_total": 100,
+    "puf_reads_by_rejected_commands": 0,
+    "unlock_after_success": true
+  }
+}
+exit=0

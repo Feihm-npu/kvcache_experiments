@@ -1,0 +1,12 @@
+{"backend": "mmio", "device_id": "210251A08870", "ecc_bytes": 104, "evaluations": 9, "lanes": [0, 1, 2, 3], "m": 13, "seconds_per_read": [0.5446126220012957, 0.5449415059993044, 0.5460555919999024, 0.5456383730015659, 0.5454388270009076, 0.5454727430005732, 0.5453316140010429, 0.5450387329983641, 0.5458055540002533], "sha256": "033ab2feba23ef88e8dc294338b240207006988e9ae9d6ff79ce99886bfdea0f", "t": 64, "written": "/home/xilinx/puf/req1126_20261204/out/enrollment_210251A08870.json"}
+{"backend": "mmio", "bitstream_name": "frozen system_wrapper_apuf_ff_20260917.bit", "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd", "board_monotonic_s": 21070.119781791, "device_id": "210251A08870", "event": "start", "k_raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5", "lanes": [0, 1, 2, 3], "module_core_sha256": "80e8b35a6ff7c55bfab9a96120db09ab78e67942a133d62406c08f4b8d89dd8e", "module_enroll_sha256": "cdd4caa08fd1ffdd457305d97ee4c81f6ec4f32d0acc64708f125aa86c519dac", "pl_programmed_by_module": true, "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5", "t": 64}
+{"board_monotonic_s": 21070.774063951, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.5446126220012957}
+{"board_monotonic_s": 21071.31937881, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.5449415059993044}
+{"board_monotonic_s": 21071.865775358, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.5460555919999024}
+{"board_monotonic_s": 21072.411756655, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.5456383730015659}
+{"board_monotonic_s": 21072.957540845, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.5454388270009076}
+{"board_monotonic_s": 21073.50335797, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.5454727430005732}
+{"board_monotonic_s": 21074.049035364, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.5453316140010429}
+{"board_monotonic_s": 21074.594419064, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.5450387329983641}
+{"board_monotonic_s": 21075.140567647, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.5458055540002533}
+{"board_monotonic_s": 21075.229193027, "evaluations": 9, "event": "written", "path": "/home/xilinx/puf/req1126_20261204/out/enrollment_210251A08870.json"}

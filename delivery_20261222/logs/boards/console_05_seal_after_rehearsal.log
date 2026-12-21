@@ -1,0 +1,28 @@
+[2026-12-21T18:36:26.377+00:00] step seal
+{
+  "utc": "2026-12-21T18:36:46.240+00:00",
+  "ok": true,
+  "duration_s": 19.863,
+  "result": {
+    "utc": "2026-12-21T18:36:46.240+00:00",
+    "removed": [],
+    "remaining": [],
+    "board_left_with": {
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "bitstream_name": "frozen",
+      "fpga_manager_state": "operating",
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "research_service_argv": [
+        "python3",
+        "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+        "--bit",
+        "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+        "--port",
+        "3040",
+        "--base",
+        "0x40000000"
+      ]
+    }
+  }
+}
+exit=0

@@ -1,0 +1,47 @@
+[2026-12-21T17:57:20.092+00:00] step check
+{
+  "utc": "2026-12-21T17:57:35.438+00:00",
+  "ok": true,
+  "duration_s": 15.346,
+  "result": {
+    "utc": "2026-12-21T17:57:20.092+00:00",
+    "board_host": "xilinx@192.168.1.2",
+    "ok": true,
+    "ethernet_link_carrier": "1",
+    "usb_jtag_serial_on_host": true,
+    "ssh": true,
+    "sudo_on_board": true,
+    "board": {
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "uname": "Linux 4.19.0-xilinx armv7l",
+      "python_numpy": "3.6.5 1.13.3",
+      "bchlib_as_xilinx": true,
+      "free_space": "/dev/root        29G  9.1G   18G  34% /",
+      "frozen_files_sha256": [
+        "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+        "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+        "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+        "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit"
+      ],
+      "pl_services": [],
+      "listeners": []
+    }
+  }
+}
+[2026-12-21T17:57:35.438+00:00] step prep
+{
+  "utc": "2026-12-21T17:59:16.560+00:00",
+  "ok": true,
+  "duration_s": 101.121,
+  "result": {
+    "utc": "2026-12-21T17:59:16.559+00:00",
+    "files_uploaded": 15,
+    "files_uploaded_for_the_allow_list_test": 3,
+    "uploaded_sha256_ok": true,
+    "uploaded_sha256_mismatch": {},
+    "tests_returncode": 0,
+    "tests_last_line": "OK",
+    "tests_ok": true
+  }
+}
+exit=0

@@ -1,0 +1,8 @@
+[2026-12-21T18:02:24.851+00:00] step c2
+Traceback (most recent call last):
+  File "/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/req1126_board.py", line 586, in <module>
+    main()
+  File "/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261222/zybo/tools/req1126_board.py", line 581, in main
+    raise RuntimeError(entry["error"])
+RuntimeError: KeyError: 'bitstream_sha256'
+exit=1

@@ -1,0 +1,862 @@
+{
+  "board_host": "xilinx@192.168.1.2",
+  "copies_dir": "/home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/copies/build",
+  "copies_sha256_verified": {
+    "copy1": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+    "copy2": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+    "copy3": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6"
+  },
+  "history": [
+    {
+      "duration_s": 15.346,
+      "ok": true,
+      "result": {
+        "board": {
+          "bchlib_as_xilinx": true,
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "free_space": "/dev/root        29G  9.1G   18G  34% /",
+          "frozen_files_sha256": [
+            "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+            "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+            "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+            "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit"
+          ],
+          "listeners": [],
+          "pl_services": [],
+          "python_numpy": "3.6.5 1.13.3",
+          "uname": "Linux 4.19.0-xilinx armv7l"
+        },
+        "board_host": "xilinx@192.168.1.2",
+        "ethernet_link_carrier": "1",
+        "ok": true,
+        "ssh": true,
+        "sudo_on_board": true,
+        "usb_jtag_serial_on_host": true,
+        "utc": "2026-12-21T17:57:20.092+00:00"
+      },
+      "utc": "2026-12-21T17:57:35.438+00:00"
+    },
+    {
+      "duration_s": 101.121,
+      "ok": true,
+      "result": {
+        "files_uploaded": 15,
+        "files_uploaded_for_the_allow_list_test": 3,
+        "tests_last_line": "OK",
+        "tests_ok": true,
+        "tests_returncode": 0,
+        "uploaded_sha256_mismatch": {},
+        "uploaded_sha256_ok": true,
+        "utc": "2026-12-21T17:59:16.559+00:00"
+      },
+      "utc": "2026-12-21T17:59:16.560+00:00"
+    },
+    {
+      "duration_s": 31.059,
+      "ok": true,
+      "result": {
+        "bit": "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+        "device_id": "210251A08870",
+        "dry_run": {
+          "backend": "mmio",
+          "dry_run": true,
+          "evaluations": 9,
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "seconds_per_read": [
+            0.5397027680010069,
+            0.5389138489990728,
+            0.5398980999998457,
+            0.5406316040025558,
+            0.5405927840001823,
+            0.5399663630014402,
+            0.5395864509991952,
+            0.5397649580008874,
+            0.539747876002366
+          ],
+          "t": 64,
+          "written": null
+        },
+        "parameters": {
+          "device_id": "210251A08870",
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "m": 13,
+          "t": 64
+        },
+        "sha256": "033ab2feba23ef88e8dc294338b240207006988e9ae9d6ff79ce99886bfdea0f",
+        "summary": {
+          "backend": "mmio",
+          "device_id": "210251A08870",
+          "ecc_bytes": 104,
+          "evaluations": 9,
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "m": 13,
+          "seconds_per_read": [
+            0.5446126220012957,
+            0.5449415059993044,
+            0.5460555919999024,
+            0.5456383730015659,
+            0.5454388270009076,
+            0.5454727430005732,
+            0.5453316140010429,
+            0.5450387329983641,
+            0.5458055540002533
+          ],
+          "sha256": "033ab2feba23ef88e8dc294338b240207006988e9ae9d6ff79ce99886bfdea0f",
+          "t": 64,
+          "written": "/home/xilinx/puf/req1126_20261204/out/enrollment_210251A08870.json"
+        },
+        "utc": "2026-12-21T18:01:04.144+00:00"
+      },
+      "utc": "2026-12-21T18:01:04.144+00:00"
+    },
+    {
+      "duration_s": 61.704,
+      "ok": true,
+      "result": {
+        "c": 4045,
+        "max_request_to_ku_s": 1.7347247079997032,
+        "median_kdf_s": 1.0808639970018703,
+        "min_kdf_s": 1.078993506002007,
+        "sha256": "e7bcc34c04450418e455f80beabcc2d6b78954d530b0bd015e57a01bcf18d8f3",
+        "stdout": "{\"c\": 4045, \"device_id\": \"210251A08870\", \"max_kdf_s\": 1.1082380410007318, \"median_kdf_s\": 1.0808639970018703, \"min_kdf_s\": 1.078993506002007, \"seconds_per_iteration_us\": 267.017787498844, \"t_fix_s\": 2.1}",
+        "t_fix_s": 2.1,
+        "t_fix_trials": 20,
+        "utc": "2026-12-21T18:02:05.848+00:00"
+      },
+      "utc": "2026-12-21T18:02:05.848+00:00"
+    },
+    {
+      "error": "KeyError: 'bitstream_sha256'",
+      "ok": false,
+      "result": null
+    },
+    {
+      "duration_s": 100.707,
+      "ok": true,
+      "result": {
+        "files_uploaded": 15,
+        "files_uploaded_for_the_allow_list_test": 3,
+        "tests_last_line": "OK",
+        "tests_ok": true,
+        "tests_returncode": 0,
+        "uploaded_sha256_mismatch": {},
+        "uploaded_sha256_ok": true,
+        "utc": "2026-12-21T18:09:11.917+00:00"
+      },
+      "utc": "2026-12-21T18:09:11.917+00:00"
+    },
+    {
+      "duration_s": 228.435,
+      "ok": true,
+      "result": {
+        "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+        "frozen_reloaded": true,
+        "groups": [
+          {
+            "array_sha256": "f0c9cc96d6506e19dc8ea0cda33479296dfc66218f00e8b18a74730905b9e0c7",
+            "array_shape": [
+              9,
+              4096,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:09:52.993+00:00",
+            "host_time_start_utc": "2026-12-21T18:09:41.857+00:00",
+            "label": "frozen_K",
+            "xadc_end_C": 56.967877197092,
+            "xadc_start_C": 56.844836425608
+          },
+          {
+            "array_sha256": "f54a424998d1060ad0b40f1b9a2a99434d883a1271eac9827d07f94635a2fe11",
+            "array_shape": [
+              9,
+              4096,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:10:26.587+00:00",
+            "host_time_start_utc": "2026-12-21T18:10:15.473+00:00",
+            "label": "copy1_K",
+            "xadc_end_C": 56.59875488264,
+            "xadc_start_C": 57.090917968576
+          },
+          {
+            "array_sha256": "60c14153630793013f2ea9fe9dab76c285686685c2a4039527103b6905540c8f",
+            "array_shape": [
+              100000,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:10:48.770+00:00",
+            "host_time_start_utc": "2026-12-21T18:10:29.595+00:00",
+            "label": "copy1_X",
+            "xadc_end_C": 56.967877197092,
+            "xadc_start_C": 56.967877197092
+          },
+          {
+            "array_sha256": "8ac7ecfc361d4095cd46add0014ed77215189df483fd0fd6d036308cd8887483",
+            "array_shape": [
+              9,
+              4096,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:11:22.365+00:00",
+            "host_time_start_utc": "2026-12-21T18:11:11.230+00:00",
+            "label": "copy2_K",
+            "xadc_end_C": 56.844836425608,
+            "xadc_start_C": 57.21395874006
+          },
+          {
+            "array_sha256": "07f475e9657d32e06fecf7d32f87568a816a877991b9b36b70a93b0d8bf687cc",
+            "array_shape": [
+              100000,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:11:44.673+00:00",
+            "host_time_start_utc": "2026-12-21T18:11:25.303+00:00",
+            "label": "copy2_X",
+            "xadc_end_C": 56.844836425608,
+            "xadc_start_C": 57.21395874006
+          },
+          {
+            "array_sha256": "7190f07c2e8a9d9dd9c50750b1dd46f31214dbe845f11d4ca92a5d1e74d46042",
+            "array_shape": [
+              9,
+              4096,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:12:18.413+00:00",
+            "host_time_start_utc": "2026-12-21T18:12:07.287+00:00",
+            "label": "copy3_K",
+            "xadc_end_C": 56.967877197092,
+            "xadc_start_C": 57.21395874006
+          },
+          {
+            "array_sha256": "bd9cdd2d6d53d9787d30330c20b41e305e43c541d1ec8ac4056fe0c80cfeb03a",
+            "array_shape": [
+              100000,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:12:40.737+00:00",
+            "host_time_start_utc": "2026-12-21T18:12:21.351+00:00",
+            "label": "copy3_X",
+            "xadc_end_C": 56.967877197092,
+            "xadc_start_C": 56.967877197092
+          }
+        ],
+        "utc": "2026-12-21T18:13:00.353+00:00"
+      },
+      "utc": "2026-12-21T18:13:00.353+00:00"
+    },
+    {
+      "duration_s": 62.208,
+      "ok": true,
+      "result": {
+        "bit": "/home/xilinx/puf/req1126_20261204/copy1.bit",
+        "device_id": "210251A08870-copy1",
+        "dry_run": {
+          "backend": "mmio",
+          "dry_run": true,
+          "evaluations": 9,
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "seconds_per_read": [
+            0.5447530070014182,
+            0.5452736029983498,
+            0.5458685359990341,
+            0.5455047499999637,
+            0.5468392849979864,
+            0.5449475019995589,
+            0.5446305529985693,
+            0.5449621219995606,
+            0.5443300010010717
+          ],
+          "t": 64,
+          "written": null
+        },
+        "sha256": "eec6e0c66f8511ab85d722b6d6e051bd694468614f42ed1474899d4bc56317e9",
+        "summary": {
+          "backend": "mmio",
+          "device_id": "210251A08870-copy1",
+          "ecc_bytes": 104,
+          "evaluations": 9,
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "m": 13,
+          "seconds_per_read": [
+            0.5411260149994632,
+            0.5357239160002791,
+            0.5376851390028605,
+            0.535710897998797,
+            0.5367836929981422,
+            0.5356594430013502,
+            0.5349584229988977,
+            0.5348179009997693,
+            0.5365567189983267
+          ],
+          "sha256": "eec6e0c66f8511ab85d722b6d6e051bd694468614f42ed1474899d4bc56317e9",
+          "t": 64,
+          "written": "/home/xilinx/puf/req1126_20261204/out/enrollment_copy1.json"
+        },
+        "unlock_check": {
+          "host_round_trip_s_including_t_fix": 2.124,
+          "iterations": 4045,
+          "lock_success": true,
+          "passphrase": "random, used once, not recorded; no derive was sent; the request went over stdin",
+          "service_log_events": [
+            "startup",
+            "listening",
+            "unlock_ok",
+            "lock"
+          ],
+          "t_fix_s": 2.1,
+          "unlock_error": null,
+          "unlock_reply_keys": [
+            "device_id",
+            "success"
+          ],
+          "unlock_success": true
+        },
+        "utc": "2026-12-21T18:14:02.561+00:00"
+      },
+      "utc": "2026-12-21T18:14:02.561+00:00"
+    },
+    {
+      "duration_s": 21.248,
+      "ok": true,
+      "result": {
+        "board_left_with": {
+          "bitstream_name": "frozen",
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "fpga_manager_state": "operating",
+          "research_service_argv": [
+            "python3",
+            "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+            "--bit",
+            "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+            "--port",
+            "3040",
+            "--base",
+            "0x40000000"
+          ]
+        },
+        "remaining": [],
+        "removed": [
+          "/home/xilinx/puf/req1120_20261124/module/module_enroll.py",
+          "/home/xilinx/puf/req1126_20261204/module/module_enroll.py"
+        ],
+        "utc": "2026-12-21T18:14:23.810+00:00"
+      },
+      "utc": "2026-12-21T18:14:23.810+00:00"
+    },
+    {
+      "duration_s": 0.0,
+      "ok": true,
+      "result": {
+        "file": "zybo/timing/unlock_timing_210251A08870.json",
+        "group1": {
+          "acquire_s": {
+            "count": 20,
+            "max_s": 0.5649084620017675,
+            "median_s": 0.5442205665021902,
+            "min_s": 0.542781209001987
+          },
+          "derive_round_trip_s": {
+            "count": 20,
+            "max_s": 0.023775582998496247,
+            "median_s": 0.02284498450171668,
+            "min_s": 0.022620864998316392
+          },
+          "fe_s": {
+            "count": 20,
+            "max_s": 0.06091027300135465,
+            "median_s": 0.05727021600068838,
+            "min_s": 0.055659285997535335
+          },
+          "kdf_s": {
+            "count": 20,
+            "max_s": 1.1437165239985916,
+            "median_s": 1.08635979850078,
+            "min_s": 1.08289372299987
+          },
+          "unlock_round_trip_s": {
+            "count": 20,
+            "max_s": 2.1241653860015504,
+            "median_s": 2.1238920344985672,
+            "min_s": 2.123447246001888
+          }
+        },
+        "group2": {
+          "failed_round_trip_s": {
+            "count": 20,
+            "max_s": 2.1247837459995935,
+            "median_s": 2.1238269774985383,
+            "min_s": 2.1233332170013455
+          },
+          "overrun": {
+            "z6_modified": 0,
+            "z6_owner": 0
+          },
+          "successful_round_trip_s": {
+            "count": 20,
+            "max_s": 2.124079219000123,
+            "median_s": 2.1236543925006117,
+            "min_s": 2.1231143010008964
+          }
+        },
+        "utc": "2026-12-21T18:33:57.172+00:00"
+      },
+      "utc": "2026-12-21T18:30:34.122+00:00"
+    },
+    {
+      "duration_s": 0.0,
+      "ok": true,
+      "result": {
+        "challenges_total": 100,
+        "commands_rejected": 100,
+        "commands_sent": 100,
+        "puf_reads_by_rejected_commands": 0,
+        "unlock_after_success": true
+      },
+      "utc": "2026-12-21T18:33:57.173+00:00"
+    }
+  ],
+  "schema": "req_1126.boards.run_status/1",
+  "steps": {
+    "c2": {
+      "duration_s": 228.435,
+      "ok": true,
+      "result": {
+        "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+        "frozen_reloaded": true,
+        "groups": [
+          {
+            "array_sha256": "f0c9cc96d6506e19dc8ea0cda33479296dfc66218f00e8b18a74730905b9e0c7",
+            "array_shape": [
+              9,
+              4096,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:09:52.993+00:00",
+            "host_time_start_utc": "2026-12-21T18:09:41.857+00:00",
+            "label": "frozen_K",
+            "xadc_end_C": 56.967877197092,
+            "xadc_start_C": 56.844836425608
+          },
+          {
+            "array_sha256": "f54a424998d1060ad0b40f1b9a2a99434d883a1271eac9827d07f94635a2fe11",
+            "array_shape": [
+              9,
+              4096,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:10:26.587+00:00",
+            "host_time_start_utc": "2026-12-21T18:10:15.473+00:00",
+            "label": "copy1_K",
+            "xadc_end_C": 56.59875488264,
+            "xadc_start_C": 57.090917968576
+          },
+          {
+            "array_sha256": "60c14153630793013f2ea9fe9dab76c285686685c2a4039527103b6905540c8f",
+            "array_shape": [
+              100000,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:10:48.770+00:00",
+            "host_time_start_utc": "2026-12-21T18:10:29.595+00:00",
+            "label": "copy1_X",
+            "xadc_end_C": 56.967877197092,
+            "xadc_start_C": 56.967877197092
+          },
+          {
+            "array_sha256": "8ac7ecfc361d4095cd46add0014ed77215189df483fd0fd6d036308cd8887483",
+            "array_shape": [
+              9,
+              4096,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:11:22.365+00:00",
+            "host_time_start_utc": "2026-12-21T18:11:11.230+00:00",
+            "label": "copy2_K",
+            "xadc_end_C": 56.844836425608,
+            "xadc_start_C": 57.21395874006
+          },
+          {
+            "array_sha256": "07f475e9657d32e06fecf7d32f87568a816a877991b9b36b70a93b0d8bf687cc",
+            "array_shape": [
+              100000,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:11:44.673+00:00",
+            "host_time_start_utc": "2026-12-21T18:11:25.303+00:00",
+            "label": "copy2_X",
+            "xadc_end_C": 56.844836425608,
+            "xadc_start_C": 57.21395874006
+          },
+          {
+            "array_sha256": "7190f07c2e8a9d9dd9c50750b1dd46f31214dbe845f11d4ca92a5d1e74d46042",
+            "array_shape": [
+              9,
+              4096,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:12:18.413+00:00",
+            "host_time_start_utc": "2026-12-21T18:12:07.287+00:00",
+            "label": "copy3_K",
+            "xadc_end_C": 56.967877197092,
+            "xadc_start_C": 57.21395874006
+          },
+          {
+            "array_sha256": "bd9cdd2d6d53d9787d30330c20b41e305e43c541d1ec8ac4056fe0c80cfeb03a",
+            "array_shape": [
+              100000,
+              4
+            ],
+            "host_time_end_utc": "2026-12-21T18:12:40.737+00:00",
+            "host_time_start_utc": "2026-12-21T18:12:21.351+00:00",
+            "label": "copy3_X",
+            "xadc_end_C": 56.967877197092,
+            "xadc_start_C": 56.967877197092
+          }
+        ],
+        "utc": "2026-12-21T18:13:00.353+00:00"
+      },
+      "utc": "2026-12-21T18:13:00.353+00:00"
+    },
+    "c3": {
+      "duration_s": 62.208,
+      "ok": true,
+      "result": {
+        "bit": "/home/xilinx/puf/req1126_20261204/copy1.bit",
+        "device_id": "210251A08870-copy1",
+        "dry_run": {
+          "backend": "mmio",
+          "dry_run": true,
+          "evaluations": 9,
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "seconds_per_read": [
+            0.5447530070014182,
+            0.5452736029983498,
+            0.5458685359990341,
+            0.5455047499999637,
+            0.5468392849979864,
+            0.5449475019995589,
+            0.5446305529985693,
+            0.5449621219995606,
+            0.5443300010010717
+          ],
+          "t": 64,
+          "written": null
+        },
+        "sha256": "eec6e0c66f8511ab85d722b6d6e051bd694468614f42ed1474899d4bc56317e9",
+        "summary": {
+          "backend": "mmio",
+          "device_id": "210251A08870-copy1",
+          "ecc_bytes": 104,
+          "evaluations": 9,
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "m": 13,
+          "seconds_per_read": [
+            0.5411260149994632,
+            0.5357239160002791,
+            0.5376851390028605,
+            0.535710897998797,
+            0.5367836929981422,
+            0.5356594430013502,
+            0.5349584229988977,
+            0.5348179009997693,
+            0.5365567189983267
+          ],
+          "sha256": "eec6e0c66f8511ab85d722b6d6e051bd694468614f42ed1474899d4bc56317e9",
+          "t": 64,
+          "written": "/home/xilinx/puf/req1126_20261204/out/enrollment_copy1.json"
+        },
+        "unlock_check": {
+          "host_round_trip_s_including_t_fix": 2.124,
+          "iterations": 4045,
+          "lock_success": true,
+          "passphrase": "random, used once, not recorded; no derive was sent; the request went over stdin",
+          "service_log_events": [
+            "startup",
+            "listening",
+            "unlock_ok",
+            "lock"
+          ],
+          "t_fix_s": 2.1,
+          "unlock_error": null,
+          "unlock_reply_keys": [
+            "device_id",
+            "success"
+          ],
+          "unlock_success": true
+        },
+        "utc": "2026-12-21T18:14:02.561+00:00"
+      },
+      "utc": "2026-12-21T18:14:02.561+00:00"
+    },
+    "check": {
+      "duration_s": 15.346,
+      "ok": true,
+      "result": {
+        "board": {
+          "bchlib_as_xilinx": true,
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "free_space": "/dev/root        29G  9.1G   18G  34% /",
+          "frozen_files_sha256": [
+            "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+            "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+            "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+            "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit"
+          ],
+          "listeners": [],
+          "pl_services": [],
+          "python_numpy": "3.6.5 1.13.3",
+          "uname": "Linux 4.19.0-xilinx armv7l"
+        },
+        "board_host": "xilinx@192.168.1.2",
+        "ethernet_link_carrier": "1",
+        "ok": true,
+        "ssh": true,
+        "sudo_on_board": true,
+        "usb_jtag_serial_on_host": true,
+        "utc": "2026-12-21T17:57:20.092+00:00"
+      },
+      "utc": "2026-12-21T17:57:35.438+00:00"
+    },
+    "prep": {
+      "duration_s": 100.707,
+      "ok": true,
+      "result": {
+        "files_uploaded": 15,
+        "files_uploaded_for_the_allow_list_test": 3,
+        "tests_last_line": "OK",
+        "tests_ok": true,
+        "tests_returncode": 0,
+        "uploaded_sha256_mismatch": {},
+        "uploaded_sha256_ok": true,
+        "utc": "2026-12-21T18:09:11.917+00:00"
+      },
+      "utc": "2026-12-21T18:09:11.917+00:00"
+    },
+    "seal": {
+      "duration_s": 21.248,
+      "ok": true,
+      "result": {
+        "board_left_with": {
+          "bitstream_name": "frozen",
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "fpga_manager_state": "operating",
+          "research_service_argv": [
+            "python3",
+            "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+            "--bit",
+            "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+            "--port",
+            "3040",
+            "--base",
+            "0x40000000"
+          ]
+        },
+        "remaining": [],
+        "removed": [
+          "/home/xilinx/puf/req1120_20261124/module/module_enroll.py",
+          "/home/xilinx/puf/req1126_20261204/module/module_enroll.py"
+        ],
+        "utc": "2026-12-21T18:14:23.810+00:00"
+      },
+      "utc": "2026-12-21T18:14:23.810+00:00"
+    },
+    "z4": {
+      "duration_s": 31.059,
+      "ok": true,
+      "result": {
+        "bit": "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+        "device_id": "210251A08870",
+        "dry_run": {
+          "backend": "mmio",
+          "dry_run": true,
+          "evaluations": 9,
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "seconds_per_read": [
+            0.5397027680010069,
+            0.5389138489990728,
+            0.5398980999998457,
+            0.5406316040025558,
+            0.5405927840001823,
+            0.5399663630014402,
+            0.5395864509991952,
+            0.5397649580008874,
+            0.539747876002366
+          ],
+          "t": 64,
+          "written": null
+        },
+        "parameters": {
+          "device_id": "210251A08870",
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "m": 13,
+          "t": 64
+        },
+        "sha256": "033ab2feba23ef88e8dc294338b240207006988e9ae9d6ff79ce99886bfdea0f",
+        "summary": {
+          "backend": "mmio",
+          "device_id": "210251A08870",
+          "ecc_bytes": 104,
+          "evaluations": 9,
+          "lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "m": 13,
+          "seconds_per_read": [
+            0.5446126220012957,
+            0.5449415059993044,
+            0.5460555919999024,
+            0.5456383730015659,
+            0.5454388270009076,
+            0.5454727430005732,
+            0.5453316140010429,
+            0.5450387329983641,
+            0.5458055540002533
+          ],
+          "sha256": "033ab2feba23ef88e8dc294338b240207006988e9ae9d6ff79ce99886bfdea0f",
+          "t": 64,
+          "written": "/home/xilinx/puf/req1126_20261204/out/enrollment_210251A08870.json"
+        },
+        "utc": "2026-12-21T18:01:04.144+00:00"
+      },
+      "utc": "2026-12-21T18:01:04.144+00:00"
+    },
+    "z5": {
+      "duration_s": 61.704,
+      "ok": true,
+      "result": {
+        "c": 4045,
+        "max_request_to_ku_s": 1.7347247079997032,
+        "median_kdf_s": 1.0808639970018703,
+        "min_kdf_s": 1.078993506002007,
+        "sha256": "e7bcc34c04450418e455f80beabcc2d6b78954d530b0bd015e57a01bcf18d8f3",
+        "stdout": "{\"c\": 4045, \"device_id\": \"210251A08870\", \"max_kdf_s\": 1.1082380410007318, \"median_kdf_s\": 1.0808639970018703, \"min_kdf_s\": 1.078993506002007, \"seconds_per_iteration_us\": 267.017787498844, \"t_fix_s\": 2.1}",
+        "t_fix_s": 2.1,
+        "t_fix_trials": 20,
+        "utc": "2026-12-21T18:02:05.848+00:00"
+      },
+      "utc": "2026-12-21T18:02:05.848+00:00"
+    },
+    "z6": {
+      "duration_s": 0.0,
+      "ok": true,
+      "result": {
+        "file": "zybo/timing/unlock_timing_210251A08870.json",
+        "group1": {
+          "acquire_s": {
+            "count": 20,
+            "max_s": 0.5649084620017675,
+            "median_s": 0.5442205665021902,
+            "min_s": 0.542781209001987
+          },
+          "derive_round_trip_s": {
+            "count": 20,
+            "max_s": 0.023775582998496247,
+            "median_s": 0.02284498450171668,
+            "min_s": 0.022620864998316392
+          },
+          "fe_s": {
+            "count": 20,
+            "max_s": 0.06091027300135465,
+            "median_s": 0.05727021600068838,
+            "min_s": 0.055659285997535335
+          },
+          "kdf_s": {
+            "count": 20,
+            "max_s": 1.1437165239985916,
+            "median_s": 1.08635979850078,
+            "min_s": 1.08289372299987
+          },
+          "unlock_round_trip_s": {
+            "count": 20,
+            "max_s": 2.1241653860015504,
+            "median_s": 2.1238920344985672,
+            "min_s": 2.123447246001888
+          }
+        },
+        "group2": {
+          "failed_round_trip_s": {
+            "count": 20,
+            "max_s": 2.1247837459995935,
+            "median_s": 2.1238269774985383,
+            "min_s": 2.1233332170013455
+          },
+          "overrun": {
+            "z6_modified": 0,
+            "z6_owner": 0
+          },
+          "successful_round_trip_s": {
+            "count": 20,
+            "max_s": 2.124079219000123,
+            "median_s": 2.1236543925006117,
+            "min_s": 2.1231143010008964
+          }
+        },
+        "utc": "2026-12-21T18:33:57.172+00:00"
+      },
+      "utc": "2026-12-21T18:30:34.122+00:00"
+    },
+    "z7": {
+      "duration_s": 0.0,
+      "ok": true,
+      "result": {
+        "challenges_total": 100,
+        "commands_rejected": 100,
+        "commands_sent": 100,
+        "puf_reads_by_rejected_commands": 0,
+        "unlock_after_success": true
+      },
+      "utc": "2026-12-21T18:33:57.173+00:00"
+    }
+  }
+}

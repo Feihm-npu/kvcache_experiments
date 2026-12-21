@@ -1,0 +1,10 @@
+# Z1 evidence: USB identity of board 1's on-board JTAG-SMT2, read on the build host
+# date: 2026-12-22T02:26:17+08:00
+# command: lsusb -v -d 0403:6014   (fields iManufacturer, iProduct, iSerial)
+  bcdDevice            9.00
+  iManufacturer           1 Digilent
+  iProduct                2 Digilent USB Device
+  iSerial                 3 210251A08870
+
+# sysfs: /sys/bus/usb/devices/1-5/serial serial=210251A08870 product=Digilent USB Device vid:pid=0403:6014
+# check step of the runner (logs/boards/check/): usb_jtag_serial_on_host = true

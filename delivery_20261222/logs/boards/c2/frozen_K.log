@@ -1,0 +1,9 @@
+frozen_K repeat 1 apuf_lanes: 4096 challenges 0.537 s 56.845 C
+frozen_K repeat 2 apuf_lanes: 4096 challenges 0.536 s 56.599 C
+frozen_K repeat 3 apuf_lanes: 4096 challenges 0.535 s 56.476 C
+frozen_K repeat 4 apuf_lanes: 4096 challenges 0.544 s 56.599 C
+frozen_K repeat 5 apuf_lanes: 4096 challenges 0.533 s 56.722 C
+frozen_K repeat 6 apuf_lanes: 4096 challenges 0.540 s 56.476 C
+frozen_K repeat 7 apuf_lanes: 4096 challenges 0.538 s 56.476 C
+frozen_K repeat 8 apuf_lanes: 4096 challenges 0.571 s 56.353 C
+frozen_K repeat 9 apuf_lanes: 4096 challenges 0.558 s 56.722 C

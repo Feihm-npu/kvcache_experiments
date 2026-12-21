@@ -1,0 +1,941 @@
+{
+  "after_reload": {
+    "bitstream_name": "frozen",
+    "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+    "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+    "fpga_manager_state": "operating",
+    "research_service_argv": [
+      "python3",
+      "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+      "--bit",
+      "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+      "--port",
+      "3040",
+      "--base",
+      "0x40000000"
+    ]
+  },
+  "bitstream_files": "the .bit files of part C1 as delivered in delivery_20261204/copies/build (read from /home/fei-zl-share/fei_space/puf_exp/kvcache_experiments/delivery_20261204/copies/build; SHA-256 of each file checked against the allow-list before every load)",
+  "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+  "challenge_sets": {
+    "K": {
+      "file_sha256": "00ca5b2ec93521515a05cf88e430c81f2290b826a431fbc7bbe237239a93b2b6",
+      "path": "/home/xilinx/puf/req1126_20261204/module/challenges_K.npy",
+      "raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5"
+    },
+    "X": {
+      "file_sha256": "def29c4141c2760ffcf5ef7ab850f53080de4fd4f2229d6208dc156acd88eace",
+      "path": "/home/xilinx/puf/req1126_20261204/challenges.npy",
+      "raw_sha256": "3c66523a7df30edbab19526a020288c6a6872e4e5af4d8175b4275a4c55b925f"
+    }
+  },
+  "copies": {
+    "copy1": {
+      "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+      "offset": {
+        "dX": 0,
+        "dY": 50
+      }
+    },
+    "copy2": {
+      "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+      "offset": {
+        "dX": 0,
+        "dY": -15
+      }
+    },
+    "copy3": {
+      "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+      "offset": {
+        "dX": 0,
+        "dY": 60
+      }
+    }
+  },
+  "families": [
+    "apuf_lanes"
+  ],
+  "groups": [
+    {
+      "array_dtype": "int8",
+      "array_file": "reads/frozen_K_apuf_lanes.npy",
+      "array_file_board": {
+        "file": "logs/boards/c2/work/frozen_K/apuf_lanes.npy",
+        "sha256": "351f63546c14f62a6e8b49da78bec20d2ec6d020e562e7bfd9b73ed5b70cf6fd",
+        "shape": [
+          9,
+          4096,
+          4
+        ]
+      },
+      "array_file_note": "byte for byte the board's file",
+      "array_sha256": "f0c9cc96d6506e19dc8ea0cda33479296dfc66218f00e8b18a74730905b9e0c7",
+      "array_shape": [
+        9,
+        4096,
+        4
+      ],
+      "array_shape_board": [
+        9,
+        4096,
+        4
+      ],
+      "array_values_are_0_or_1": true,
+      "array_values_sha256": "f0d3cb62f2086361d0c50b2eb5de967e06a7dd6c5abbcaac3c7dcafe74b07c82",
+      "bitstream_name": "frozen",
+      "bitstream_path": "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+      "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+      "board_monotonic_s_first_read_start": 21600.163043575,
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "boot_id_end": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenge_file": "/home/xilinx/puf/req1126_20261204/module/challenges_K.npy",
+      "challenges": 4096,
+      "challenges_raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5",
+      "families": [
+        "apuf_lanes"
+      ],
+      "host_time_end_utc": "2026-12-21T18:09:52.993+00:00",
+      "host_time_start_utc": "2026-12-21T18:09:41.857+00:00",
+      "label": "frozen_K",
+      "raw_response_processing": "save wire bytes 0..3 in lane order; drop the service's XOR byte",
+      "reads": [
+        {
+          "array_row": 0,
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 0,
+          "read_duration_s": 0.5367572750001273,
+          "read_start_board_monotonic_s": 21600.163043575,
+          "repeat_index": 0,
+          "xadc_end_C": 56.475714111156,
+          "xadc_start_C": 56.844836425608
+        },
+        {
+          "array_row": 1,
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 1,
+          "read_duration_s": 0.5361357589972613,
+          "read_start_board_monotonic_s": 21600.713018769,
+          "repeat_index": 1,
+          "xadc_end_C": 56.59875488264,
+          "xadc_start_C": 56.59875488264
+        },
+        {
+          "array_row": 2,
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 2,
+          "read_duration_s": 0.5350786420021905,
+          "read_start_board_monotonic_s": 21601.263868934,
+          "repeat_index": 2,
+          "xadc_end_C": 56.59875488264,
+          "xadc_start_C": 56.475714111156
+        },
+        {
+          "array_row": 3,
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 3,
+          "read_duration_s": 0.5435898379982973,
+          "read_start_board_monotonic_s": 21601.815239521,
+          "repeat_index": 3,
+          "xadc_end_C": 56.475714111156,
+          "xadc_start_C": 56.59875488264
+        },
+        {
+          "array_row": 4,
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 4,
+          "read_duration_s": 0.5327011160006805,
+          "read_start_board_monotonic_s": 21602.376863511,
+          "repeat_index": 4,
+          "xadc_end_C": 56.475714111156,
+          "xadc_start_C": 56.721795654124
+        },
+        {
+          "array_row": 5,
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 5,
+          "read_duration_s": 0.5401500859989028,
+          "read_start_board_monotonic_s": 21602.929090376,
+          "repeat_index": 5,
+          "xadc_end_C": 56.352673339672,
+          "xadc_start_C": 56.475714111156
+        },
+        {
+          "array_row": 6,
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 6,
+          "read_duration_s": 0.5381468419982411,
+          "read_start_board_monotonic_s": 21603.490502878,
+          "repeat_index": 6,
+          "xadc_end_C": 56.352673339672,
+          "xadc_start_C": 56.475714111156
+        },
+        {
+          "array_row": 7,
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 7,
+          "read_duration_s": 0.5707673489996523,
+          "read_start_board_monotonic_s": 21604.051260312,
+          "repeat_index": 7,
+          "xadc_end_C": 56.721795654124,
+          "xadc_start_C": 56.352673339672
+        },
+        {
+          "array_row": 8,
+          "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 8,
+          "read_duration_s": 0.5576559229994018,
+          "read_start_board_monotonic_s": 21604.651605513,
+          "repeat_index": 8,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 56.721795654124
+        }
+      ],
+      "repeats": 9,
+      "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+      "research_service_argv": [
+        "python3",
+        "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+        "--bit",
+        "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+        "--port",
+        "3040",
+        "--base",
+        "0x40000000"
+      ],
+      "tool_sha256": "9429e606f1ad56df682b9828ec96cdecd7064f2eea8ab15bde4525a1098cc775",
+      "xadc_end_C": 56.967877197092,
+      "xadc_start_C": 56.844836425608,
+      "xadc_vccint_mV_first_read": 993.1640625,
+      "xadc_vccint_mV_last_read": 993.896484375
+    },
+    {
+      "array_dtype": "int8",
+      "array_file": "reads/copy1_K_apuf_lanes.npy",
+      "array_file_board": {
+        "file": "logs/boards/c2/work/copy1_K/apuf_lanes.npy",
+        "sha256": "12dc029394499d90331f2c1883e84dc06e9cb59f1a6cf58b7e800f7387776c90",
+        "shape": [
+          9,
+          4096,
+          4
+        ]
+      },
+      "array_file_note": "byte for byte the board's file",
+      "array_sha256": "f54a424998d1060ad0b40f1b9a2a99434d883a1271eac9827d07f94635a2fe11",
+      "array_shape": [
+        9,
+        4096,
+        4
+      ],
+      "array_shape_board": [
+        9,
+        4096,
+        4
+      ],
+      "array_values_are_0_or_1": true,
+      "array_values_sha256": "19c5f2436c2986b74d00edcec7d4a856113342c28473198ccad9521fd39f1de8",
+      "bitstream_name": "copy1",
+      "bitstream_path": "/home/xilinx/puf/req1126_20261204/copy1.bit",
+      "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+      "board_monotonic_s_first_read_start": 21633.856145239,
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "boot_id_end": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenge_file": "/home/xilinx/puf/req1126_20261204/module/challenges_K.npy",
+      "challenges": 4096,
+      "challenges_raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5",
+      "families": [
+        "apuf_lanes"
+      ],
+      "host_time_end_utc": "2026-12-21T18:10:26.587+00:00",
+      "host_time_start_utc": "2026-12-21T18:10:15.473+00:00",
+      "label": "copy1_K",
+      "raw_response_processing": "save wire bytes 0..3 in lane order; drop the service's XOR byte",
+      "reads": [
+        {
+          "array_row": 0,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 0,
+          "read_duration_s": 0.5286232970029232,
+          "read_start_board_monotonic_s": 21633.856145239,
+          "repeat_index": 0,
+          "xadc_end_C": 56.721795654124,
+          "xadc_start_C": 57.090917968576
+        },
+        {
+          "array_row": 1,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 1,
+          "read_duration_s": 0.5258952709991718,
+          "read_start_board_monotonic_s": 21634.398063042,
+          "repeat_index": 1,
+          "xadc_end_C": 56.59875488264,
+          "xadc_start_C": 56.967877197092
+        },
+        {
+          "array_row": 2,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 2,
+          "read_duration_s": 0.5359503620020405,
+          "read_start_board_monotonic_s": 21634.938685808,
+          "repeat_index": 2,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 56.844836425608
+        },
+        {
+          "array_row": 3,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 3,
+          "read_duration_s": 0.5423078089988849,
+          "read_start_board_monotonic_s": 21635.491078102,
+          "repeat_index": 3,
+          "xadc_end_C": 56.721795654124,
+          "xadc_start_C": 56.721795654124
+        },
+        {
+          "array_row": 4,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 4,
+          "read_duration_s": 0.5276358740011347,
+          "read_start_board_monotonic_s": 21636.05657985,
+          "repeat_index": 4,
+          "xadc_end_C": 56.721795654124,
+          "xadc_start_C": 56.844836425608
+        },
+        {
+          "array_row": 5,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 5,
+          "read_duration_s": 0.5299734170002921,
+          "read_start_board_monotonic_s": 21636.603902027,
+          "repeat_index": 5,
+          "xadc_end_C": 56.59875488264,
+          "xadc_start_C": 56.59875488264
+        },
+        {
+          "array_row": 6,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 6,
+          "read_duration_s": 0.5286768549995031,
+          "read_start_board_monotonic_s": 21637.155245338,
+          "repeat_index": 6,
+          "xadc_end_C": 56.721795654124,
+          "xadc_start_C": 56.721795654124
+        },
+        {
+          "array_row": 7,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 7,
+          "read_duration_s": 0.5282546769994951,
+          "read_start_board_monotonic_s": 21637.706043063,
+          "repeat_index": 7,
+          "xadc_end_C": 56.721795654124,
+          "xadc_start_C": 56.844836425608
+        },
+        {
+          "array_row": 8,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 8,
+          "read_duration_s": 0.5256669909977063,
+          "read_start_board_monotonic_s": 21638.257859681,
+          "repeat_index": 8,
+          "xadc_end_C": 56.59875488264,
+          "xadc_start_C": 56.844836425608
+        }
+      ],
+      "repeats": 9,
+      "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+      "research_service_argv": [
+        "python3",
+        "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+        "--bit",
+        "/home/xilinx/puf/req1126_20261204/copy1.bit",
+        "--port",
+        "3040",
+        "--base",
+        "0x40000000"
+      ],
+      "tool_sha256": "9429e606f1ad56df682b9828ec96cdecd7064f2eea8ab15bde4525a1098cc775",
+      "xadc_end_C": 56.59875488264,
+      "xadc_start_C": 57.090917968576,
+      "xadc_vccint_mV_first_read": 993.1640625,
+      "xadc_vccint_mV_last_read": 993.1640625
+    },
+    {
+      "array_dtype": "int8",
+      "array_file": "reads/copy1_X_apuf_lanes.npy",
+      "array_file_board": {
+        "file": "logs/boards/c2/work/copy1_X/apuf_lanes.npy",
+        "sha256": "3af961da32d576400155c57b46a158b05fa439db9d96df08f928a1fd3383ddfc",
+        "shape": [
+          1,
+          100000,
+          4
+        ]
+      },
+      "array_file_note": "the board's (1, N, 4) array without its single repeat axis; same 400000 int8 values",
+      "array_sha256": "60c14153630793013f2ea9fe9dab76c285686685c2a4039527103b6905540c8f",
+      "array_shape": [
+        100000,
+        4
+      ],
+      "array_shape_board": [
+        1,
+        100000,
+        4
+      ],
+      "array_values_are_0_or_1": true,
+      "array_values_sha256": "af0fbd541cd96a70f140f75085a2291d6544a4fe55c84164a6f4925851a9d86a",
+      "bitstream_name": "copy1",
+      "bitstream_path": "/home/xilinx/puf/req1126_20261204/copy1.bit",
+      "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+      "board_monotonic_s_first_read_start": 21649.038218058,
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "boot_id_end": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenge_file": "/home/xilinx/puf/req1126_20261204/challenges.npy",
+      "challenges": 100000,
+      "challenges_raw_sha256": "3c66523a7df30edbab19526a020288c6a6872e4e5af4d8175b4275a4c55b925f",
+      "families": [
+        "apuf_lanes"
+      ],
+      "host_time_end_utc": "2026-12-21T18:10:48.770+00:00",
+      "host_time_start_utc": "2026-12-21T18:10:29.595+00:00",
+      "label": "copy1_X",
+      "raw_response_processing": "save wire bytes 0..3 in lane order; drop the service's XOR byte",
+      "reads": [
+        {
+          "array_row": 0,
+          "bitstream_sha256": "44400f5ffb620c4cbf1abe43be44004fd64ff08cc542f91bca097330011ec0c8",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 0,
+          "read_duration_s": 11.932313969999086,
+          "read_start_board_monotonic_s": 21649.038218058,
+          "repeat_index": 0,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 56.967877197092
+        }
+      ],
+      "repeats": 1,
+      "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+      "research_service_argv": [
+        "python3",
+        "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+        "--bit",
+        "/home/xilinx/puf/req1126_20261204/copy1.bit",
+        "--port",
+        "3040",
+        "--base",
+        "0x40000000"
+      ],
+      "tool_sha256": "9429e606f1ad56df682b9828ec96cdecd7064f2eea8ab15bde4525a1098cc775",
+      "xadc_end_C": 56.967877197092,
+      "xadc_start_C": 56.967877197092,
+      "xadc_vccint_mV_first_read": 993.1640625,
+      "xadc_vccint_mV_last_read": 993.1640625
+    },
+    {
+      "array_dtype": "int8",
+      "array_file": "reads/copy2_K_apuf_lanes.npy",
+      "array_file_board": {
+        "file": "logs/boards/c2/work/copy2_K/apuf_lanes.npy",
+        "sha256": "1c3c81b3bc40e959cc24f4f8342626a7cb641118d04f40f95d4a24b0ccd268d3",
+        "shape": [
+          9,
+          4096,
+          4
+        ]
+      },
+      "array_file_note": "byte for byte the board's file",
+      "array_sha256": "8ac7ecfc361d4095cd46add0014ed77215189df483fd0fd6d036308cd8887483",
+      "array_shape": [
+        9,
+        4096,
+        4
+      ],
+      "array_shape_board": [
+        9,
+        4096,
+        4
+      ],
+      "array_values_are_0_or_1": true,
+      "array_values_sha256": "26f55d2449d1ffabd0aa96175c92bbfaf771a32429939a970db425c4b8f627d3",
+      "bitstream_name": "copy2",
+      "bitstream_path": "/home/xilinx/puf/req1126_20261204/copy2.bit",
+      "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+      "board_monotonic_s_first_read_start": 21689.53416262,
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "boot_id_end": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenge_file": "/home/xilinx/puf/req1126_20261204/module/challenges_K.npy",
+      "challenges": 4096,
+      "challenges_raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5",
+      "families": [
+        "apuf_lanes"
+      ],
+      "host_time_end_utc": "2026-12-21T18:11:22.365+00:00",
+      "host_time_start_utc": "2026-12-21T18:11:11.230+00:00",
+      "label": "copy2_K",
+      "raw_response_processing": "save wire bytes 0..3 in lane order; drop the service's XOR byte",
+      "reads": [
+        {
+          "array_row": 0,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 0,
+          "read_duration_s": 0.5315400399995269,
+          "read_start_board_monotonic_s": 21689.53416262,
+          "repeat_index": 0,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 57.21395874006
+        },
+        {
+          "array_row": 1,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 1,
+          "read_duration_s": 0.5358118670010299,
+          "read_start_board_monotonic_s": 21690.079013543,
+          "repeat_index": 1,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 56.967877197092
+        },
+        {
+          "array_row": 2,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 2,
+          "read_duration_s": 0.5359182890024385,
+          "read_start_board_monotonic_s": 21690.629539567,
+          "repeat_index": 2,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 56.967877197092
+        },
+        {
+          "array_row": 3,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 3,
+          "read_duration_s": 0.5328505399993446,
+          "read_start_board_monotonic_s": 21691.181939235,
+          "repeat_index": 3,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 56.967877197092
+        },
+        {
+          "array_row": 4,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 4,
+          "read_duration_s": 0.5328701420003199,
+          "read_start_board_monotonic_s": 21691.732814,
+          "repeat_index": 4,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 56.967877197092
+        },
+        {
+          "array_row": 5,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 5,
+          "read_duration_s": 0.5548224769991066,
+          "read_start_board_monotonic_s": 21692.285692963,
+          "repeat_index": 5,
+          "xadc_end_C": 57.090917968576,
+          "xadc_start_C": 57.090917968576
+        },
+        {
+          "array_row": 6,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 6,
+          "read_duration_s": 0.5646853369980818,
+          "read_start_board_monotonic_s": 21692.862825697,
+          "repeat_index": 6,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 57.090917968576
+        },
+        {
+          "array_row": 7,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 7,
+          "read_duration_s": 0.5360970889996679,
+          "read_start_board_monotonic_s": 21693.44989353,
+          "repeat_index": 7,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 56.967877197092
+        },
+        {
+          "array_row": 8,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 8,
+          "read_duration_s": 0.5358033129996329,
+          "read_start_board_monotonic_s": 21694.009723701,
+          "repeat_index": 8,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 56.967877197092
+        }
+      ],
+      "repeats": 9,
+      "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+      "research_service_argv": [
+        "python3",
+        "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+        "--bit",
+        "/home/xilinx/puf/req1126_20261204/copy2.bit",
+        "--port",
+        "3040",
+        "--base",
+        "0x40000000"
+      ],
+      "tool_sha256": "9429e606f1ad56df682b9828ec96cdecd7064f2eea8ab15bde4525a1098cc775",
+      "xadc_end_C": 56.844836425608,
+      "xadc_start_C": 57.21395874006,
+      "xadc_vccint_mV_first_read": 993.896484375,
+      "xadc_vccint_mV_last_read": 993.896484375
+    },
+    {
+      "array_dtype": "int8",
+      "array_file": "reads/copy2_X_apuf_lanes.npy",
+      "array_file_board": {
+        "file": "logs/boards/c2/work/copy2_X/apuf_lanes.npy",
+        "sha256": "7ac568abba1f9e9925c874377f482a0ac9120d7ad935e16397a53e11473f7e01",
+        "shape": [
+          1,
+          100000,
+          4
+        ]
+      },
+      "array_file_note": "the board's (1, N, 4) array without its single repeat axis; same 400000 int8 values",
+      "array_sha256": "07f475e9657d32e06fecf7d32f87568a816a877991b9b36b70a93b0d8bf687cc",
+      "array_shape": [
+        100000,
+        4
+      ],
+      "array_shape_board": [
+        1,
+        100000,
+        4
+      ],
+      "array_values_are_0_or_1": true,
+      "array_values_sha256": "d99de61c4c3a633c41a305247fce1e658e525a564409c5f1a397aee554942bea",
+      "bitstream_name": "copy2",
+      "bitstream_path": "/home/xilinx/puf/req1126_20261204/copy2.bit",
+      "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+      "board_monotonic_s_first_read_start": 21704.773883418,
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "boot_id_end": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenge_file": "/home/xilinx/puf/req1126_20261204/challenges.npy",
+      "challenges": 100000,
+      "challenges_raw_sha256": "3c66523a7df30edbab19526a020288c6a6872e4e5af4d8175b4275a4c55b925f",
+      "families": [
+        "apuf_lanes"
+      ],
+      "host_time_end_utc": "2026-12-21T18:11:44.673+00:00",
+      "host_time_start_utc": "2026-12-21T18:11:25.303+00:00",
+      "label": "copy2_X",
+      "raw_response_processing": "save wire bytes 0..3 in lane order; drop the service's XOR byte",
+      "reads": [
+        {
+          "array_row": 0,
+          "bitstream_sha256": "4f84219312927ca591af72de85a0f6e1f12ba22bc1ee4a65e2374eb349bcbbb5",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 0,
+          "read_duration_s": 12.035688965999725,
+          "read_start_board_monotonic_s": 21704.773883418,
+          "repeat_index": 0,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 57.21395874006
+        }
+      ],
+      "repeats": 1,
+      "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+      "research_service_argv": [
+        "python3",
+        "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+        "--bit",
+        "/home/xilinx/puf/req1126_20261204/copy2.bit",
+        "--port",
+        "3040",
+        "--base",
+        "0x40000000"
+      ],
+      "tool_sha256": "9429e606f1ad56df682b9828ec96cdecd7064f2eea8ab15bde4525a1098cc775",
+      "xadc_end_C": 56.844836425608,
+      "xadc_start_C": 57.21395874006,
+      "xadc_vccint_mV_first_read": 993.1640625,
+      "xadc_vccint_mV_last_read": 993.1640625
+    },
+    {
+      "array_dtype": "int8",
+      "array_file": "reads/copy3_K_apuf_lanes.npy",
+      "array_file_board": {
+        "file": "logs/boards/c2/work/copy3_K/apuf_lanes.npy",
+        "sha256": "1271a2bb6949a81b69bdb0a193cfce59f58686f899ff4f901a38a9e791f519f9",
+        "shape": [
+          9,
+          4096,
+          4
+        ]
+      },
+      "array_file_note": "byte for byte the board's file",
+      "array_sha256": "7190f07c2e8a9d9dd9c50750b1dd46f31214dbe845f11d4ca92a5d1e74d46042",
+      "array_shape": [
+        9,
+        4096,
+        4
+      ],
+      "array_shape_board": [
+        9,
+        4096,
+        4
+      ],
+      "array_values_are_0_or_1": true,
+      "array_values_sha256": "2de312406bc2a430699acf2c8ff665e2165682e32cc1d63050bdc37e1363b130",
+      "bitstream_name": "copy3",
+      "bitstream_path": "/home/xilinx/puf/req1126_20261204/copy3.bit",
+      "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+      "board_monotonic_s_first_read_start": 21745.665365868,
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "boot_id_end": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenge_file": "/home/xilinx/puf/req1126_20261204/module/challenges_K.npy",
+      "challenges": 4096,
+      "challenges_raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5",
+      "families": [
+        "apuf_lanes"
+      ],
+      "host_time_end_utc": "2026-12-21T18:12:18.413+00:00",
+      "host_time_start_utc": "2026-12-21T18:12:07.287+00:00",
+      "label": "copy3_K",
+      "raw_response_processing": "save wire bytes 0..3 in lane order; drop the service's XOR byte",
+      "reads": [
+        {
+          "array_row": 0,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 0,
+          "read_duration_s": 0.5322132609981054,
+          "read_start_board_monotonic_s": 21745.665365868,
+          "repeat_index": 0,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 57.21395874006
+        },
+        {
+          "array_row": 1,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 1,
+          "read_duration_s": 0.5353001080002286,
+          "read_start_board_monotonic_s": 21746.211014261,
+          "repeat_index": 1,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 57.090917968576
+        },
+        {
+          "array_row": 2,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 2,
+          "read_duration_s": 0.5350562860003265,
+          "read_start_board_monotonic_s": 21746.761214833,
+          "repeat_index": 2,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 57.090917968576
+        },
+        {
+          "array_row": 3,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 3,
+          "read_duration_s": 0.5339841399982106,
+          "read_start_board_monotonic_s": 21747.312803631,
+          "repeat_index": 3,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 56.967877197092
+        },
+        {
+          "array_row": 4,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 4,
+          "read_duration_s": 0.5321590839994315,
+          "read_start_board_monotonic_s": 21747.864724553,
+          "repeat_index": 4,
+          "xadc_end_C": 56.721795654124,
+          "xadc_start_C": 56.721795654124
+        },
+        {
+          "array_row": 5,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 5,
+          "read_duration_s": 0.5288842839981953,
+          "read_start_board_monotonic_s": 21748.417052068,
+          "repeat_index": 5,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 56.844836425608
+        },
+        {
+          "array_row": 6,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 6,
+          "read_duration_s": 0.5289227629982634,
+          "read_start_board_monotonic_s": 21748.967396912,
+          "repeat_index": 6,
+          "xadc_end_C": 56.59875488264,
+          "xadc_start_C": 56.967877197092
+        },
+        {
+          "array_row": 7,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 7,
+          "read_duration_s": 0.5384890790010104,
+          "read_start_board_monotonic_s": 21749.51863231,
+          "repeat_index": 7,
+          "xadc_end_C": 56.844836425608,
+          "xadc_start_C": 56.967877197092
+        },
+        {
+          "array_row": 8,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 8,
+          "read_duration_s": 0.534743553998851,
+          "read_start_board_monotonic_s": 21750.081135043,
+          "repeat_index": 8,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 56.844836425608
+        }
+      ],
+      "repeats": 9,
+      "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+      "research_service_argv": [
+        "python3",
+        "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+        "--bit",
+        "/home/xilinx/puf/req1126_20261204/copy3.bit",
+        "--port",
+        "3040",
+        "--base",
+        "0x40000000"
+      ],
+      "tool_sha256": "9429e606f1ad56df682b9828ec96cdecd7064f2eea8ab15bde4525a1098cc775",
+      "xadc_end_C": 56.967877197092,
+      "xadc_start_C": 57.21395874006,
+      "xadc_vccint_mV_first_read": 993.1640625,
+      "xadc_vccint_mV_last_read": 993.1640625
+    },
+    {
+      "array_dtype": "int8",
+      "array_file": "reads/copy3_X_apuf_lanes.npy",
+      "array_file_board": {
+        "file": "logs/boards/c2/work/copy3_X/apuf_lanes.npy",
+        "sha256": "a6bd89c30262c421a6186f2309e20fe16dc561b102f9f05e1b2d889c7f7e5db3",
+        "shape": [
+          1,
+          100000,
+          4
+        ]
+      },
+      "array_file_note": "the board's (1, N, 4) array without its single repeat axis; same 400000 int8 values",
+      "array_sha256": "bd9cdd2d6d53d9787d30330c20b41e305e43c541d1ec8ac4056fe0c80cfeb03a",
+      "array_shape": [
+        100000,
+        4
+      ],
+      "array_shape_board": [
+        1,
+        100000,
+        4
+      ],
+      "array_values_are_0_or_1": true,
+      "array_values_sha256": "97828b3d8647566de28769035488d03d089931f5f3e615d646954daef0b26b10",
+      "bitstream_name": "copy3",
+      "bitstream_path": "/home/xilinx/puf/req1126_20261204/copy3.bit",
+      "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+      "board_monotonic_s_first_read_start": 21760.920617922,
+      "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "boot_id_end": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+      "challenge_file": "/home/xilinx/puf/req1126_20261204/challenges.npy",
+      "challenges": 100000,
+      "challenges_raw_sha256": "3c66523a7df30edbab19526a020288c6a6872e4e5af4d8175b4275a4c55b925f",
+      "families": [
+        "apuf_lanes"
+      ],
+      "host_time_end_utc": "2026-12-21T18:12:40.737+00:00",
+      "host_time_start_utc": "2026-12-21T18:12:21.351+00:00",
+      "label": "copy3_X",
+      "raw_response_processing": "save wire bytes 0..3 in lane order; drop the service's XOR byte",
+      "reads": [
+        {
+          "array_row": 0,
+          "bitstream_sha256": "84c1c4a6f79a76e076413fdb33c46694cf6bdbe4c6fe132d93053e82aa8b5ab6",
+          "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+          "index": 0,
+          "read_duration_s": 12.021622022002703,
+          "read_start_board_monotonic_s": 21760.920617922,
+          "repeat_index": 0,
+          "xadc_end_C": 56.967877197092,
+          "xadc_start_C": 56.967877197092
+        }
+      ],
+      "repeats": 1,
+      "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+      "research_service_argv": [
+        "python3",
+        "/home/xilinx/puf/puf_server_apuf_ff_20260917.py",
+        "--bit",
+        "/home/xilinx/puf/req1126_20261204/copy3.bit",
+        "--port",
+        "3040",
+        "--base",
+        "0x40000000"
+      ],
+      "tool_sha256": "9429e606f1ad56df682b9828ec96cdecd7064f2eea8ab15bde4525a1098cc775",
+      "xadc_end_C": 56.967877197092,
+      "xadc_start_C": 56.967877197092,
+      "xadc_vccint_mV_first_read": 991.69921875,
+      "xadc_vccint_mV_last_read": 993.1640625
+    }
+  ],
+  "order": [
+    "frozen_K: frozen bitstream loaded, K x 9",
+    "copy1: copy loaded, K x 9; then X x 1 on the same service and PL (offset {'dX': 0, 'dY': 50})",
+    "copy2: copy loaded, K x 9; then X x 1 on the same service and PL (offset {'dX': 0, 'dY': -15})",
+    "copy3: copy loaded, K x 9; then X x 1 on the same service and PL (offset {'dX': 0, 'dY': 60})",
+    "frozen bitstream loaded again; research service left running on it"
+  ],
+  "raw_directories": {
+    "copy1_K": "logs/boards/c2/work/copy1_K/",
+    "copy1_X": "logs/boards/c2/work/copy1_X/",
+    "copy2_K": "logs/boards/c2/work/copy2_K/",
+    "copy2_X": "logs/boards/c2/work/copy2_X/",
+    "copy3_K": "logs/boards/c2/work/copy3_K/",
+    "copy3_X": "logs/boards/c2/work/copy3_X/",
+    "frozen_K": "logs/boards/c2/work/frozen_K/"
+  },
+  "raw_response_processing": "save wire bytes 0..3 in lane order; drop the service's XOR byte; nothing else",
+  "requirement": "C2",
+  "same_boot_for_all_groups": true,
+  "schema": "req_1126.copies.reads/1",
+  "serial": "210251A08870"
+}

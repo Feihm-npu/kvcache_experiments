@@ -1,0 +1,12 @@
+{"backend": "mmio", "dry_run": true, "evaluations": 9, "lanes": [0, 1, 2, 3], "seconds_per_read": [0.5397027680010069, 0.5389138489990728, 0.5398980999998457, 0.5406316040025558, 0.5405927840001823, 0.5399663630014402, 0.5395864509991952, 0.5397649580008874, 0.539747876002366], "t": 64, "written": null}
+{"backend": "mmio", "bitstream_name": "frozen system_wrapper_apuf_ff_20260917.bit", "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd", "board_monotonic_s": 21058.3962568, "device_id": "210251A08870", "event": "start", "k_raw_sha256": "6743daa679eaf86c3cba25c028728774bcf4a80f214b17d9b9e2e31cec55acd5", "lanes": [0, 1, 2, 3], "module_core_sha256": "80e8b35a6ff7c55bfab9a96120db09ab78e67942a133d62406c08f4b8d89dd8e", "module_enroll_sha256": "cdd4caa08fd1ffdd457305d97ee4c81f6ec4f32d0acc64708f125aa86c519dac", "pl_programmed_by_module": true, "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5", "t": 64}
+{"board_monotonic_s": 21059.045585966, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.5397027680010069}
+{"board_monotonic_s": 21059.584878379, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.5389138489990728}
+{"board_monotonic_s": 21060.125116562, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.5398980999998457}
+{"board_monotonic_s": 21060.666090598, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.5406316040025558}
+{"board_monotonic_s": 21061.207033431, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.5405927840001823}
+{"board_monotonic_s": 21061.747345097, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.5399663630014402}
+{"board_monotonic_s": 21062.287274784, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.5395864509991952}
+{"board_monotonic_s": 21062.827388108, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.5397649580008874}
+{"board_monotonic_s": 21063.367481656, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.539747876002366}
+{"board_monotonic_s": 21063.424712594, "evaluations": 9, "event": "dry_run", "written": false}

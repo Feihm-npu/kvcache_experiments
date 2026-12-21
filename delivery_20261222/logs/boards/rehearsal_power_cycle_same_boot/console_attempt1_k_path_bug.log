@@ -1,0 +1,23 @@
+[2026-12-21T18:36:51.275+00:00] step rehearsal
+Traceback (most recent call last):
+  File "/tmp/opencode/z67_rehearsal/delivery/zybo/tools/power_cycle_campaign.py", line 441, in <module>
+    main()
+  File "/tmp/opencode/z67_rehearsal/delivery/zybo/tools/power_cycle_campaign.py", line 409, in main
+    remote.run(["python3", REMOTE_DIR + "/zybo_board.py", "read", "--challenges",
+  File "/tmp/opencode/z67_rehearsal/delivery/zybo/tools/host_common.py", line 53, in run
+    raise RuntimeError("remote command failed ({}): {}\n{}".format(
+RuntimeError: remote command failed (python3): python3 /home/xilinx/puf/req1126_20261204/zybo_board.py read --challenges /home/xilinx/puf/req1126_20261204/challenges_K.npy --repeats 1 --label rehearsal_same_boot_not_a_power_cycle --out /home/xilinx/puf/req1126_20261204/out/boot_rehearsal
+Traceback (most recent call last):
+  File "/home/xilinx/puf/req1126_20261204/zybo_board.py", line 616, in <module>
+    main()
+  File "/home/xilinx/puf/req1126_20261204/zybo_board.py", line 606, in main
+    do_read(args)
+  File "/home/xilinx/puf/req1126_20261204/zybo_board.py", line 264, in do_read
+    c, raw_sha, wire = load_challenges(args.challenges)
+  File "/home/xilinx/puf/req1126_20261204/zybo_board.py", line 198, in load_challenges
+    c = np.load(path, allow_pickle=False)
+  File "/usr/lib/python3/dist-packages/numpy/lib/npyio.py", line 370, in load
+    fid = open(file, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: '/home/xilinx/puf/req1126_20261204/challenges_K.npy'
+
+exit=1

@@ -1,0 +1,9 @@
+# Z1 evidence: eth0 MAC and address of the running board 1, read over SSH (snapshot of zybo_board.py)
+# date: 2026-12-22T02:26:17+08:00
+logs/boards/c2/work/copy1_K/board_before.json: eth0_mac=00:0a:35:00:1e:53 addresses=['eth0             UP             192.168.2.99/24 192.168.1.2/24'] boot_id=b0ba8bdc-2c46-4844-97f8-1f78af736e72 serial(devicetree)=None model=None cpu_part=['0xc09']
+logs/boards/c2/work/copy1_X/board_before.json: eth0_mac=00:0a:35:00:1e:53 addresses=['eth0             UP             192.168.2.99/24 192.168.1.2/24'] boot_id=b0ba8bdc-2c46-4844-97f8-1f78af736e72 serial(devicetree)=None model=None cpu_part=['0xc09']
+logs/boards/c2/work/copy2_K/board_before.json: eth0_mac=00:0a:35:00:1e:53 addresses=['eth0             UP             192.168.2.99/24 192.168.1.2/24'] boot_id=b0ba8bdc-2c46-4844-97f8-1f78af736e72 serial(devicetree)=None model=None cpu_part=['0xc09']
+logs/boards/c2/work/copy2_X/board_before.json: eth0_mac=00:0a:35:00:1e:53 addresses=['eth0             UP             192.168.2.99/24 192.168.1.2/24'] boot_id=b0ba8bdc-2c46-4844-97f8-1f78af736e72 serial(devicetree)=None model=None cpu_part=['0xc09']
+logs/boards/c2/work/copy3_K/board_before.json: eth0_mac=00:0a:35:00:1e:53 addresses=['eth0             UP             192.168.2.99/24 192.168.1.2/24'] boot_id=b0ba8bdc-2c46-4844-97f8-1f78af736e72 serial(devicetree)=None model=None cpu_part=['0xc09']
+logs/boards/c2/work/copy3_X/board_before.json: eth0_mac=00:0a:35:00:1e:53 addresses=['eth0             UP             192.168.2.99/24 192.168.1.2/24'] boot_id=b0ba8bdc-2c46-4844-97f8-1f78af736e72 serial(devicetree)=None model=None cpu_part=['0xc09']
+logs/boards/c2/work/frozen_K/board_before.json: eth0_mac=00:0a:35:00:1e:53 addresses=['eth0             UP             192.168.2.99/24 192.168.1.2/24'] boot_id=b0ba8bdc-2c46-4844-97f8-1f78af736e72 serial(devicetree)=None model=None cpu_part=['0xc09']

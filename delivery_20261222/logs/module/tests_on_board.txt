@@ -1,0 +1,301 @@
+test_ecc_side_errors_within_budget_are_corrected (test_module.Bch) ... ok
+test_rejects_garbage_and_wrong_lengths (test_module.Bch) ... ok
+test_selftest_and_limits (test_module.Bch) ... ok
+test_hmac_matches_hmac_module (test_module.BitHelpers) ... ok
+test_pack_unpack_match_plain_reference (test_module.BitHelpers) ... ok
+test_toeplitz_matches_reference (test_module.BitHelpers) ... ok
+test_unlock_key_matches_reference (test_module.BitHelpers) ... ok
+test_allow_list_holds_the_frozen_bitstream_and_the_copies (test_module.BitstreamAllowList)
+The allow-list is exactly the frozen bitstream and the three C1 copies (file SHA-256). ... {"board_monotonic_s": 21485.359399224, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0034748969992506318}
+{"board_monotonic_s": 21485.363310441, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0035070029989583418}
+{"board_monotonic_s": 21485.367046002, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0034036049983114935}
+{"board_monotonic_s": 21485.370834948, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0034701420008786954}
+{"board_monotonic_s": 21485.374625121, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034635090014489833}
+{"board_monotonic_s": 21485.378357742, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003410486999200657}
+{"board_monotonic_s": 21485.382121563, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.003448886996920919}
+{"board_monotonic_s": 21485.385839683, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0033951760015042964}
+{"board_monotonic_s": 21485.389563424, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0034054829993692692}
+ok
+test_bitstream_outside_the_allow_list_refuses_to_start (test_module.BitstreamAllowList) ... {"board_monotonic_s": 21485.700823159, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0034060830002999865}
+{"board_monotonic_s": 21485.704633618, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.003449724001256982}
+{"board_monotonic_s": 21485.708358208, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.003399167999305064}
+{"board_monotonic_s": 21485.712144202, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0034651919995667413}
+{"board_monotonic_s": 21485.715856348, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0033880769988172688}
+{"board_monotonic_s": 21485.719674097, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003497501998936059}
+{"board_monotonic_s": 21485.723489458, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.003491933999612229}
+{"board_monotonic_s": 21485.727198589, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003382650000276044}
+{"board_monotonic_s": 21485.730991057, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0034749360020214226}
+ok
+test_copy_files_hash_to_the_allow_listed_sha256 (test_module.BitstreamAllowList)
+When this directory sits in the delivery (or on the board after req1126_board.py prep), the ... {"board_monotonic_s": 21495.599361533, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.003447815997787984}
+{"board_monotonic_s": 21495.603285939, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0035206120010116138}
+{"board_monotonic_s": 21495.60703401, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0034165739998570643}
+{"board_monotonic_s": 21495.610901043, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.003543137998349266}
+{"board_monotonic_s": 21495.614621427, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0033929669989447575}
+{"board_monotonic_s": 21495.618369876, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003430922999541508}
+{"board_monotonic_s": 21495.622168197, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034825980001187418}
+{"board_monotonic_s": 21495.625956828, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003466460999334231}
+{"board_monotonic_s": 21495.629693043, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0034137869988626335}
+ok
+test_frozen_bitstream_passes_the_allow_list (test_module.BitstreamAllowList)
+Positive control: with the frozen bitstream the image gets past the allow-list. It then stops for ... {"board_monotonic_s": 21495.939148647, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0032931870009633712}
+{"board_monotonic_s": 21495.942980757, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0034749719998217188}
+{"board_monotonic_s": 21495.94670697, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0033937619991775136}
+{"board_monotonic_s": 21495.950538063, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0035051519989792723}
+{"board_monotonic_s": 21495.954254827, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.00339153700042516}
+{"board_monotonic_s": 21495.95796385, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003390740999748232}
+{"board_monotonic_s": 21495.961775236, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034981710014108103}
+{"board_monotonic_s": 21495.965482792, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0033853349996206816}
+{"board_monotonic_s": 21495.969176752, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0033770219997677486}
+ok
+test_calibrate (test_module.CommandLine) ... ok
+test_calibrate_t_fix_with_the_deployment_image (test_module.CommandLine)
+Z5 (2): T_fix = 1.2 x max(acquire_s + fe_s + kdf_s) over the measured unlocks, rounded up to 0.1 s. ... {"board_monotonic_s": 21506.121335171, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.003359581001859624}
+{"board_monotonic_s": 21506.12512145, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.003385281001101248}
+{"board_monotonic_s": 21506.128792961, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.00334261199895991}
+{"board_monotonic_s": 21506.132492162, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.003380022000783356}
+{"board_monotonic_s": 21506.136120473, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0033040080015780404}
+{"board_monotonic_s": 21506.139753026, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003315317997476086}
+{"board_monotonic_s": 21506.143444082, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.003317984999739565}
+{"board_monotonic_s": 21506.147098271, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0033345869996992406}
+{"board_monotonic_s": 21506.150785907, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0033707369984767865}
+ok
+test_enroll_dry_run_writes_nothing_and_live_needs_root (test_module.CommandLine) ... ok
+test_enroll_once_no_overwrite_and_output_is_public_only (test_module.CommandLine) ... ok
+test_serve_image_refuses_bad_enrollment_and_needs_k (test_module.CommandLine) ... ok
+test_derive_before_unlock_is_locked (test_module.EndToEnd) ... {"board_monotonic_s": 21524.790942282, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.003453758999967249}
+{"board_monotonic_s": 21524.794743469, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.003392526999959955}
+{"board_monotonic_s": 21524.798401534, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0033255629969062284}
+{"board_monotonic_s": 21524.802106663, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0033846480000647716}
+{"board_monotonic_s": 21524.805738394, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0033072930018533953}
+{"board_monotonic_s": 21524.809371442, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003312261000246508}
+{"board_monotonic_s": 21524.813096326, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034078739990945905}
+{"board_monotonic_s": 21524.816775157, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0033518700001877733}
+{"board_monotonic_s": 21524.820465961, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.003369423000549432}
+ok
+test_enrollment_moved_to_another_device_fails (test_module.EndToEnd) ... {"board_monotonic_s": 21525.277436146, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0032857500009413343}
+{"board_monotonic_s": 21525.281186116, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0033973139979934786}
+{"board_monotonic_s": 21525.284900458, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0033825810023699887}
+{"board_monotonic_s": 21525.288558754, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.003335069999593543}
+{"board_monotonic_s": 21525.292246558, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0033663180001894943}
+{"board_monotonic_s": 21525.29590754, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003339142000186257}
+{"board_monotonic_s": 21525.29959472, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0033684750014799647}
+{"board_monotonic_s": 21525.303296069, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003380472000571899}
+{"board_monotonic_s": 21525.306979688, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.003358328998729121}
+ok
+test_failed_unlock_also_runs_c_kdf_iterations (test_module.EndToEnd)
+Z3.1 / Z3 test: a failed unlock performs c KDF iterations exactly like a successful one. ... {"board_monotonic_s": 21526.044422608, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0035215499992773402}
+{"board_monotonic_s": 21526.048141165, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0033596009998291265}
+{"board_monotonic_s": 21526.051872767, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.003396945998247247}
+{"board_monotonic_s": 21526.055513531, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.003310133997729281}
+{"board_monotonic_s": 21526.059164837, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.003329417999339057}
+{"board_monotonic_s": 21526.062833528, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003351120001752861}
+{"board_monotonic_s": 21526.06649162, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0033381659995939117}
+{"board_monotonic_s": 21526.070264642, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003456393002124969}
+{"board_monotonic_s": 21526.073942093, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0033516629991936497}
+ok
+test_failed_unlock_logs_no_distinction (test_module.EndToEnd) ... {"board_monotonic_s": 21527.193201582, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0033413340024708305}
+{"board_monotonic_s": 21527.196922497, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0033630600009928457}
+{"board_monotonic_s": 21527.200658583, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.003402824997465359}
+{"board_monotonic_s": 21527.20432215, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0033364500013703946}
+{"board_monotonic_s": 21527.208000534, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0033515220020490233}
+{"board_monotonic_s": 21527.211719263, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003396953998162644}
+{"board_monotonic_s": 21527.215366288, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0033244049991481006}
+{"board_monotonic_s": 21527.219038093, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003351732000737684}
+{"board_monotonic_s": 21527.222713141, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.003356952001922764}
+ok
+test_log_holds_no_secrets (test_module.EndToEnd) ... {"board_monotonic_s": 21527.950141413, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0033866039993881714}
+{"board_monotonic_s": 21527.953876968, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.003380024998477893}
+{"board_monotonic_s": 21527.957557662, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0033468000001448672}
+{"board_monotonic_s": 21527.961286134, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0034039829988614656}
+{"board_monotonic_s": 21527.964946963, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0033325690019410104}
+{"board_monotonic_s": 21527.968602376, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003334416000143392}
+{"board_monotonic_s": 21527.972274124, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0033480420024716295}
+{"board_monotonic_s": 21527.975921749, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0033213209972018376}
+{"board_monotonic_s": 21527.979572113, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0033257009999942966}
+ok
+test_measure_off_no_timing_in_replies_or_logs (test_module.EndToEnd)
+Z3.3 / Z3 test: without --measure no reply and no log line holds a timing or a clock reading. ... {"board_monotonic_s": 21528.530409444, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0034382640005787835}
+{"board_monotonic_s": 21528.534235209, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0034679999989748467}
+{"board_monotonic_s": 21528.537990636, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.003423794998525409}
+{"board_monotonic_s": 21528.542044884, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0037245419989631046}
+{"board_monotonic_s": 21528.546612726, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0038303820001601707}
+{"board_monotonic_s": 21528.551172063, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003810168000200065}
+{"board_monotonic_s": 21528.556629198, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.003719642998476047}
+{"board_monotonic_s": 21528.561917397, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.004474769997614203}
+{"board_monotonic_s": 21528.56863477, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.004013656001916388}
+ok
+test_mixed_family_lanes_need_two_reads (test_module.EndToEnd) ... {"board_monotonic_s": 21529.692832307, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.003367710000020452}
+{"board_monotonic_s": 21529.696630751, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00344208900060039}
+{"board_monotonic_s": 21529.70043035, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0034697129995038267}
+{"board_monotonic_s": 21529.704178661, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0034220609995827544}
+{"board_monotonic_s": 21529.707905279, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.003400184999918565}
+{"board_monotonic_s": 21529.711689269, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.0034646099993551616}
+{"board_monotonic_s": 21529.715403719, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0033851459993456956}
+{"board_monotonic_s": 21529.719149213, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003425700000661891}
+{"board_monotonic_s": 21529.722896978, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.003427259998716181}
+{"board_monotonic_s": 21530.073062613, "evaluations": 2, "event": "read", "index": 1, "of": 9, "seconds": 0.006060111001715995}
+{"board_monotonic_s": 21530.079561625, "evaluations": 4, "event": "read", "index": 2, "of": 9, "seconds": 0.006143820999568561}
+{"board_monotonic_s": 21530.086222636, "evaluations": 6, "event": "read", "index": 3, "of": 9, "seconds": 0.006322550998447696}
+{"board_monotonic_s": 21530.092744198, "evaluations": 8, "event": "read", "index": 4, "of": 9, "seconds": 0.006184542002301896}
+{"board_monotonic_s": 21530.099206531, "evaluations": 10, "event": "read", "index": 5, "of": 9, "seconds": 0.0061287780008569825}
+{"board_monotonic_s": 21530.105671726, "evaluations": 12, "event": "read", "index": 6, "of": 9, "seconds": 0.006136722000519512}
+{"board_monotonic_s": 21530.112217096, "evaluations": 14, "event": "read", "index": 7, "of": 9, "seconds": 0.006208679998962907}
+{"board_monotonic_s": 21530.118658207, "evaluations": 16, "event": "read", "index": 8, "of": 9, "seconds": 0.006109758000093279}
+{"board_monotonic_s": 21530.125153651, "evaluations": 18, "event": "read", "index": 9, "of": 9, "seconds": 0.006166136998217553}
+ok
+test_modified_enrollment_always_fails_and_stays_locked (test_module.EndToEnd) ... {"board_monotonic_s": 21530.666679792, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.003343491000123322}
+{"board_monotonic_s": 21530.670554886, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0035196210010326467}
+{"board_monotonic_s": 21530.674307217, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0034163849995820783}
+{"board_monotonic_s": 21530.678042517, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.00340637100089225}
+{"board_monotonic_s": 21530.681814133, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.003447895000135759}
+{"board_monotonic_s": 21530.685505507, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003364916999998968}
+{"board_monotonic_s": 21530.689222252, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.003397028998733731}
+{"board_monotonic_s": 21530.69298694, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.00344773799952236}
+{"board_monotonic_s": 21530.696718205, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.003407820000575157}
+ok
+test_random_stand_in_for_r_differs_between_attempts (test_module.EndToEnd) ... {"board_monotonic_s": 21532.346133628, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0033195239993801806}
+{"board_monotonic_s": 21532.349921932, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0034269749994564336}
+{"board_monotonic_s": 21532.353733042, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.003419097000005422}
+{"board_monotonic_s": 21532.357461322, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.003402636000828352}
+{"board_monotonic_s": 21532.361249161, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034657140022318345}
+{"board_monotonic_s": 21532.364961022, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003384330000699265}
+{"board_monotonic_s": 21532.368689878, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.003408582000702154}
+{"board_monotonic_s": 21532.372446133, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003438938998442609}
+{"board_monotonic_s": 21532.376169835, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.003398583001398947}
+ok
+test_unlock_derive_lock_against_reference (test_module.EndToEnd) ... {"board_monotonic_s": 21533.05709448, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.003289421998488251}
+{"board_monotonic_s": 21533.060941959, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0034931670015794225}
+{"board_monotonic_s": 21533.064672012, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0033970380027312785}
+{"board_monotonic_s": 21533.068392306, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0033975719998124987}
+{"board_monotonic_s": 21533.072151939, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034410450025461614}
+{"board_monotonic_s": 21533.075911137, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003435881997575052}
+{"board_monotonic_s": 21533.079664677, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.003428067000641022}
+{"board_monotonic_s": 21533.083419669, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0034352219990978483}
+{"board_monotonic_s": 21533.087156997, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.003411399000469828}
+ok
+test_unsupported_requests (test_module.EndToEnd) ... {"board_monotonic_s": 21533.897031208, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0033202199992956594}
+{"board_monotonic_s": 21533.900908003, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.003517526998621179}
+{"board_monotonic_s": 21533.904640403, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.003399117998924339}
+{"board_monotonic_s": 21533.908388594, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0034213409999210853}
+{"board_monotonic_s": 21533.912183903, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034740689989121165}
+{"board_monotonic_s": 21533.915937368, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.0034255259997735266}
+{"board_monotonic_s": 21533.919673361, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034111470013158396}
+{"board_monotonic_s": 21533.923460075, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0034662599973671604}
+{"board_monotonic_s": 21533.927193347, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0034114259979105555}
+ok
+test_enrollment_matches_reference_formulas (test_module.EnrollmentValidation) ... {"board_monotonic_s": 21534.30405891, "evaluations": 2, "event": "read", "index": 1, "of": 9, "seconds": 0.006027254999935394}
+{"board_monotonic_s": 21534.310541197, "evaluations": 4, "event": "read", "index": 2, "of": 9, "seconds": 0.006124383999122074}
+{"board_monotonic_s": 21534.316974421, "evaluations": 6, "event": "read", "index": 3, "of": 9, "seconds": 0.00609534899922437}
+{"board_monotonic_s": 21534.32342518, "evaluations": 8, "event": "read", "index": 4, "of": 9, "seconds": 0.00612204899880453}
+{"board_monotonic_s": 21534.329848381, "evaluations": 10, "event": "read", "index": 5, "of": 9, "seconds": 0.006086165998567594}
+{"board_monotonic_s": 21534.336312523, "evaluations": 12, "event": "read", "index": 6, "of": 9, "seconds": 0.006079380000301171}
+{"board_monotonic_s": 21534.342798985, "evaluations": 14, "event": "read", "index": 7, "of": 9, "seconds": 0.006155004000902409}
+{"board_monotonic_s": 21534.349181251, "evaluations": 16, "event": "read", "index": 8, "of": 9, "seconds": 0.006047891998605337}
+{"board_monotonic_s": 21534.355650974, "evaluations": 18, "event": "read", "index": 9, "of": 9, "seconds": 0.006137602002127096}
+ok
+test_good_file_round_trips (test_module.EnrollmentValidation) ... {"board_monotonic_s": 21534.615161578, "evaluations": 2, "event": "read", "index": 1, "of": 9, "seconds": 0.006042560999048874}
+{"board_monotonic_s": 21534.621657985, "evaluations": 4, "event": "read", "index": 2, "of": 9, "seconds": 0.0061398449979606085}
+{"board_monotonic_s": 21534.628094905, "evaluations": 6, "event": "read", "index": 3, "of": 9, "seconds": 0.006097337998653529}
+{"board_monotonic_s": 21534.634578205, "evaluations": 8, "event": "read", "index": 4, "of": 9, "seconds": 0.00615063900113455}
+{"board_monotonic_s": 21534.641055604, "evaluations": 10, "event": "read", "index": 5, "of": 9, "seconds": 0.006140688001323724}
+{"board_monotonic_s": 21534.647453515, "evaluations": 12, "event": "read", "index": 6, "of": 9, "seconds": 0.006067488000553567}
+{"board_monotonic_s": 21534.653914192, "evaluations": 14, "event": "read", "index": 7, "of": 9, "seconds": 0.006133607999800006}
+{"board_monotonic_s": 21534.660394352, "evaluations": 16, "event": "read", "index": 8, "of": 9, "seconds": 0.006148995998955797}
+{"board_monotonic_s": 21534.666809909, "evaluations": 18, "event": "read", "index": 9, "of": 9, "seconds": 0.006085631997848395}
+ok
+test_mutations_are_rejected (test_module.EnrollmentValidation) ... {"board_monotonic_s": 21534.761720266, "evaluations": 2, "event": "read", "index": 1, "of": 9, "seconds": 0.006045706002623774}
+{"board_monotonic_s": 21534.768176602, "evaluations": 4, "event": "read", "index": 2, "of": 9, "seconds": 0.006105165000917623}
+{"board_monotonic_s": 21534.774657991, "evaluations": 6, "event": "read", "index": 3, "of": 9, "seconds": 0.006144986997242086}
+{"board_monotonic_s": 21534.78110413, "evaluations": 8, "event": "read", "index": 4, "of": 9, "seconds": 0.006110114998591598}
+{"board_monotonic_s": 21534.787510534, "evaluations": 10, "event": "read", "index": 5, "of": 9, "seconds": 0.006076893001591088}
+{"board_monotonic_s": 21534.793914982, "evaluations": 12, "event": "read", "index": 6, "of": 9, "seconds": 0.0060787589973188005}
+{"board_monotonic_s": 21534.800376499, "evaluations": 14, "event": "read", "index": 7, "of": 9, "seconds": 0.006127560001914389}
+{"board_monotonic_s": 21534.806833186, "evaluations": 16, "event": "read", "index": 8, "of": 9, "seconds": 0.006124548002844676}
+{"board_monotonic_s": 21534.813243065, "evaluations": 18, "event": "read", "index": 9, "of": 9, "seconds": 0.006083425003453158}
+ok
+test_overrun_is_answered_at_once_and_counted (test_module.FixedReplyTime) ... {"board_monotonic_s": 21534.916152583, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0033288330014329404}
+{"board_monotonic_s": 21534.919959865, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.00345491400003084}
+{"board_monotonic_s": 21534.923783959, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.003442818000621628}
+{"board_monotonic_s": 21534.92753833, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.003433067999139894}
+{"board_monotonic_s": 21534.931319854, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034619310026755556}
+{"board_monotonic_s": 21534.935072881, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.0034318349971727002}
+{"board_monotonic_s": 21534.938806156, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034130189997085836}
+{"board_monotonic_s": 21534.942593653, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0034728089995041955}
+{"board_monotonic_s": 21534.946343167, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0034242299989273306}
+ok
+test_success_and_failure_replies_arrive_at_t_fix (test_module.FixedReplyTime) ... {"board_monotonic_s": 21535.542053032, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0033646349984337576}
+{"board_monotonic_s": 21535.5458473, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0034449690028850455}
+{"board_monotonic_s": 21535.549541128, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0033696629980113357}
+{"board_monotonic_s": 21535.553335741, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0034755060005409177}
+{"board_monotonic_s": 21535.557070753, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.003413121001358377}
+{"board_monotonic_s": 21535.560867283, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.0034733819993562065}
+{"board_monotonic_s": 21535.564593725, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034045210013573524}
+{"board_monotonic_s": 21535.568317322, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0034050870017381385}
+{"board_monotonic_s": 21535.57208351, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.00345038099840167}
+ok
+test_without_t_fix_replies_go_out_at_once_and_bad_t_fix_is_refused (test_module.FixedReplyTime) ... {"board_monotonic_s": 21539.239860654, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0034155819994339254}
+{"board_monotonic_s": 21539.243739288, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0034691039982135408}
+{"board_monotonic_s": 21539.247488619, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.003419114997086581}
+{"board_monotonic_s": 21539.2513275, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0035109749987896066}
+{"board_monotonic_s": 21539.2551159, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034559129999252036}
+{"board_monotonic_s": 21539.258897904, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.0034552590004750527}
+{"board_monotonic_s": 21539.262706668, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034854389996326063}
+{"board_monotonic_s": 21539.266476696, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0034406399972795043}
+{"board_monotonic_s": 21539.270319864, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0035150910007359926}
+ok
+test_canary_and_foreign_content (test_module.SecretStore) ... ok
+test_leftover_of_earlier_instance_is_erased (test_module.SecretStore) ... ok
+test_memory_store_is_subclass_with_page (test_module.SecretStore) ... ok
+test_slots_and_erasure (test_module.SecretStore) ... ok
+test_measure_off_by_default_replies_and_log_hold_no_timing (test_module.ServiceProcess)
+Z3.3 / Z3 test: started without --measure, no reply and no log line carries a timing. ... {"board_monotonic_s": 21539.463388528, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0034035270000458695}
+{"board_monotonic_s": 21539.467211032, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0034568400005809963}
+{"board_monotonic_s": 21539.470993699, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0034465349999663886}
+{"board_monotonic_s": 21539.474750287, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0034254480015079025}
+{"board_monotonic_s": 21539.478493645, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034154970016970765}
+{"board_monotonic_s": 21539.482274185, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003454557001532521}
+{"board_monotonic_s": 21539.486014861, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034109580010408536}
+{"board_monotonic_s": 21539.489766716, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003427297000598628}
+{"board_monotonic_s": 21539.493570608, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0034204620023956522}
+ok
+test_measure_puts_step_timings_in_successful_unlock_replies_only (test_module.ServiceProcess) ... {"board_monotonic_s": 21543.115977941, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.003463072000158718}
+{"board_monotonic_s": 21543.119809676, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0034409250001772307}
+{"board_monotonic_s": 21543.123666947, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0034368209999229293}
+{"board_monotonic_s": 21543.127403291, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.003413544000068214}
+{"board_monotonic_s": 21543.131183834, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034621229970071}
+{"board_monotonic_s": 21543.134987906, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003483611999399727}
+{"board_monotonic_s": 21543.138729233, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.00342136199833476}
+{"board_monotonic_s": 21543.142544456, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003499062000628328}
+{"board_monotonic_s": 21543.146301614, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0034321200000704266}
+ok
+test_t_fix_option_delays_unlock_replies_success_and_failure_alike (test_module.ServiceProcess) ... {"board_monotonic_s": 21544.921622011, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.0034491210026317276}
+{"board_monotonic_s": 21544.925423216, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.003425014001550153}
+{"board_monotonic_s": 21544.929180449, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.0034315619996050373}
+{"board_monotonic_s": 21544.932984401, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0034845959999074694}
+{"board_monotonic_s": 21544.936717808, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034064700012095273}
+{"board_monotonic_s": 21544.940569607, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.003530669997417135}
+{"board_monotonic_s": 21544.944343136, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034500030014896765}
+{"board_monotonic_s": 21544.948137824, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.003477474001556402}
+{"board_monotonic_s": 21544.951911443, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.00345209399893065}
+ok
+{"board_monotonic_s": 21549.541747194, "evaluations": 1, "event": "read", "index": 1, "of": 9, "seconds": 0.003622788000939181}
+{"board_monotonic_s": 21549.545671644, "evaluations": 2, "event": "read", "index": 2, "of": 9, "seconds": 0.0035201190003135707}
+{"board_monotonic_s": 21549.549419418, "evaluations": 3, "event": "read", "index": 3, "of": 9, "seconds": 0.003416330997424666}
+{"board_monotonic_s": 21549.553253649, "evaluations": 4, "event": "read", "index": 4, "of": 9, "seconds": 0.0035114879974571522}
+{"board_monotonic_s": 21549.557044558, "evaluations": 5, "event": "read", "index": 5, "of": 9, "seconds": 0.0034640439989743754}
+{"board_monotonic_s": 21549.56086183, "evaluations": 6, "event": "read", "index": 6, "of": 9, "seconds": 0.0034934730028908234}
+{"board_monotonic_s": 21549.564605821, "evaluations": 7, "event": "read", "index": 7, "of": 9, "seconds": 0.0034165769975516014}
+{"board_monotonic_s": 21549.568381702, "evaluations": 8, "event": "read", "index": 8, "of": 9, "seconds": 0.0034574519995658193}
+{"board_monotonic_s": 21549.572233912, "evaluations": 9, "event": "read", "index": 9, "of": 9, "seconds": 0.0035280930023873225}
+test_client_prints_the_board_reply_verbatim (test_module.Sockets) ... ok
+test_client_refuses_bad_input_and_unreachable_board (test_module.Sockets) ... ok
+test_json_impostors_are_rejected (test_module.Sockets) ... ok
+test_overlong_line_and_idle_connection (test_module.Sockets) ... ok
+test_research_protocol_frames_are_all_rejected (test_module.Sockets) ... ok
+test_several_requests_on_one_connection (test_module.Sockets) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 83.049s
+
+OK

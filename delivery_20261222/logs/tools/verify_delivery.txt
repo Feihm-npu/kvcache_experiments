@@ -1,0 +1,28 @@
+PASS  all JSON files parse
+PASS  requirements_status.json lists C1-C3, Z1-Z7, J1-J2 with done/partial/blocked/not_started and a note
+PASS  frozen inputs: bitstream file and configuration data, research firmware, K
+PASS  challenge set X (zybo/module/challenges.npy)
+PASS  C1 (in delivery_20261204): registry, bitstreams (file and configuration data), checkpoints, build logs, tables, checkpoint verification, scan; each copy an exact translation of cells/nets/nodes/tiles
+PASS  bitstream allow-list identical in module_core.py, zybo_board.py, req1126_board.py and the registry
+PASS  C2: the copies read in this batch are the C1 bitstreams of delivery_20261204 (SHA-256 of the whole files)
+PASS  Z3: recorded SHA-256 equal the module files; PC test log ends with OK
+PASS  C2: ['copy1_K', 'copy1_X', 'copy2_K', 'copy2_X', 'copy3_K', 'copy3_X', 'frozen_K'] read in one boot; int8 arrays of the required shapes; recorded SHA-256
+PASS  copies/enrollment_copy1.json: public fields only, lanes [0,1,2,3], t 64, m 13, device 210251A08870-copy1
+PASS  zybo/module/enrollment_210251A08870.json: public fields only, lanes [0,1,2,3], t 64, m 13, device 210251A08870
+PASS  Z5 calibration: kdf_s >= 1.0 s in every trial; T_fix = 1.2 x max of 20 unlocks rounded up to 0.1 s
+PASS  Z1 boards.json: serial and MAC present
+ABSENT  Z1 boards.json: Device DNA and printed label
+PASS  J1: four module configs (owner/modified on 3041/3043 with the frozen enrollment, other/moved on copy 1)
+ABSENT  J1: binding test output
+ABSENT  J2: three cold-tier outputs and before/after records
+PASS  no key, passphrase or root value in any delivered output
+PASS  every requirement marked done has its files
+{
+  "ok": true,
+  "failed": [],
+  "absent": [
+    "Z1 boards.json: Device DNA and printed label",
+    "J1: binding test output",
+    "J2: three cold-tier outputs and before/after records"
+  ]
+}

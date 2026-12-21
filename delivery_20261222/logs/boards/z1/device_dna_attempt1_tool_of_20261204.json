@@ -1,0 +1,17 @@
+{
+  "idcodes_tdo_order": [
+    "0x26E44127",
+    "0x974008EE"
+  ],
+  "instruction": "XSC_DNA (010111), DATAREG 57 bits",
+  "requirement": "Z1",
+  "schema": "req_1126.zybo.device_dna/1",
+  "status": "no_tap",
+  "taps_tdo_order": [
+    null,
+    null
+  ],
+  "url": "ftdi://ftdi:0x6014:210251A08870/1",
+  "utc": "2026-12-21T17:59:13Z",
+  "why": "the JTAG chain does not hold a powered Zynq (IDCODEs 0x26E44127, 0x974008EE): the board is off or another process holds the cable"
+}

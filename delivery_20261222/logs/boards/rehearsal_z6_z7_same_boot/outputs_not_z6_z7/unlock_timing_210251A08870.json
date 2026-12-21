@@ -1,0 +1,900 @@
+{
+  "bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+  "board_before": {
+    "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+    "uptime_s": 22858.1,
+    "xadc_start_C": 54.999224853348004
+  },
+  "c": 4045,
+  "groups": {
+    "1_measure_on": {
+      "acquire_s": {
+        "count": 20,
+        "max_s": 0.5649084620017675,
+        "median_s": 0.5442205665021902,
+        "min_s": 0.542781209001987
+      },
+      "derive_round_trip_s": {
+        "count": 20,
+        "max_s": 0.023775582998496247,
+        "median_s": 0.02284498450171668,
+        "min_s": 0.022620864998316392
+      },
+      "derives": [
+        {
+          "host_round_trip_s": 0.023775582998496247,
+          "trial": 1
+        },
+        {
+          "host_round_trip_s": 0.023147555999457836,
+          "trial": 2
+        },
+        {
+          "host_round_trip_s": 0.023277211003005505,
+          "trial": 3
+        },
+        {
+          "host_round_trip_s": 0.023250971997185843,
+          "trial": 4
+        },
+        {
+          "host_round_trip_s": 0.022972337999817682,
+          "trial": 5
+        },
+        {
+          "host_round_trip_s": 0.022915589997865027,
+          "trial": 6
+        },
+        {
+          "host_round_trip_s": 0.022620864998316392,
+          "trial": 7
+        },
+        {
+          "host_round_trip_s": 0.022899766998307314,
+          "trial": 8
+        },
+        {
+          "host_round_trip_s": 0.02286366100088344,
+          "trial": 9
+        },
+        {
+          "host_round_trip_s": 0.022840400000859518,
+          "trial": 10
+        },
+        {
+          "host_round_trip_s": 0.022746015998563962,
+          "trial": 11
+        },
+        {
+          "host_round_trip_s": 0.022800186998210847,
+          "trial": 12
+        },
+        {
+          "host_round_trip_s": 0.022776519999752054,
+          "trial": 13
+        },
+        {
+          "host_round_trip_s": 0.022849569002573844,
+          "trial": 14
+        },
+        {
+          "host_round_trip_s": 0.022792234001826728,
+          "trial": 15
+        },
+        {
+          "host_round_trip_s": 0.02278294499774347,
+          "trial": 16
+        },
+        {
+          "host_round_trip_s": 0.022772918997361558,
+          "trial": 17
+        },
+        {
+          "host_round_trip_s": 0.02268936200198368,
+          "trial": 18
+        },
+        {
+          "host_round_trip_s": 0.022883673998876475,
+          "trial": 19
+        },
+        {
+          "host_round_trip_s": 0.022671863000141457,
+          "trial": 20
+        }
+      ],
+      "fe_s": {
+        "count": 20,
+        "max_s": 0.06091027300135465,
+        "median_s": 0.05727021600068838,
+        "min_s": 0.055659285997535335
+      },
+      "kdf_s": {
+        "count": 20,
+        "max_s": 1.1437165239985916,
+        "median_s": 1.08635979850078,
+        "min_s": 1.08289372299987
+      },
+      "measure": true,
+      "service_counters": {
+        "board_monotonic_s": 22922.064274512,
+        "derive": 20,
+        "derive_locked": 0,
+        "evaluations": 0,
+        "event": "lock",
+        "lock": 1,
+        "overrun": 0,
+        "unlock_failed": 0,
+        "unlock_ok": 20,
+        "unsupported": 0
+      },
+      "service_log": "logs/boards/z6/z6_measure.log",
+      "service_port": 3041,
+      "unlock_round_trip_s": {
+        "count": 20,
+        "max_s": 2.1241653860015504,
+        "median_s": 2.1238920344985672,
+        "min_s": 2.123447246001888
+      },
+      "unlocks": [
+        {
+          "host_round_trip_s": 2.124093295999046,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5504226289995131,
+              "fe_s": 0.05813661100182799,
+              "kdf_s": 1.097398047997558
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5504226289995131,
+            "fe_s": 0.05813661100182799,
+            "kdf_s": 1.097398047997558
+          },
+          "trial": 1
+        },
+        {
+          "host_round_trip_s": 2.1236626540012367,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5452631750013097,
+              "fe_s": 0.05672370699903695,
+              "kdf_s": 1.0871360050005023
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5452631750013097,
+            "fe_s": 0.05672370699903695,
+            "kdf_s": 1.0871360050005023
+          },
+          "trial": 2
+        },
+        {
+          "host_round_trip_s": 2.1241653860015504,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5446291730004305,
+              "fe_s": 0.05573852499946952,
+              "kdf_s": 1.0868965900008334
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5446291730004305,
+            "fe_s": 0.05573852499946952,
+            "kdf_s": 1.0868965900008334
+          },
+          "trial": 3
+        },
+        {
+          "host_round_trip_s": 2.123489099998551,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5447811680023733,
+              "fe_s": 0.0583472919970518,
+              "kdf_s": 1.087795603001723
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5447811680023733,
+            "fe_s": 0.0583472919970518,
+            "kdf_s": 1.087795603001723
+          },
+          "trial": 4
+        },
+        {
+          "host_round_trip_s": 2.1239943680011493,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5458552359996247,
+              "fe_s": 0.05703266899945447,
+              "kdf_s": 1.1090372140024556
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5458552359996247,
+            "fe_s": 0.05703266899945447,
+            "kdf_s": 1.1090372140024556
+          },
+          "trial": 5
+        },
+        {
+          "host_round_trip_s": 2.1239177370007383,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5442448550020345,
+              "fe_s": 0.055659285997535335,
+              "kdf_s": 1.0861599839990959
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5442448550020345,
+            "fe_s": 0.055659285997535335,
+            "kdf_s": 1.0861599839990959
+          },
+          "trial": 6
+        },
+        {
+          "host_round_trip_s": 2.1239762769982917,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.543557212997257,
+              "fe_s": 0.06091027300135465,
+              "kdf_s": 1.0860746290018142
+            }
+          },
+          "timing": {
+            "acquire_s": 0.543557212997257,
+            "fe_s": 0.06091027300135465,
+            "kdf_s": 1.0860746290018142
+          },
+          "trial": 7
+        },
+        {
+          "host_round_trip_s": 2.12402491100147,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.544966547000513,
+              "fe_s": 0.058040973999595735,
+              "kdf_s": 1.0861920550014474
+            }
+          },
+          "timing": {
+            "acquire_s": 0.544966547000513,
+            "fe_s": 0.058040973999595735,
+            "kdf_s": 1.0861920550014474
+          },
+          "trial": 8
+        },
+        {
+          "host_round_trip_s": 2.124018624002929,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5439621049990819,
+              "fe_s": 0.05728899099995033,
+              "kdf_s": 1.08289372299987
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5439621049990819,
+            "fe_s": 0.05728899099995033,
+            "kdf_s": 1.08289372299987
+          },
+          "trial": 9
+        },
+        {
+          "host_round_trip_s": 2.123970022999856,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.543013594000513,
+              "fe_s": 0.05725144100142643,
+              "kdf_s": 1.0854815999991843
+            }
+          },
+          "timing": {
+            "acquire_s": 0.543013594000513,
+            "fe_s": 0.05725144100142643,
+            "kdf_s": 1.0854815999991843
+          },
+          "trial": 10
+        },
+        {
+          "host_round_trip_s": 2.12358240499816,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5441171300008136,
+              "fe_s": 0.05780207800125936,
+              "kdf_s": 1.1437165239985916
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5441171300008136,
+            "fe_s": 0.05780207800125936,
+            "kdf_s": 1.1437165239985916
+          },
+          "trial": 11
+        },
+        {
+          "host_round_trip_s": 2.123612201998185,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5441049769979145,
+              "fe_s": 0.05701215100270929,
+              "kdf_s": 1.0849306019990763
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5441049769979145,
+            "fe_s": 0.05701215100270929,
+            "kdf_s": 1.0849306019990763
+          },
+          "trial": 12
+        },
+        {
+          "host_round_trip_s": 2.123447246001888,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5432164459998603,
+              "fe_s": 0.05681317299968214,
+              "kdf_s": 1.086176491000515
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5432164459998603,
+            "fe_s": 0.05681317299968214,
+            "kdf_s": 1.086176491000515
+          },
+          "trial": 13
+        },
+        {
+          "host_round_trip_s": 2.123578971997631,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5451667009983794,
+              "fe_s": 0.057366766002814984,
+              "kdf_s": 1.0845018939980946
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5451667009983794,
+            "fe_s": 0.057366766002814984,
+            "kdf_s": 1.0845018939980946
+          },
+          "trial": 14
+        },
+        {
+          "host_round_trip_s": 2.1239112749972264,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5441962780023459,
+              "fe_s": 0.05713945000024978,
+              "kdf_s": 1.0831409229976998
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5441962780023459,
+            "fe_s": 0.05713945000024978,
+            "kdf_s": 1.0831409229976998
+          },
+          "trial": 15
+        },
+        {
+          "host_round_trip_s": 2.123955859999114,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5441092129985918,
+              "fe_s": 0.0574167730010231,
+              "kdf_s": 1.0874287980004738
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5441092129985918,
+            "fe_s": 0.0574167730010231,
+            "kdf_s": 1.0874287980004738
+          },
+          "trial": 16
+        },
+        {
+          "host_round_trip_s": 2.12352813400139,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5649084620017675,
+              "fe_s": 0.057910813000489725,
+              "kdf_s": 1.106653266997455
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5649084620017675,
+            "fe_s": 0.057910813000489725,
+            "kdf_s": 1.106653266997455
+          },
+          "trial": 17
+        },
+        {
+          "host_round_trip_s": 2.123723903998325,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5440790809989267,
+              "fe_s": 0.05704709500059835,
+              "kdf_s": 1.0875194139989617
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5440790809989267,
+            "fe_s": 0.05704709500059835,
+            "kdf_s": 1.0875194139989617
+          },
+          "trial": 18
+        },
+        {
+          "host_round_trip_s": 2.123872793999908,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.542781209001987,
+              "fe_s": 0.056913750999228796,
+              "kdf_s": 1.0850205940005253
+            }
+          },
+          "timing": {
+            "acquire_s": 0.542781209001987,
+            "fe_s": 0.056913750999228796,
+            "kdf_s": 1.0850205940005253
+          },
+          "trial": 19
+        },
+        {
+          "host_round_trip_s": 2.1237415079995117,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true,
+            "timing": {
+              "acquire_s": 0.5453234529995825,
+              "fe_s": 0.05764912000086042,
+              "kdf_s": 1.0865275420001126
+            }
+          },
+          "timing": {
+            "acquire_s": 0.5453234529995825,
+            "fe_s": 0.05764912000086042,
+            "kdf_s": 1.0865275420001126
+          },
+          "trial": 20
+        }
+      ]
+    },
+    "2_measure_off": {
+      "failed": [
+        {
+          "host_round_trip_s": 2.1233332170013455,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 1
+        },
+        {
+          "host_round_trip_s": 2.123744370001077,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 2
+        },
+        {
+          "host_round_trip_s": 2.1236320239986526,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 3
+        },
+        {
+          "host_round_trip_s": 2.1241256190005515,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 4
+        },
+        {
+          "host_round_trip_s": 2.1238095219996467,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 5
+        },
+        {
+          "host_round_trip_s": 2.123779202996957,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 6
+        },
+        {
+          "host_round_trip_s": 2.1236693579994608,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 7
+        },
+        {
+          "host_round_trip_s": 2.1241451110035996,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 8
+        },
+        {
+          "host_round_trip_s": 2.1236527760011086,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 9
+        },
+        {
+          "host_round_trip_s": 2.1238661389979825,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 10
+        },
+        {
+          "host_round_trip_s": 2.1236461180014885,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 11
+        },
+        {
+          "host_round_trip_s": 2.123984197001846,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 12
+        },
+        {
+          "host_round_trip_s": 2.1237346210000396,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 13
+        },
+        {
+          "host_round_trip_s": 2.1247837459995935,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 14
+        },
+        {
+          "host_round_trip_s": 2.123752344999957,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 15
+        },
+        {
+          "host_round_trip_s": 2.1239070929987065,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 16
+        },
+        {
+          "host_round_trip_s": 2.124024619002739,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 17
+        },
+        {
+          "host_round_trip_s": 2.1240147589996923,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 18
+        },
+        {
+          "host_round_trip_s": 2.1238918999988528,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 19
+        },
+        {
+          "host_round_trip_s": 2.12384443299743,
+          "reply": {
+            "device_id": "210251A08870",
+            "error": "reconstruction",
+            "success": false
+          },
+          "trial": 20
+        }
+      ],
+      "failed_round_trip_s": {
+        "count": 20,
+        "max_s": 2.1247837459995935,
+        "median_s": 2.1238269774985383,
+        "min_s": 2.1233332170013455
+      },
+      "measure": false,
+      "overrun": {
+        "z6_modified": 0,
+        "z6_owner": 0
+      },
+      "service_counters": {
+        "z6_modified": {
+          "derive": 0,
+          "derive_locked": 0,
+          "evaluations": 1,
+          "event": "unlock_failed",
+          "lock": 0,
+          "overrun": 0,
+          "unlock_failed": 20,
+          "unlock_ok": 0,
+          "unsupported": 0
+        },
+        "z6_owner": {
+          "derive": 0,
+          "derive_locked": 0,
+          "evaluations": 0,
+          "event": "lock",
+          "lock": 1,
+          "overrun": 0,
+          "unlock_failed": 0,
+          "unlock_ok": 20,
+          "unsupported": 0
+        }
+      },
+      "successful": [
+        {
+          "host_round_trip_s": 2.124079219000123,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 1
+        },
+        {
+          "host_round_trip_s": 2.123839087002125,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 2
+        },
+        {
+          "host_round_trip_s": 2.1231143010008964,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 3
+        },
+        {
+          "host_round_trip_s": 2.1236272959977214,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 4
+        },
+        {
+          "host_round_trip_s": 2.1236399750014243,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 5
+        },
+        {
+          "host_round_trip_s": 2.123708439998154,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 6
+        },
+        {
+          "host_round_trip_s": 2.123382131998369,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 7
+        },
+        {
+          "host_round_trip_s": 2.123830401000305,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 8
+        },
+        {
+          "host_round_trip_s": 2.1235856269995566,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 9
+        },
+        {
+          "host_round_trip_s": 2.124027993002528,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 10
+        },
+        {
+          "host_round_trip_s": 2.1238241530008963,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 11
+        },
+        {
+          "host_round_trip_s": 2.1232189910006127,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 12
+        },
+        {
+          "host_round_trip_s": 2.123547397997754,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 13
+        },
+        {
+          "host_round_trip_s": 2.1234239420009544,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 14
+        },
+        {
+          "host_round_trip_s": 2.1238834360010515,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 15
+        },
+        {
+          "host_round_trip_s": 2.123668809999799,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 16
+        },
+        {
+          "host_round_trip_s": 2.1235620109982847,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 17
+        },
+        {
+          "host_round_trip_s": 2.123678211999504,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 18
+        },
+        {
+          "host_round_trip_s": 2.123514515998977,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 19
+        },
+        {
+          "host_round_trip_s": 2.123742529998708,
+          "reply": {
+            "device_id": "210251A08870",
+            "success": true
+          },
+          "trial": 20
+        }
+      ],
+      "successful_round_trip_s": {
+        "count": 20,
+        "max_s": 2.124079219000123,
+        "median_s": 2.1236543925006117,
+        "min_s": 2.1231143010008964
+      }
+    }
+  },
+  "host_time_note": "seconds from sending the request to the complete reply, measured on the PC around module_client.py (one process start of about 20 ms included); one connection per request",
+  "passphrase": "random for this run, not recorded",
+  "precondition": "true power cycle before this step (done by a person); the uptime below is that of the running board",
+  "reply_note": "unlock replies are stored as they come (success, device_id and with --measure the step timings); derive replies hold the key and are never stored",
+  "requirement": "Z6",
+  "research_firmware_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+  "schema": "req_1126.zybo.unlock_timing/1",
+  "serial": "210251A08870",
+  "t_fix_s": 2.1,
+  "trials_per_list": 20,
+  "utc": "2026-12-21T18:30:44.376+00:00"
+}

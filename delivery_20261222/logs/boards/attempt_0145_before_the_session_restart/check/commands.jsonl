@@ -1,0 +1,9 @@
+{"utc": "2026-12-21T17:45:44.073+00:00", "kind": "ssh", "argv": ["sudo", "-n", "true"], "returncode": 0, "duration_s": 1.42}
+{"utc": "2026-12-21T17:45:45.442+00:00", "kind": "ssh", "argv": ["cat", "/proc/sys/kernel/random/boot_id"], "returncode": 0, "duration_s": 1.369}
+{"utc": "2026-12-21T17:45:46.816+00:00", "kind": "ssh", "argv": ["uname", "-smr"], "returncode": 0, "duration_s": 1.374}
+{"utc": "2026-12-21T17:45:49.387+00:00", "kind": "ssh_shell", "argv": "python3 -c 'import sys, numpy; print(sys.version.split()[0], numpy.__version__)'", "returncode": 0, "duration_s": 2.572}
+{"utc": "2026-12-21T17:45:51.017+00:00", "kind": "ssh_shell", "argv": "python3 -c 'import bchlib'", "returncode": 0, "duration_s": 1.629}
+{"utc": "2026-12-21T17:45:52.459+00:00", "kind": "ssh", "argv": ["df", "-h", "/home/xilinx"], "returncode": 0, "duration_s": 1.442}
+{"utc": "2026-12-21T17:45:53.912+00:00", "kind": "ssh", "argv": ["sha256sum", "/home/xilinx/puf/puf_server_apuf_ff_20260917.py", "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit"], "returncode": 0, "duration_s": 1.453}
+{"utc": "2026-12-21T17:45:55.983+00:00", "kind": "ssh_shell", "argv": "for p in /proc/[0-9]*; do c=$(tr \"\\0\" \" \" < \"$p/cmdline\" 2>/dev/null); f=${c%% *}; case \"${f##*/}\" in python|python3|python3.*) ;; *) continue ;; esac; case \"$c\" in *module_serve.py*|*puf_server_apuf_ff_20260917.py*|*module_enroll.py*|*module_calibrate.py*) echo \"${p#/proc/} $c\";; esac; done", "returncode": 0, "duration_s": 2.071}
+{"utc": "2026-12-21T17:45:57.354+00:00", "kind": "ssh", "argv": ["ss", "-ltn"], "returncode": 0, "duration_s": 1.371}

@@ -1,0 +1,9 @@
+copy1_K repeat 1 apuf_lanes: 4096 challenges 0.529 s 57.091 C
+copy1_K repeat 2 apuf_lanes: 4096 challenges 0.526 s 56.968 C
+copy1_K repeat 3 apuf_lanes: 4096 challenges 0.536 s 56.845 C
+copy1_K repeat 4 apuf_lanes: 4096 challenges 0.542 s 56.722 C
+copy1_K repeat 5 apuf_lanes: 4096 challenges 0.528 s 56.845 C
+copy1_K repeat 6 apuf_lanes: 4096 challenges 0.530 s 56.599 C
+copy1_K repeat 7 apuf_lanes: 4096 challenges 0.529 s 56.722 C
+copy1_K repeat 8 apuf_lanes: 4096 challenges 0.528 s 56.845 C
+copy1_K repeat 9 apuf_lanes: 4096 challenges 0.526 s 56.845 C
