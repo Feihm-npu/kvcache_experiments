@@ -1,0 +1,61 @@
+{
+  "boards": [
+    {
+      "board_index": 1,
+      "board_state_in_this_batch": {
+        "boot_id_of_the_collection": "b0ba8bdc-2c46-4844-97f8-1f78af736e72 (Z3 tests on the board, Z4, Z5, C2, C3 and seal were all done in this boot)",
+        "powered_on": "2026-12-21 about 20:09 +08:00 (host kernel: enp4s0 link up at 20:09:31; board uptime 5.6 h at 01:45 on 2026-12-22)",
+        "usb_jtag": "the JTAG-SMT2 is enumerated throughout (it is powered from USB)"
+      },
+      "device_dna": null,
+      "device_dna_decision": {
+        "date": "2026-12-24",
+        "effect": "The stuck FT232H of the JTAG-SMT2 cable (see device_dna_reason) does not affect anything else: the remaining items Z2, Z6, Z7, J1, J2 use the Ethernet link and the FPGA Manager only.",
+        "statement": "The Device DNA is not needed; the gap it left in Z1 is closed by this decision and no further JTAG access is required for req_1126."
+      },
+      "device_dna_evidence": [
+        "../delivery_20261222/logs/boards/z1/device_dna_attempt1_tool_of_20261204.json",
+        "../delivery_20261222/logs/boards/z1/device_dna_attempt2_tool_of_this_batch.json",
+        "../delivery_20261222/logs/boards/z1/device_dna_attempt3_tool_of_this_batch.json",
+        "../delivery_20261222/logs/boards/z1/jtag_probe_outputs.txt",
+        "../delivery_20261222/logs/boards/z1/scripts/"
+      ],
+      "device_dna_reason": "Kept for the record of the two attempts of 2026-12-22: Two attempts over JTAG through the on-board JTAG-SMT2, both without a DNA value. (1) The tool of the 2026-12-04 batch (zybo/tools/read_device_dna.py there) had never seen a powered chip: its IDCODE scan came out one bit late and it would have sent the two instructions in the wrong order (logs/boards/z1/device_dna_attempt1_tool_of_20261204.json). (2) The tool of this batch (zybo/tools/read_device_dna.py) drives MPSSE directly and checks itself: it finds the chain in the order PL (XC7Z010, IDCODE 0x13722093) then ARM DAP (0x4ba00477), both TAPs take BYPASS, the PL takes IDCODE and USERCODE (0xFFFFFFFF, the UserID of the frozen bitstream's header), USER1/USER4/HIGHZ behave as one-bit registers (logs/boards/z1/device_dna_attempt2_tool_of_this_batch.json, logs/boards/z1/jtag_probe_outputs.txt). But with XSC_DNA (010111, the opcode of Vivado 2025.2's data/xicom/zynq.cfg, DATAREG 57 bits) in the instruction register the PL drives nothing in Shift-DR: 64 ones, including the bit that would be the DAP's bypass bit. Why the DATAREG did not answer on this configured Zynq-7010 was not found out. (3) A third attempt could not be started: the FT232H of the JTAG-SMT2 stopped completing the MPSSE synchronisation after a USB I/O error and did not recover from a USB reset or the FTDI reset request (device_dna_attempt3, logs/boards/z1/host_usb_jtag_log.txt). Next: re-plug the JTAG USB cable (or power-cycle its USB port), run the tool of this batch again; if XSC_DNA still gives no data, the DNA has to be read another way (for example with Vivado's hardware manager, which hangs in batch mode on this build host), or Z1 is delivered without it.",
+      "device_dna_status": "not required (requester's confirmation of 2026-12-24)",
+      "eth0_addresses_in_this_batch": [
+        "192.168.2.99/24 (static alias eth0:1 from /etc/network/interfaces.d/eth0 of the image; present after every power-up)",
+        "192.168.1.2/24 (added by hand at 01:45 +08:00 on 2026-12-22; the image uses DHCP on eth0 and no DHCP server was running on the build host)"
+      ],
+      "eth0_mac": "00:0a:35:00:1e:53",
+      "eth0_mac_caveat": "A Xilinx-OUI address; PYNQ images ship the same default in the SD card's U-Boot environment, so the MAC identifies the SD image and is not by itself proof of the physical board.",
+      "eth0_mac_evidence": "../delivery_20261222/snapshot of the running board on 2026-12-22 between 02:09 and 02:12 +08:00 (zybo_board.py snapshot, part C2): logs/boards/z1/eth0_mac.txt",
+      "eth0_mac_source": "snapshot of the running board on 2026-12-22 between 02:09 and 02:12 +08:00 (zybo_board.py snapshot, part C2): eth0_mac_evidence",
+      "idcode_jtag": "PL 0x13722093 (seen 2026-12-22 and July 2026); ARM DAP 0x4ba00477",
+      "jtag_chain_seen_on_2026_12_22": {
+        "tdi_order": "the DAP is nearest TDI, the PL nearest TDO (shown by the instruction tests in logs/boards/z1/jtag_probe_outputs.txt)",
+        "tdo_order": [
+          "PL (XC7Z010-1CLG400), IDCODE 0x13722093 (version nibble set; 0x03722093 with the nibble cleared)",
+          "ARM Cortex-A9 DAP, IDCODE 0x4ba00477"
+        ],
+        "usb_idcode_read_by_hw_server_in_july_2026": "0x4ba00477 and 0x13722093 (same chain)"
+      },
+      "model": "Zybo Z7-10 class board with a Zynq-7010 (XC7Z010CLG400-1) and an on-board Digilent JTAG-SMT2 (serial 210251A08870); the exact printed model name is on the label that has not been read",
+      "part": "xc7z010clg400-1",
+      "printed_label": null,
+      "printed_label_status": "not read: needs a person at the bench (photo or transcription)",
+      "same_physical_board_as_0917_collection": {
+        "basis": "The USB iSerial of the on-board JTAG-SMT2 (210251A08870) is the same as on 2026-12-04 and 2026-12-08 (the earlier batches' boards.json), the eth0 MAC equals the snapshot of 2026-11-24, and the frozen firmware and bitstream on the SD card still have their frozen SHA-256 (checked in the runner's check step at 01:57 +08:00).",
+        "valid_until": "2026-12-22 02:25 +08:00 (last USB read of this batch)",
+        "verdict": true
+      },
+      "serial": "210251A08870",
+      "serial_evidence": "../delivery_20261222/logs/boards/z1/usb_identity.txt",
+      "serial_printed_label_read_by_operator": false,
+      "serial_source": "USB iSerial of the on-board Digilent JTAG-SMT2 (FT232H, VID 0403 PID 6014, iManufacturer Digilent, iProduct Digilent USB Device), read on 2026-12-22 at 01:57 (the runner's check step) and at 02:25 (lsusb -v)"
+    }
+  ],
+  "note": "Same board as in delivery_20261222 (this file repeats its zybo/boards.json with one change). On 2026-12-24 the requester confirmed that the Device DNA is not needed: the entry below now says so instead of 'not read'. What was read on 2026-12-22 is unchanged: the USB serial of the on-board JTAG-SMT2 and the eth0 MAC of the running board. Still not read: the printed label (needs a person at the bench). Paths in the evidence lists are relative to delivery_20261222.",
+  "recorded": "2026-12-24 (identity read on 2026-12-22; Device DNA entry updated by the requester's decision)",
+  "requirement": "Z1",
+  "schema": "req_1126.zybo.boards/1"
+}

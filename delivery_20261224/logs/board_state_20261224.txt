@@ -1,0 +1,28 @@
+# State of board 1 on 2026-12-24, read from the build host over SSH (no JTAG involved)
+# date: 2026-12-24T14:47:17+08:00
+# command (for each address): ssh xilinx@<addr> 'cat /proc/sys/kernel/random/boot_id; /proc/uptime; /sys/class/fpga_manager/fpga0/state; ps aux | grep -E "puf_server|module_serve"; ss -ltn | grep :3040'
+
+## xilinx@192.168.1.2
+boot_id=b0ba8bdc-2c46-4844-97f8-1f78af736e72
+uptime_s=239847.82
+fpga_manager_state=operating
+pl_services:
+root     22706  0.0  1.9  22844  9920 ?        Ss   Dec01   0:04 python3 /home/xilinx/puf/puf_server_apuf_ff_20260917.py --bit /home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit --port 3040 --base 0x40000000
+listeners:
+LISTEN   0         4                   0.0.0.0:3040             0.0.0.0:*       
+ssh_returncode=0
+
+## xilinx@192.168.2.99
+boot_id=b0ba8bdc-2c46-4844-97f8-1f78af736e72
+uptime_s=239849.28
+fpga_manager_state=operating
+pl_services:
+root     22706  0.0  1.9  22844  9920 ?        Ss   Dec01   0:04 python3 /home/xilinx/puf/puf_server_apuf_ff_20260917.py --bit /home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit --port 3040 --base 0x40000000
+listeners:
+LISTEN   0         4                   0.0.0.0:3040             0.0.0.0:*       
+ssh_returncode=0
+
+reading: the board is in the boot of the 2026-12-22 collection (boot_id b0ba8bdc-2c46-4844-97f8-1f78af736e72), the PL is
+configured (frozen bitstream, loaded by the research service that is still running on port 3040). The board was
+not rebooted between the collection and this check; nothing else runs on the PL. Read as a sanity check for the
+statement that the stuck JTAG cable does not affect the board.

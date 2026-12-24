@@ -1,0 +1,136 @@
+{
+  "blocked_by": {
+    "jetson_on_the_board_link": [
+      "J1",
+      "J2"
+    ],
+    "person_for_true_power_cycles": [
+      "Z2 (40 cycles)",
+      "Z6",
+      "Z7",
+      "J1"
+    ],
+    "person_to_read_the_label": [
+      "Z1 (printed label)"
+    ]
+  },
+  "board": "Zybo board 1, serial 210251A08870, boot_id b0ba8bdc-2c46-4844-97f8-1f78af736e72 (powered on 2026-12-21 about 20:09 +08:00)",
+  "delivery_date": "2026-12-24",
+  "kind": "status update only: no data was collected on 2026-12-24; this file supersedes delivery_20261222/requirements_status.json",
+  "paths": "paths in the notes and in 'evidence' are relative to delivery_20261222 (the delivery that holds the data of this requirement's board steps) unless they start with ../",
+  "previous_batch": "delivery_20261204 (C1 and the Z3 modifications with their PC tests); this directory holds what was done on the powered board, it changes nothing there",
+  "requirement_document": "req_1126/README.md (pulled 2026-12-04, commit 690a3ae; origin/main was still at 0dd39b2 on 2026-12-22, so this batch answers the open items of that text)",
+  "requirements": {
+    "C1": {
+      "evidence": [
+        "../delivery_20261204/copies/build",
+        "../delivery_20261222/logs/boards/run_status.json",
+        "../delivery_20261222/copies/reads/meta.json"
+      ],
+      "note": "在 delivery_20261204 完成，本批没有改动。本批只是使用那三个副本：C2 和 C3 用 --copies-dir ../delivery_20261204/copies/build 读取 bitstream，每次加载前按允许列表核对整个文件的 SHA-256；三个副本的 bitstream 都能经板上的 FPGA Manager 加载。",
+      "status": "done"
+    },
+    "C2": {
+      "evidence": [
+        "../delivery_20261222/copies/reads",
+        "../delivery_20261222/logs/boards/c2",
+        "../delivery_20261222/logs/boards/console_04_prep_c2_c3_seal.log"
+      ],
+      "note": "同一次开机内（boot_id b0ba8bdc-2c46-4844-97f8-1f78af736e72，02:09–02:13 +08:00）：冻结 bitstream 对 K 读 9 遍；依次加载 copy1 (0,+50)、copy2 (0,-15)、copy3 (0,+60)，各自对 K 读 9 遍、对挑战集 X 的 100000 条各读 1 遍；最后重新加载冻结 bitstream（PL 为 operating，研究服务留在冻结 bitstream 上）。只输出 apuf_lanes：int8 (9, 4096, 4) 四组、int8 (100000, 4) 三组，是板上存下的原始 lane 字节，没有后处理。每组记录了 bitstream 的路径、SHA-256 和名称、服务命令行、读前读后的 XADC 温度（56.6–57.2 °C）、boot_id 和主机侧起止时间。读一遍 K 约 0.53 s，读一遍 X 约 12 s。本批第一次跑 C2 时在第一次读数之前就停了（上一批 zybo_board.py 的 snapshot() 缺陷，见 zybo/tools/README.md），没有产生读数；修好后重新上传并重跑才有这批数据。",
+      "status": "done"
+    },
+    "C3": {
+      "evidence": [
+        "../delivery_20261222/copies/enrollment_copy1.json",
+        "../delivery_20261222/logs/boards/c3"
+      ],
+      "note": "加载副本 1 的 bitstream，登记映像先做一次 dry-run（读 9 遍 K，不写文件），再做正式登记（读 9 遍 K，逐位多数投票），参数同 Z4（lanes [0,1,2,3]、t 64、m 13），device_id 210251A08870-copy1。只输出了 enrollment.json（SHA-256 eec6e0c66f8511ab85d722b6d6e051bd694468614f42ed1474899d4bc56317e9）。随后在副本 1 上用这份登记和板 1 的 c、T_fix 启动部署服务做了一次 unlock 验证：成功，往返 2.124 s（T_fix 2.1 s），回复里没有 timing 字段；口令随机、用完即弃，没有发 derive。",
+      "status": "done"
+    },
+    "J1": {
+      "evidence": [
+        "../delivery_20261222/jetson/binding"
+      ],
+      "note": "没有跑：前置的 Z4、Z5、C3 本批已满足，但 J1 还要求先做一次真断电，并且 Jetson 要经以太网连到板 1；构建机的网口上只看到板 1，没有 Jetson。四个模块配置、切换命令和它调用的脚本在 jetson/binding/，板子地址改成了 192.168.2.99（镜像里的静态别名，断电后仍在）；这些脚本没有在实板和 Jetson 上运行过。",
+      "status": "blocked"
+    },
+    "J2": {
+      "evidence": [],
+      "note": "没有复测：要在 Jetson Orin NX 上运行，本批只有构建机和板 1。",
+      "status": "not_started"
+    },
+    "Z1": {
+      "device_dna": "not required (requester's confirmation of 2026-12-24)",
+      "evidence": [
+        "zybo/boards.json (this directory, updated 2026-12-24)",
+        "../delivery_20261222/logs/boards/z1"
+      ],
+      "note": "序列号 210251A08870：板载 JTAG-SMT2 的 USB iSerial，2026-12-22 01:57 和 02:25 各读一次。eth0 MAC 00:0a:35:00:1e:53：2026-12-22 在运行的板子上读（C2 的快照），与 11-24 的快照相同（PYNQ 镜像的默认值，标识镜像而不是板子）。Device DNA：没有读到，需求方已于 2026-12-24 确认不需要，不再作为缺口。当时的两次尝试和原因保留在 zybo/boards.json 和 logs/boards/z1/（XSC_DNA 指令装入后 PL 在 Shift-DR 里不输出；随后 JTAG 线缆的 FT232H 失去响应，需要重新插拔）。剩下的唯一缺口：板上的印字标签没有人读。",
+      "status": "partial"
+    },
+    "Z2": {
+      "evidence": [
+        "../delivery_20261222/zybo/tools/power_cycle_campaign.py",
+        "../delivery_20261222/logs/tools/test_power_cycle_on_pc.txt",
+        "../delivery_20261222/logs/boards/rehearsal_power_cycle_same_boot"
+      ],
+      "note": "没有做真断电：40 次（每次不少于 60 s）需要有人在场切断并恢复电源，构建机不能远程切断板子的电源。本批在同一次开机里演练了工具的 --steps rehearsal（没有断电）：没有断电的一轮被拒；停研究服务、从冻结 bitstream 配置 PL 并启动冻结研究服务、对 K 读一遍、拷回，全部走通。演练暴露并修掉了一个缺陷（读 K 的路径不对，真做 40 轮时每一轮都会在读 K 时失败）。40 轮本身没有在真实的板子上做过。",
+      "status": "blocked"
+    },
+    "Z3": {
+      "evidence": [
+        "../delivery_20261222/zybo/module",
+        "../delivery_20261222/zybo/module/sha256_after_z3.json",
+        "../delivery_20261222/logs/module/tests_on_board.txt",
+        "../delivery_20261222/logs/module/tests_on_pc.txt"
+      ],
+      "note": "修改在 delivery_20261204 完成，源码本批未改（module_core.py 80e8b35a6ff7c55bfab9a96120db09ab78e67942a133d62406c08f4b8d89dd8e，module_serve.py 38970f27e44ecf6760e1c5f0e7947f6f2547ad243c4ae234c7b15bdcabe35b64）。本批补上了缺的那一项：46 项测试在板 1 上通过（Python 3.6.5 / numpy 1.13.3 / bchlib，Ran 46 tests in 83.0 s，OK），同一套在构建机上重跑也通过（46 项，OK）。Z4、Z5、C3 随后用这份固件在板上运行：每次启动前核对允许列表，Z5 和 C3 的部署服务在 --measure 关闭时回复里没有耗时字段。失败的 unlock 走完全程这一条在板上由测试覆盖（模拟 PUF）。实板上：Z5 和 C3 的 21 次 unlock 都成功；在同一次开机的 Z6 演练里（没有断电，不是 Z6 数据），用改了 1 个字节的登记启动的服务对 20 次 unlock 都回复 reconstruction，往返与成功的 unlock 相同（2.123–2.125 s），overrun 为 0。",
+      "status": "done"
+    },
+    "Z4": {
+      "evidence": [
+        "../delivery_20261222/zybo/module/enrollment_210251A08870.json",
+        "../delivery_20261222/logs/boards/z4",
+        "../delivery_20261222/logs/boards/seal"
+      ],
+      "note": "板 1 的正式登记，2026-12-22 02:00–02:01 +08:00，冻结 bitstream，参数 lanes [0,1,2,3]、t 64、m 13、device_id 210251A08870。先 dry-run 读 9 遍 K，再正式登记读 9 遍（每遍约 0.54 s）。只输出了 enrollment.json（7 个公开字段加 tag_hex），SHA-256 033ab2feba23ef88e8dc294338b240207006988e9ae9d6ff79ce99886bfdea0f；w、r 和每一遍的原始响应都没有写出。之后 Z5 用这份登记连续 20 次 unlock 全部成功。登记后 seal 步骤把登记映像从板上删除（两个工作目录里的都删了）。",
+      "status": "done"
+    },
+    "Z5": {
+      "evidence": [
+        "../delivery_20261222/zybo/module/calibration.json",
+        "../delivery_20261222/logs/boards/z5"
+      ],
+      "note": "c = 4045：10 次运行中 kdf_s 最小 1.079 s、中位 1.081 s、最大 1.108 s（每次迭代约 267 µs）。T_fix = 2.1 s：部署映像带 --measure、c = 4045，20 次成功的 unlock，收到请求到算完 k_u 的最大值 1.735 s（读 K 约 0.543 s、纠错与标签约 0.057 s、KDF 约 1.08 s），乘 1.2 得 2.08，向上取整到 0.1 s。全部实测值在 calibration.json。副本 1 的验证（C3）用的是同一组值。",
+      "status": "done"
+    },
+    "Z6": {
+      "evidence": [
+        "../delivery_20261222/zybo/tools/z6_z7_board.py",
+        "../delivery_20261222/logs/tools/test_z6_z7_board_on_pc.txt",
+        "../delivery_20261222/logs/boards/rehearsal_z6_z7_same_boot"
+      ],
+      "note": "没有测量：要在真断电并重新上电之后做，本批没有做真断电。本批在同一次开机里（没有断电）把 zybo/tools/z6_z7_board.py 的 z6 在实板上跑通了（输出只作工具的证据：logs/boards/rehearsal_z6_z7_same_boot/，不是 Z6 的数据）；zybo/timing/ 是空的。板上需要的登记和标定文件本批已经有了。",
+      "status": "blocked"
+    },
+    "Z7": {
+      "evidence": [
+        "../delivery_20261222/zybo/tools/z6_z7_board.py",
+        "../delivery_20261222/logs/tools/test_z6_z7_board_on_pc.txt",
+        "../delivery_20261222/logs/boards/rehearsal_z6_z7_same_boot"
+      ],
+      "note": "没有测量：要在真断电并重新上电之后做，本批没有做真断电。本批在同一次开机里（没有断电）把 zybo/tools/z6_z7_board.py 的 z7 在实板上跑通了（输出只作工具的证据：logs/boards/rehearsal_z6_z7_same_boot/，不是 Z7 的数据）；zybo/interface/ 是空的。",
+      "status": "blocked"
+    }
+  },
+  "schema": "req_1126.requirements_status/1",
+  "summary": "Board 1 is powered again. Done in this batch: the Z3 test suite on the board, Z4 (formal enrollment of board 1), Z5 (c = 4045, T_fix = 2.1 s), C2 (same-boot reads on the frozen bitstream and the three copies: K x 9 each, X x 1 on each copy), C3 (enrollment of copy 1) and the removal of the enrollment image from the board. Z1 is partial: serial and MAC read, the Device DNA was not obtained (XSC_DNA gave no data; then the JTAG cable's FT232H stopped answering and needs to be re-plugged), the printed label needs a person. Z2, Z6, Z7 and J1 need a person for true power cycles; J1 and J2 need the Jetson, which is not on the build host's network. In a rehearsal on the powered board (no power cycle) the tools for the power-cycle steps were also run once: z6_z7_board.py went through both groups, and power_cycle_campaign.py's rehearsal exposed another defect (K was read from a path that does not exist on the board); both are fixed, see zybo/tools/README.md. UPDATE 2026-12-24: the requester confirmed that the Device DNA of Z1 is not needed, so that gap is closed by decision and the JTAG cable no longer matters for this requirement. Z1 stays partial only because the printed label has not been read. Everything else is as on 2026-12-22.",
+  "supersedes": "../delivery_20261222/requirements_status.json",
+  "what_is_needed_next": [
+    "Nothing has to be done about the Device DNA: not required (confirmation of 2026-12-24).",
+    "With a person at the bench: python3 zybo/tools/power_cycle_campaign.py --out . --serial 210251A08870 --power operator --board-host xilinx@192.168.1.2 --fallback-host xilinx@192.168.2.99 --steps prepare,campaign,assemble   (Z2, 40 rounds)",
+    "Right after the last power-up of Z2: python3 zybo/tools/z6_z7_board.py --out . --board-host xilinx@192.168.2.99 --steps z6,z7   (Z6, Z7)",
+    "Read the printed label of the board (photo or transcription)   (Z1)",
+    "On the Jetson, connected to board 1 by Ethernet: jetson/binding/README.md (J1), then the J2 command of the requirement"
+  ]
+}
